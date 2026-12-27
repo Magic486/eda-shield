@@ -1,0 +1,236 @@
+{
+  "stage": "standalone CLI exercises, no authorization engine or AI",
+  "date_local": "2026-12-27",
+  "client": "JLCEDA Pro 4.1.128.eafc08c8",
+  "mode": "HALF_OFFLINE",
+  "page": "Schematic1/P1",
+  "cases": [
+    {
+      "repository": "gjjjjjjjjjy/easyboard",
+      "commit": "6221e1259ba8598bc1a2f08e512027e21e41c1b8",
+      "project": "examples/aht20-node/eda-project/aht20-node.eprj3",
+      "source_page_sha256": "846a56162bb318462016a39b50167334f26cc3dc9ea2accc56554ef906689a33",
+      "ref": "R1",
+      "method": "update",
+      "before": {
+        "value": "10kΩ",
+        "supplier_part": "C25744",
+        "mpn": "0402WGF1002TCE",
+        "bom_group": [
+          "R1",
+          "R2"
+        ],
+        "bom_rows": 14
+      },
+      "after_reopen": {
+        "value": "4.7kΩ",
+        "supplier_part": "C25744",
+        "mpn": "0402WGF1002TCE",
+        "bom_group": [
+          "R1"
+        ],
+        "bom_rows": 15
+      },
+      "netlist_components": 25,
+      "pin_rows_compared": 120,
+      "unchanged_pin_rows": true,
+      "changed_netlist_refs": [
+        "R1"
+      ],
+      "unchanged_footprint_binding": true,
+      "original_files_verified": 6,
+      "page_format_before_and_after": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "repository": "gjjjjjjjjjy/easyboard",
+      "commit": "6221e1259ba8598bc1a2f08e512027e21e41c1b8",
+      "project": "examples/aht20-node/eda-project/aht20-node.eprj3",
+      "source_page_sha256": "846a56162bb318462016a39b50167334f26cc3dc9ea2accc56554ef906689a33",
+      "ref": "R1",
+      "method": "replace",
+      "before": {
+        "value": "10kΩ",
+        "supplier_part": "C25744",
+        "mpn": "0402WGF1002TCE",
+        "bom_group": [
+          "R1",
+          "R2"
+        ],
+        "bom_rows": 14
+      },
+      "after_reopen": {
+        "value": "4.7kΩ",
+        "supplier_part": "C25900",
+        "mpn": "0402WGF4701TCE",
+        "bom_group": [
+          "R1",
+          "R3",
+          "R4"
+        ],
+        "bom_rows": 14
+      },
+      "netlist_components": 25,
+      "pin_rows_compared": 120,
+      "unchanged_pin_rows": true,
+      "changed_netlist_refs": [
+        "R1"
+      ],
+      "unchanged_footprint_binding": true,
+      "original_files_verified": 6,
+      "page_format_before_and_after": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "repository": "easyeda/easyeda-viewer",
+      "commit": "6afb7258e8e46bd636240e8113a48a883f9488f8",
+      "project": "samples/RA6E2-eprj3/RA6E2.eprj3",
+      "source_page_sha256": "ecb4666f49c29286117ddb1d373ccae57e73bc3872a2a91a4a5236a2de0cce05",
+      "ref": "R8",
+      "method": "update",
+      "before": {
+        "value": "10kΩ",
+        "supplier_part": "C60490",
+        "mpn": "RC0402FR-0710KL",
+        "bom_group": [
+          "R8"
+        ],
+        "bom_rows": 20
+      },
+      "after_reopen": {
+        "value": "4.7kΩ",
+        "supplier_part": "C60490",
+        "mpn": "RC0402FR-0710KL",
+        "bom_group": [
+          "R8"
+        ],
+        "bom_rows": 20
+      },
+      "netlist_components": 35,
+      "pin_rows_compared": 173,
+      "unchanged_pin_rows": true,
+      "changed_netlist_refs": [
+        "R8"
+      ],
+      "unchanged_footprint_binding": true,
+      "original_files_verified": 14,
+      "page_format_before_and_after": {
+        "error": 20,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 20,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "repository": "xunjra/USB-Hub-2.0",
+      "commit": "44e628bb3dbfb87b1008a38992e26541d795be2b",
+      "project": "USB Hub.eprj3",
+      "source_page_sha256": "50238d2b37d13ca533865b183a66581e44abc93e1446a5d21e0b8acbd7562ed6",
+      "ref": "R1",
+      "method": "update",
+      "before": {
+        "value": "5.1kΩ",
+        "supplier_part": "C23186",
+        "mpn": "0603WAF5101T5E",
+        "bom_group": [
+          "R1",
+          "R2"
+        ],
+        "bom_rows": 10
+      },
+      "after_reopen": {
+        "value": "10kΩ",
+        "supplier_part": "C23186",
+        "mpn": "0603WAF5101T5E",
+        "bom_group": [
+          "R1"
+        ],
+        "bom_rows": 11
+      },
+      "netlist_components": 20,
+      "pin_rows_compared": 83,
+      "unchanged_pin_rows": true,
+      "changed_netlist_refs": [
+        "R1"
+      ],
+      "unchanged_footprint_binding": true,
+      "original_files_verified": 5,
+      "page_format_before_and_after": {
+        "error": 32,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "SCHEMA_REQUIRED": 32,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "repository": "easyeda/easyeda-eprj3-format",
+      "commit": "211ebee8cb269a7c7b05950e4f9f1d443b293859",
+      "project": "example/eprj3-example/eprj3-example.eprj3",
+      "source_page_sha256": "dd90ff6c46cad93f7edcccb9d7818d568a7eefed48a5c01832510964e513ef7b",
+      "ref": "R1",
+      "method": "update",
+      "before": {
+        "value": "4.7kΩ",
+        "supplier_part": "C2107912",
+        "mpn": "CR0201-FW-4701GLF",
+        "bom_group": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "bom_rows": 3
+      },
+      "after_reopen": {
+        "value": "10kΩ",
+        "supplier_part": "C2107912",
+        "mpn": "CR0201-FW-4701GLF",
+        "bom_group": [
+          "R1"
+        ],
+        "bom_rows": 4
+      },
+      "netlist_components": 12,
+      "pin_rows_compared": 24,
+      "unchanged_pin_rows": true,
+      "changed_netlist_refs": [
+        "R1"
+      ],
+      "unchanged_footprint_binding": true,
+      "original_files_verified": 12,
+      "page_format_before_and_after": {
+        "error": 1,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "REF_DANGLING": 1,
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    }
+  ]
+}
