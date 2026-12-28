@@ -1,0 +1,61 @@
+{
+  "input_revision": "ece016ff7116ab7c871fd23366452e345bdc49e26bf36121c6046e1d52543c20",
+  "changes": [
+    {
+      "ref": "R3",
+      "op": "replace",
+      "old": "4.7kΩ",
+      "new": "10kΩ",
+      "template": "R9",
+      "from_sku": "C23162",
+      "to_sku": "C25804"
+    },
+    {
+      "ref": "R4",
+      "op": "replace",
+      "old": "4.7kΩ",
+      "new": "10kΩ",
+      "template": "R9",
+      "from_sku": "C23162",
+      "to_sku": "C25804"
+    }
+  ],
+  "reopened": true,
+  "original_unchanged": true,
+  "checks": {
+    "components": 30,
+    "pins": 156,
+    "bom_components": 30,
+    "source_equal_to_plan": true,
+    "netlist_equal_to_plan": true,
+    "bom_equal_to_plan": true
+  },
+  "diagnostics": {
+    "mode": "HALF_OFFLINE",
+    "format": {
+      "error": 0,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      }
+    }
+  },
+  "entry": "local review desk, CPU text2vec + visible role matching",
+  "fixture": "EnvMon-v3 pinned public",
+  "observed_interactions": [
+    {
+      "query": "这块板的贴片电阻改一下",
+      "intent": "unknown",
+      "top_similarity_displayed": 0.681,
+      "result": "paused"
+    },
+    {
+      "query": "帮我核对 I2C 温度模块那对 SDA 和 SCL 电阻",
+      "intent": "sensor_pullups",
+      "top_similarity_displayed": 0.883,
+      "result": "reviewed, approved in public test, verified"
+    }
+  ]
+}

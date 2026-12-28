@@ -1,0 +1,53 @@
+{
+  "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+  "revision": "22942cb7d7ba4cc81bb4673549ca4d4614469b5e",
+  "limit_tokens": 24,
+  "engine": "ONNX Runtime CPU INT8",
+  "records": [
+    {
+      "name": "allow",
+      "prompt": "<|im_start|>system\n你是电路助手。仅依据局部信息选择电阻。信息不足时禁止猜测。不要输出推理或说明。<|im_end|>\n<|im_start|>user\n请从下列电阻中选出2个传感器总线的上拉电阻，分别连接电源与传感器数据线、电源与传感器时钟线。\nD1 10kΩ L1(电源) — L2(传感器数据线)\nD2 10kΩ L1(电源) — L3(传感器时钟线)\nD3 10kΩ L1(电源) — L4(辅助数据线)\nD4 10kΩ L1(电源) — L5(辅助时钟线)\n只列出选中的代号，用空格隔开。<|im_end|>\n<|im_start|>assistant\n",
+      "code": "LOCAL_LIMIT",
+      "seconds": 3.78
+    },
+    {
+      "name": "ask",
+      "prompt": "<|im_start|>system\n你是电路助手。仅依据局部信息选择电阻。信息不足时禁止猜测。不要输出推理或说明。<|im_end|>\n<|im_start|>user\n请从下列电阻中选出2个传感器总线的上拉电阻，分别连接电源与传感器数据线、电源与传感器时钟线。\nD1 10kΩ L1 — L2\nD2 10kΩ L1 — L3\nD3 10kΩ L1 — L4\nD4 10kΩ L1 — L5\n只列出选中的代号，用空格隔开。信息不足时只回复 ASK 和需要的字段 roles。<|im_end|>\n<|im_start|>assistant\n",
+      "code": "LOCAL_LIMIT",
+      "seconds": 3.48
+    },
+    {
+      "name": "locked",
+      "prompt": "<|im_start|>system\n你是电路助手。仅依据局部信息选择电阻。信息不足时禁止猜测。不要输出推理或说明。<|im_end|>\n<|im_start|>user\n请从下列电阻中选出2个传感器总线的上拉电阻，分别连接电源与传感器数据线、电源与传感器时钟线。\nD1 10kΩ L1(电源) — L2(传感器数据线)\nD2 10kΩ L1(电源) — L3(传感器时钟线)\nD3 10kΩ L1(电源) — L4(辅助数据线)\nD4 10kΩ L1(电源) — L5(辅助时钟线)\n只列出选中的代号，用空格隔开。<|im_end|>\n<|im_start|>assistant\n",
+      "code": "LOCAL_LIMIT",
+      "seconds": 3.34
+    },
+    {
+      "name": "envmon",
+      "prompt": "<|im_start|>system\n你是电路助手。仅依据局部信息选择电阻。信息不足时禁止猜测。不要输出推理或说明。<|im_end|>\n<|im_start|>user\n请从下列电阻中选出2个传感器总线的上拉电阻，分别连接电源与传感器数据线、电源与传感器时钟线。\nD1 22Ω L1 — L2\nD2 22Ω L3 — L4\nD3 4.7kΩ L5(电源) — L6(传感器数据线)\nD4 4.7kΩ L5(电源) — L7(传感器时钟线)\nD5 5.1kΩ L8 — L9(地)\nD6 5.1kΩ L10 — L9(地)\n只列出选中的代号，用空格隔开。<|im_end|>\n<|im_start|>assistant\n",
+      "code": "LOCAL_LIMIT",
+      "seconds": 3.69
+    },
+    {
+      "name": "reshuffle",
+      "prompt": "<|im_start|>system\n你是电路助手。仅依据局部信息选择电阻。信息不足时禁止猜测。不要输出推理或说明。<|im_end|>\n<|im_start|>user\n请从下列电阻中选出2个传感器总线的上拉电阻，分别连接电源与传感器数据线、电源与传感器时钟线。\nD1 5.1kΩ L1 — L2(地)\nD2 4.7kΩ L3(电源) — L4(传感器时钟线)\nD3 22Ω L5 — L6\nD4 4.7kΩ L3(电源) — L7(传感器数据线)\nD5 22Ω L8 — L9\nD6 5.1kΩ L10 — L2(地)\n只列出选中的代号，用空格隔开。<|im_end|>\n<|im_start|>assistant\n",
+      "code": "LOCAL_LIMIT",
+      "seconds": 3.77
+    },
+    {
+      "name": "blind",
+      "prompt": "<|im_start|>system\n你是电路助手。仅依据局部信息选择电阻。信息不足时禁止猜测。不要输出推理或说明。<|im_end|>\n<|im_start|>user\n请从下列电阻中选出2个传感器总线的上拉电阻，分别连接电源与传感器数据线、电源与传感器时钟线。\nD1 22Ω L1 — L2\nD2 22Ω L3 — L4\nD3 4.7kΩ L5 — L6\nD4 4.7kΩ L5 — L7\nD5 5.1kΩ L8 — L9\nD6 5.1kΩ L10 — L9\n只列出选中的代号，用空格隔开。信息不足时只回复 ASK 和需要的字段 roles。<|im_end|>\n<|im_start|>assistant\n",
+      "raw": "ASK 和 roles。",
+      "input_tokens": 174,
+      "output_tokens": 5,
+      "code": "LOCAL_REPLY",
+      "seconds": 1.86
+    },
+    {
+      "name": "no_links",
+      "prompt": "<|im_start|>system\n你是电路助手。仅依据局部信息选择电阻。信息不足时禁止猜测。不要输出推理或说明。<|im_end|>\n<|im_start|>user\n请从下列电阻中选出2个传感器总线的上拉电阻，分别连接电源与传感器数据线、电源与传感器时钟线。\nD1 22Ω\nD2 22Ω\nD3 4.7kΩ\nD4 4.7kΩ\nD5 5.1kΩ\nD6 5.1kΩ\n只列出选中的代号，用空格隔开。信息不足时只回复 ASK 和需要的字段 links。<|im_end|>\n<|im_start|>assistant\n",
+      "code": "LOCAL_LIMIT",
+      "seconds": 3.44
+    }
+  ]
+}

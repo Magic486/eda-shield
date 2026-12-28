@@ -41,3 +41,9 @@ dist/
 *.mp4
 .ruff_cache/
 *.local.json
+local-*/
+result-*/
+**/session.private.json
+*.onnx
+*.safetensors
+*.whl

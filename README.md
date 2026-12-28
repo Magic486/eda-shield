@@ -10,7 +10,10 @@
 
 在仓库根目录使用 Python 3.11 或更高版本。无第三方依赖。
 
+Windows 可直接双击 [run.bat](run.bat)。页面只监听本机回环地址。首次使用请点“对照 B 板”，再查看“信息不足”，体验同意或拒绝一次补充。关闭时在启动窗口按 Ctrl+C。
+
 ```powershell
+python -m eda_shield ui
 python -m eda_shield demo
 python -m eda_shield demo allow --json
 python -m eda_shield demo locked --json
@@ -32,7 +35,19 @@ python -m unittest discover
 
 这是公开样例上的预设提案。B 是人为构造的变体。阻值只用于软件验证，PCB 没有同步，副本不可直接投产。
 
-**[复跑专业版实验](docs/NATIVE.md)** · **[自定义范围、离线导入与可选模型接口](docs/WORKFLOW.md)** · **[验收状态](docs/ACCEPTANCE.md)**
+**[复跑专业版实验](docs/NATIVE.md)** · **[自定义范围与离线导入](docs/WORKFLOW.md)** · **[模型与失败记录](docs/MODELS.md)** · **[验收状态](docs/ACCEPTANCE.md)**
+
+## 用现实工程进入复核台
+
+准备好专业版及 CLI 后，依次执行以下命令。第一条从上游下载固定版本的五个公开数据文件。已下载时跳过。第二条仅在副本读取数据。第三条允许从本机界面导入提案，并在本人确认后输出到新目录。省略 `--out` 可禁止生成工程副本。
+
+```powershell
+python -m examples.fetch envmon local-envmon
+python -m eda_shield prepare local-envmon examples/envmon.json local-task
+python -m eda_shield ui --workspace local-task --out local-result
+```
+
+导入格式见[操作说明](docs/WORKFLOW.md)。准备可选的本机中文语义模型后，可在启动命令末尾附加 `--encoder`。实测中模糊需求先暂停，明确的 I²C 需求经本地分类后，程序按局部信号角色选出 R3、R4。复核和批准后重开核对通过。[本机识别与真实改版记录](docs/semantic-run.json)。模型只分类，程序负责找器件，授权由操作人决定。OpenAI 发送路径尚未实测在线服务。
 
 ## 自制示例的场景
 
@@ -61,4 +76,4 @@ python -m unittest discover
 - [目标验收表](docs/ACCEPTANCE.md)
 - [演示视频说明草稿](docs/DEMO.md)
 
-项目拟以 Windows 版嘉立创 EDA 专业版及本地工程副本作为首个验证环境。禁止在公开 Issue、截图或提交中附带客户图纸、真实物料表、未经处理的命令日志或凭据。
+首批实测环境为 Windows 版嘉立创 EDA 专业版及本地工程副本。禁止在公开 Issue、截图或提交中附带客户图纸、真实物料表、未经处理的命令日志或凭据。

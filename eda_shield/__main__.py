@@ -18,8 +18,18 @@ def main(argv=None):
     demo.add_argument("case", choices=(*CASES, "all"), nargs="?", default="all")
     demo.add_argument("--json", action="store_true", help="显示局部视图、预设提案及本机判断")
     cli.add_commands(commands)
+    ui = commands.add_parser("ui", help="启动仅本机访问的中文复核台")
+    ui.add_argument("--workspace", help="可选，已 prepare 的真实任务。省略则为演练")
+    ui.add_argument("--out", help="真实任务交付到这个新目录。省略时只复核")
+    ui.add_argument("--encoder", nargs="?", const="", help="启用可选本地语义模型，可指定本机目录")
+    ui.add_argument("--no-open", action="store_true", help="不自动打开浏览器")
+    ui.add_argument("--port", type=int, default=0)
     args = parser.parse_args(argv)
     try:
+        if args.command == "ui":
+            from .server import start
+
+            return start(args)
         if args.command == "demo":
             results = [play(case) for case in (CASES if args.case == "all" else [args.case])]
             if args.json:

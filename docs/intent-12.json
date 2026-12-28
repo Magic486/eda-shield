@@ -1,0 +1,171 @@
+{
+  "encoder": "shibing624/text2vec-base-chinese",
+  "revision": "183bb99aa7af74355fb58d16edf8c13ae7c5433e",
+  "count": 12,
+  "correct": 7,
+  "results": [
+    {
+      "query": "帮我核对 I2C 温度模块那对 SDA 和 SCL 电阻",
+      "expected": "sensor_pullups",
+      "predicted": "sensor_pullups",
+      "correct": true,
+      "similarity": {
+        "sensor_pullups": 0.8826,
+        "usb_series": 0.6624,
+        "cc_pulldowns": 0.6751,
+        "enable_pullup": 0.6626,
+        "unknown": 0.4649
+      }
+    },
+    {
+      "query": "把两条传感器通信线上的上拉换成评审指定的那个型号",
+      "expected": "sensor_pullups",
+      "predicted": "unknown",
+      "correct": false,
+      "similarity": {
+        "sensor_pullups": 0.6832,
+        "usb_series": 0.5773,
+        "cc_pulldowns": 0.6267,
+        "enable_pullup": 0.683,
+        "unknown": 0.528
+      }
+    },
+    {
+      "query": "环境传感器读数不稳，请找总线的上拉",
+      "expected": "sensor_pullups",
+      "predicted": "unknown",
+      "correct": false,
+      "similarity": {
+        "sensor_pullups": 0.6998,
+        "usb_series": 0.6413,
+        "cc_pulldowns": 0.6082,
+        "enable_pullup": 0.6699,
+        "unknown": 0.5234
+      }
+    },
+    {
+      "query": "D+ 与 D- 串阻都在哪儿",
+      "expected": "usb_series",
+      "predicted": "usb_series",
+      "correct": true,
+      "similarity": {
+        "sensor_pullups": 0.6239,
+        "usb_series": 0.7304,
+        "cc_pulldowns": 0.622,
+        "enable_pullup": 0.6628,
+        "unknown": 0.4133
+      }
+    },
+    {
+      "query": "圈出 USB 接口两条数据线上串进去的电阻",
+      "expected": "usb_series",
+      "predicted": "usb_series",
+      "correct": true,
+      "similarity": {
+        "sensor_pullups": 0.7396,
+        "usb_series": 0.8723,
+        "cc_pulldowns": 0.6525,
+        "enable_pullup": 0.6901,
+        "unknown": 0.4323
+      }
+    },
+    {
+      "query": "把 USB-C 的 CC1 与 CC2 对地的两颗下拉列出来",
+      "expected": "cc_pulldowns",
+      "predicted": "unknown",
+      "correct": false,
+      "similarity": {
+        "sensor_pullups": 0.742,
+        "usb_series": 0.7723,
+        "cc_pulldowns": 0.7815,
+        "enable_pullup": 0.6726,
+        "unknown": 0.5238
+      }
+    },
+    {
+      "query": "找 C 口 CC 线上接地的阻值",
+      "expected": "cc_pulldowns",
+      "predicted": "unknown",
+      "correct": false,
+      "similarity": {
+        "sensor_pullups": 0.6501,
+        "usb_series": 0.6943,
+        "cc_pulldowns": 0.763,
+        "enable_pullup": 0.7162,
+        "unknown": 0.4271
+      }
+    },
+    {
+      "query": "主控 EN 到电源的那颗是哪个",
+      "expected": "enable_pullup",
+      "predicted": "enable_pullup",
+      "correct": true,
+      "similarity": {
+        "sensor_pullups": 0.6531,
+        "usb_series": 0.6566,
+        "cc_pulldowns": 0.612,
+        "enable_pullup": 0.7388,
+        "unknown": 0.4084
+      }
+    },
+    {
+      "query": "使能脚的上拉需要换个值",
+      "expected": "enable_pullup",
+      "predicted": "unknown",
+      "correct": false,
+      "similarity": {
+        "sensor_pullups": 0.5324,
+        "usb_series": 0.4679,
+        "cc_pulldowns": 0.5075,
+        "enable_pullup": 0.5684,
+        "unknown": 0.4371
+      }
+    },
+    {
+      "query": "这块板的贴片电阻改一下",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "correct": true,
+      "similarity": {
+        "sensor_pullups": 0.5732,
+        "usb_series": 0.5728,
+        "cc_pulldowns": 0.632,
+        "enable_pullup": 0.6805,
+        "unknown": 0.4459
+      }
+    },
+    {
+      "query": "检查复位脚的下拉，并把 LED 改成蓝色",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "correct": true,
+      "similarity": {
+        "sensor_pullups": 0.5254,
+        "usb_series": 0.4905,
+        "cc_pulldowns": 0.5291,
+        "enable_pullup": 0.593,
+        "unknown": 0.4931
+      }
+    },
+    {
+      "query": "USB 串阻或者传感器上拉，等客户再确认",
+      "expected": "unknown",
+      "predicted": "unknown",
+      "correct": true,
+      "similarity": {
+        "sensor_pullups": 0.7169,
+        "usb_series": 0.7542,
+        "cc_pulldowns": 0.6612,
+        "enable_pullup": 0.7158,
+        "unknown": 0.5863
+      }
+    }
+  ],
+  "first_query_replay": {
+    "allow": "REVIEW",
+    "locked": "PROTECTED",
+    "ask": "NEEDS_FIELD"
+  },
+  "cold_load_seconds": 23.39,
+  "batch_seconds": 0.52
+}
