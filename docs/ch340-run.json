@@ -1,0 +1,40 @@
+{
+  "input_revision": "7de37d832af685beee77ad88bb7eafa361cdf895d0a077b57ad9009fc576cc2b",
+  "changes": [
+    {
+      "ref": "R1",
+      "op": "renumber",
+      "old": "R1",
+      "new": "R101",
+      "template": "",
+      "from_sku": "C25905",
+      "to_sku": "C25905"
+    }
+  ],
+  "reopened": true,
+  "checks": {
+    "components": 10,
+    "pins": 54,
+    "bom_components": 10,
+    "source_equal_to_plan": true,
+    "netlist_equal_to_plan": true,
+    "bom_equal_to_plan": true
+  },
+  "original_unchanged": true,
+  "diagnostics": {
+    "mode": "HALF_OFFLINE",
+    "format": {
+      "error": 0,
+      "warning": 1,
+      "info": 1,
+      "byCode": {
+        "COMPANION_MISSING": 1,
+        "REF_UNVERIFIABLE": 1
+      }
+    }
+  },
+  "scenario": "CH340-3V3-Mini / rename",
+  "provider": "offline preset",
+  "replay": "CLOSED",
+  "seconds": 143.3
+}

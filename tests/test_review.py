@@ -2,7 +2,6 @@ import unittest
 from copy import deepcopy
 
 from eda_shield.common import Stop, canonical, parse
-from eda_shield.domain import Task
 from eda_shield.examples import example_proposal, play, sample
 from eda_shield.review import authorized, expected_board, review, supplement
 

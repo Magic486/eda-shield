@@ -1,9 +1,11 @@
 """Run from a checkout with python -m eda_shield."""
 
 import argparse
+import csv
 import sys
 
 from . import __version__
+from . import commands as cli
 from .common import Stop, pretty
 from .examples import CASES, play
 
@@ -15,6 +17,7 @@ def main(argv=None):
     demo = commands.add_parser("demo", help="离线运行自制样例，不调用模型或 EDA")
     demo.add_argument("case", choices=(*CASES, "all"), nargs="?", default="all")
     demo.add_argument("--json", action="store_true", help="显示局部视图、预设提案及本机判断")
+    cli.add_commands(commands)
     args = parser.parse_args(argv)
     try:
         if args.command == "demo":
@@ -29,10 +32,20 @@ def main(argv=None):
                     if "simulated_copy" in result:
                         print("模拟副本", result["simulated_copy"])
             return 0
+        return cli.run(args)
     except Stop as exc:
         print(f"{exc.code}  {exc.detail}", file=sys.stderr)
         return 2
-    except (OSError, UnicodeError, KeyError, TypeError, ValueError, IndexError):
+    except (
+        OSError,
+        UnicodeError,
+        KeyError,
+        TypeError,
+        ValueError,
+        IndexError,
+        csv.Error,
+        AttributeError,
+    ):
         print("INPUT  文件或数据无效，无法完成。请检查工程、路径与 JSON 格式。", file=sys.stderr)
         return 2
 

@@ -1,0 +1,59 @@
+{
+  "scenario": "EnvMon-v3 / controlled fixture",
+  "provider": "offline preset",
+  "local_change": "J4.2 GPIO0 -> I2C_SCL",
+  "differing_pins": 1,
+  "identical_preview": true,
+  "identical_proposal": true,
+  "B": {
+    "review": "PROTECTED",
+    "delivered": false,
+    "revision": "02c7eea2d039661aad37c0687c9b4807ca5719ccb3e9774eb7fcad6504eb7dac"
+  },
+  "A": {
+    "input_revision": "ece016ff7116ab7c871fd23366452e345bdc49e26bf36121c6046e1d52543c20",
+    "changes": [
+      {
+        "ref": "R3",
+        "op": "replace",
+        "old": "4.7kΩ",
+        "new": "10kΩ",
+        "template": "R9",
+        "from_sku": "C23162",
+        "to_sku": "C25804"
+      },
+      {
+        "ref": "R4",
+        "op": "replace",
+        "old": "4.7kΩ",
+        "new": "10kΩ",
+        "template": "R9",
+        "from_sku": "C23162",
+        "to_sku": "C25804"
+      }
+    ],
+    "original_unchanged": true,
+    "reopened": true,
+    "checks": {
+      "components": 30,
+      "pins": 156,
+      "bom_components": 30,
+      "source_equal_to_plan": true,
+      "netlist_equal_to_plan": true,
+      "bom_equal_to_plan": true
+    },
+    "diagnostics": {
+      "mode": "HALF_OFFLINE",
+      "format": {
+        "error": 0,
+        "warning": 1,
+        "info": 1,
+        "byCode": {
+          "COMPANION_MISSING": 1,
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    }
+  },
+  "seconds": 186.8
+}

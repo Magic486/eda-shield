@@ -1,0 +1,9 @@
+{
+  "task": { "job": "sensor_pullups", "op": "replace", "count": 2, "target": "10kΩ" },
+  "visible": ["R1", "R2", "R3", "R4", "R7", "R8"],
+  "fields": ["value", "links", "roles"],
+  "roles": { "3V3": "supply", "I2C_SDA": "sensor_data", "I2C_SCL": "sensor_clock", "GND": "ground" },
+  "grants": { "R3": { "op": "replace", "to": "R9" }, "R4": { "op": "replace", "to": "R9" } },
+  "protect_nets": ["EN"],
+  "protect_pins": [["J4", "2"]]
+}

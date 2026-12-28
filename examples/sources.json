@@ -1,0 +1,28 @@
+{
+  "envmon": {
+    "repo": "WXFffff666/envmon",
+    "revision": "ccb7ccaa8c1e30a428f1ec6712163128324ae328",
+    "prefix": "eda/EnvMon-v3/",
+    "files": {
+      "EnvMon-v3.eprj3": "0c659e44c3deea93542b8b06f1497e09c9d3090bf5f8a9cb8efc71c5b8886468",
+      "panel/Panel1.epan2": "b0076be8cd0fb181d5c9f72c20b87ecac9f01c95ae56a0c2db37c9149ad89435",
+      "pcb/PCB-EnvMon.epcb2": "4b4aac9241a866a86ba275f3b22676e8b74026c28dd89bd644c4010bb6d13773",
+      "sch/SCH-EnvMon/P1.esch2": "44ac45064b073f475e52e8b9cf0cccf76aceef5ea815cdbb7690724a2b23e1b5",
+      "sch/SCH-EnvMon/SCH-EnvMon.ecfg": "a679e944ae4d6cd0ebaa7e2216717a8bbb2c1fe3fb262d1ce6b99124d0d0200d"
+    },
+    "inventory": "ece016ff7116ab7c871fd23366452e345bdc49e26bf36121c6046e1d52543c20"
+  },
+  "ch340": {
+    "repo": "gjjjjjjjjjy/easyboard",
+    "revision": "6221e1259ba8598bc1a2f08e512027e21e41c1b8",
+    "prefix": "examples/ch340-3v3-mini/eda-project/",
+    "files": {
+      "ch340-3v3-mini.eprj3": "21a8d31613ea353232baac4c20b0afb6e3ad08ac9ef6c6585a2fb0921a2f1115",
+      "panel/Panel1.epan2": "eba0da0abbaf0287488d87ee8a02d77ab325bc626c8731e851938c9ed95a668d",
+      "pcb/PCB1.epcb2": "3c8f149d38aabf6e06f34b6da061ef7252ef0b193167250e03602223c167fe87",
+      "sch/Schematic1/P1.esch2": "aed44ac38defc51c441e918ad205b4f8d9076b516539a583dc018c485fb122eb",
+      "sch/Schematic1/Schematic1.ecfg": "4bcebb5da1131f8015d3e1d5ca55720908f3ded76a37c47fbb11c901ee5d20b7"
+    },
+    "inventory": "7de37d832af685beee77ad88bb7eafa361cdf895d0a077b57ad9009fc576cc2b"
+  }
+}

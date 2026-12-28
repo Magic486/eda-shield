@@ -1,0 +1,9 @@
+{
+  "task": { "job": "selected", "op": "renumber", "count": 1, "target": "assigned" },
+  "visible": ["R1"],
+  "fields": ["value", "links"],
+  "roles": {},
+  "grants": { "R1": { "op": "renumber", "to": "R101" } },
+  "protect_nets": ["CC2"],
+  "protect_pins": []
+}
