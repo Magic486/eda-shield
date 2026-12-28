@@ -100,7 +100,7 @@ def validate_policy(board, policy):
     shape(
         policy,
         ("task", "visible", "fields", "roles", "grants", "protect_nets", "protect_pins"),
-        optional=("required_roles",),
+        optional=("required_roles", "required_values", "chain_ends"),
         code="POLICY",
     )
     task = policy["task"]
@@ -150,6 +150,23 @@ def validate_policy(board, policy):
             and set(labels) <= set(roles.values()),
             "SIGNAL_POLICY",
             "每个目标需有一个已标注的明确用途，同一次改版中不能重复。",
+        )
+    if "required_values" in policy:
+        values = policy["required_values"]
+        require(
+            isinstance(values, list)
+            and len(values) == task["count"]
+            and all(text_matches(VALUE, v) for v in values),
+            "VALUE_POLICY",
+            "原阻值条件应按目标数量填写，允许相同的值重复出现。",
+        )
+    if "chain_ends" in policy:
+        ends = policy["chain_ends"]
+        unique_strings(ends, "CHAIN_POLICY")
+        require(
+            task["count"] == len(ends) == 2 and set(ends) <= nets,
+            "CHAIN_POLICY",
+            "仅支持两颗电阻，需指定两个不同且存在的外端网络。",
         )
     require(isinstance(policy["protect_pins"], list), "POLICY", "请检查保护引脚。")
     for pin in policy["protect_pins"]:

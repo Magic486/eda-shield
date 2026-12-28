@@ -106,9 +106,27 @@ def _check_item(task, item, locks):
     return Change(ref, op, part["value"], new, to, sku, donor["sku"])
 
 
-def _check_signals(task, changes):
+def _check_constraints(task, changes):
     """An optional local constraint, independent of the visibility of role labels."""
     policy = task.policy
+    parts = [task.board["parts"][c.ref] for c in changes]
+    if "required_values" in policy:
+        require(
+            sorted(p["value"] for p in parts) == sorted(policy["required_values"]),
+            "VALUE_MISMATCH",
+            "候选的原阻值组合与授权条件不同。",
+        )
+    if "chain_ends" in policy:
+        # This checks adjacency, not the electrical behavior or loading of the junction.
+        left, right = (set(p["pins"].values()) for p in parts)
+        require(
+            len(left) == len(right) == 2
+            and all(n.strip() for n in left | right)
+            and len(left & right) == 1
+            and left ^ right == set(policy["chain_ends"]),
+            "CHAIN_MISMATCH",
+            "两颗电阻未共享唯一中点，或外端没有连接指定网络。",
+        )
     if "required_roles" not in policy:
         return
     matches = set()
@@ -165,7 +183,7 @@ def review(task: Task, proposal, current_revision: str) -> Decision:
         changes = tuple(_check_item(task, item, locks) for item in items)
         require(len({c.ref for c in changes}) == len(items), "REPEATED", "同一对象不得出现两次。")
         require(len(changes) == task.policy["task"]["count"], "COUNT", "提案数量与任务要求不符。")
-        _check_signals(task, changes)
+        _check_constraints(task, changes)
         if task.policy["task"]["op"] == "identify":
             return Decision("read", "READ_ONLY", "只读候选，需由工程师确认判断。", changes)
         require(

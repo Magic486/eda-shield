@@ -173,6 +173,8 @@ function scope(){
     panel("工作区授权",`<div class="hint">本机工作区固定了授权范围。修改范围须重新运行 prepare。</div>
       <p>保护网络与端点</p><pre>${esc(json(s.locks))}</pre>
       <p>本机要求的目标用途</p><pre>${esc(s.required_roles?.map(k=>roles[k]||k).join("、")||"未额外限制信号用途")}</pre>
+      <p>本机要求的原阻值</p><pre>${esc(s.required_values?.join("、")||"未额外限制原阻值")}</pre>
+      <p>两颗电阻共用中点时的外端网络</p><pre>${esc(s.chain_ends?.join(" → 共同中点 → ")||"未额外限制连接关系")}</pre>
       <p>当前工作区</p><pre>${esc(s.workspace)}</pre>
       <p>目标目录</p><pre>${esc(s.destination||"未指定，只读复核")}</pre>`);
     return;
