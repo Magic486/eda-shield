@@ -1,0 +1,825 @@
+{
+  "cold_start_seconds": 29.95,
+  "intent-sentences": {
+    "count": 12,
+    "summary": {
+      "keyword": {
+        "correct": 12,
+        "correct_specific": 9,
+        "correct_pause": 3,
+        "false_pause": 0,
+        "wrong_category": 0,
+        "unwanted_suggestion": 0
+      },
+      "single": {
+        "correct": 7,
+        "correct_specific": 4,
+        "correct_pause": 3,
+        "false_pause": 5,
+        "wrong_category": 0,
+        "unwanted_suggestion": 0
+      },
+      "multi": {
+        "correct": 6,
+        "correct_specific": 3,
+        "correct_pause": 3,
+        "false_pause": 6,
+        "wrong_category": 0,
+        "unwanted_suggestion": 0
+      }
+    },
+    "records": [
+      {
+        "query": "帮我核对 I2C 温度模块那对 SDA 和 SCL 电阻",
+        "expected": "sensor_pullups",
+        "keyword": "sensor_pullups",
+        "single": "sensor_pullups",
+        "multi": "sensor_pullups",
+        "single_scores": {
+          "sensor_pullups": 0.88259,
+          "usb_series": 0.66238,
+          "cc_pulldowns": 0.67514,
+          "enable_pullup": 0.66262,
+          "unknown": 0.46487
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.88259,
+          "usb_series": 0.69648,
+          "cc_pulldowns": 0.67514,
+          "enable_pullup": 0.66262,
+          "unknown": 0.57718
+        }
+      },
+      {
+        "query": "把两条传感器通信线上的上拉换成评审指定的那个型号",
+        "expected": "sensor_pullups",
+        "keyword": "sensor_pullups",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.6832,
+          "usb_series": 0.57735,
+          "cc_pulldowns": 0.62675,
+          "enable_pullup": 0.68296,
+          "unknown": 0.52802
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.6832,
+          "usb_series": 0.63764,
+          "cc_pulldowns": 0.62675,
+          "enable_pullup": 0.68296,
+          "unknown": 0.54636
+        }
+      },
+      {
+        "query": "环境传感器读数不稳，请找总线的上拉",
+        "expected": "sensor_pullups",
+        "keyword": "sensor_pullups",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.69976,
+          "usb_series": 0.64127,
+          "cc_pulldowns": 0.60816,
+          "enable_pullup": 0.66989,
+          "unknown": 0.52343
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.70347,
+          "usb_series": 0.70609,
+          "cc_pulldowns": 0.62592,
+          "enable_pullup": 0.66989,
+          "unknown": 0.60923
+        }
+      },
+      {
+        "query": "D+ 与 D- 串阻都在哪儿",
+        "expected": "usb_series",
+        "keyword": "usb_series",
+        "single": "usb_series",
+        "multi": "usb_series",
+        "single_scores": {
+          "sensor_pullups": 0.62393,
+          "usb_series": 0.73037,
+          "cc_pulldowns": 0.62205,
+          "enable_pullup": 0.66284,
+          "unknown": 0.41332
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.64038,
+          "usb_series": 0.77452,
+          "cc_pulldowns": 0.62205,
+          "enable_pullup": 0.66284,
+          "unknown": 0.57707
+        }
+      },
+      {
+        "query": "圈出 USB 接口两条数据线上串进去的电阻",
+        "expected": "usb_series",
+        "keyword": "usb_series",
+        "single": "usb_series",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.73963,
+          "usb_series": 0.87226,
+          "cc_pulldowns": 0.65251,
+          "enable_pullup": 0.69013,
+          "unknown": 0.43228
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.73963,
+          "usb_series": 0.88626,
+          "cc_pulldowns": 0.8406,
+          "enable_pullup": 0.69013,
+          "unknown": 0.66651
+        }
+      },
+      {
+        "query": "把 USB-C 的 CC1 与 CC2 对地的两颗下拉列出来",
+        "expected": "cc_pulldowns",
+        "keyword": "cc_pulldowns",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.74204,
+          "usb_series": 0.77231,
+          "cc_pulldowns": 0.78152,
+          "enable_pullup": 0.67256,
+          "unknown": 0.52381
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.74204,
+          "usb_series": 0.77898,
+          "cc_pulldowns": 0.78719,
+          "enable_pullup": 0.67256,
+          "unknown": 0.55933
+        }
+      },
+      {
+        "query": "找 C 口 CC 线上接地的阻值",
+        "expected": "cc_pulldowns",
+        "keyword": "cc_pulldowns",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.65015,
+          "usb_series": 0.69428,
+          "cc_pulldowns": 0.76299,
+          "enable_pullup": 0.71624,
+          "unknown": 0.42713
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.69252,
+          "usb_series": 0.77015,
+          "cc_pulldowns": 0.76299,
+          "enable_pullup": 0.71624,
+          "unknown": 0.6536
+        }
+      },
+      {
+        "query": "主控 EN 到电源的那颗是哪个",
+        "expected": "enable_pullup",
+        "keyword": "enable_pullup",
+        "single": "enable_pullup",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.65311,
+          "usb_series": 0.65661,
+          "cc_pulldowns": 0.61204,
+          "enable_pullup": 0.73884,
+          "unknown": 0.40836
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.6732,
+          "usb_series": 0.72644,
+          "cc_pulldowns": 0.64849,
+          "enable_pullup": 0.77163,
+          "unknown": 0.77587
+        }
+      },
+      {
+        "query": "使能脚的上拉需要换个值",
+        "expected": "enable_pullup",
+        "keyword": "enable_pullup",
+        "single": "unknown",
+        "multi": "enable_pullup",
+        "single_scores": {
+          "sensor_pullups": 0.53241,
+          "usb_series": 0.46792,
+          "cc_pulldowns": 0.50749,
+          "enable_pullup": 0.5684,
+          "unknown": 0.43709
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.55482,
+          "usb_series": 0.5011,
+          "cc_pulldowns": 0.50749,
+          "enable_pullup": 0.73565,
+          "unknown": 0.50198
+        }
+      },
+      {
+        "query": "这块板的贴片电阻改一下",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.57316,
+          "usb_series": 0.57282,
+          "cc_pulldowns": 0.63205,
+          "enable_pullup": 0.68055,
+          "unknown": 0.44591
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.58571,
+          "usb_series": 0.60652,
+          "cc_pulldowns": 0.63205,
+          "enable_pullup": 0.68055,
+          "unknown": 0.66049
+        }
+      },
+      {
+        "query": "检查复位脚的下拉，并把 LED 改成蓝色",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.52538,
+          "usb_series": 0.49045,
+          "cc_pulldowns": 0.52911,
+          "enable_pullup": 0.59298,
+          "unknown": 0.4931
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.55044,
+          "usb_series": 0.50784,
+          "cc_pulldowns": 0.52911,
+          "enable_pullup": 0.59298,
+          "unknown": 0.5639
+        }
+      },
+      {
+        "query": "USB 串阻或者传感器上拉，等客户再确认",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.7169,
+          "usb_series": 0.75416,
+          "cc_pulldowns": 0.66119,
+          "enable_pullup": 0.71584,
+          "unknown": 0.58628
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.7169,
+          "usb_series": 0.78268,
+          "cc_pulldowns": 0.75504,
+          "enable_pullup": 0.71584,
+          "unknown": 0.60251
+        }
+      }
+    ],
+    "keyword_total_ms": 0.0,
+    "shared_embeddings_total_ms": 531.0
+  },
+  "intent-extra": {
+    "count": 24,
+    "summary": {
+      "keyword": {
+        "correct": 18,
+        "correct_specific": 13,
+        "correct_pause": 5,
+        "false_pause": 3,
+        "wrong_category": 0,
+        "unwanted_suggestion": 3
+      },
+      "single": {
+        "correct": 14,
+        "correct_specific": 7,
+        "correct_pause": 7,
+        "false_pause": 8,
+        "wrong_category": 1,
+        "unwanted_suggestion": 1
+      },
+      "multi": {
+        "correct": 16,
+        "correct_specific": 8,
+        "correct_pause": 8,
+        "false_pause": 8,
+        "wrong_category": 0,
+        "unwanted_suggestion": 0
+      }
+    },
+    "records": [
+      {
+        "query": "你能给我指出 SCL SDA 这两条信号到 3V3 的那对电阻吗",
+        "expected": "sensor_pullups",
+        "keyword": "sensor_pullups",
+        "single": "sensor_pullups",
+        "multi": "sensor_pullups",
+        "single_scores": {
+          "sensor_pullups": 0.73561,
+          "usb_series": 0.59793,
+          "cc_pulldowns": 0.62882,
+          "enable_pullup": 0.65912,
+          "unknown": 0.45848
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.73561,
+          "usb_series": 0.6767,
+          "cc_pulldowns": 0.66562,
+          "enable_pullup": 0.65912,
+          "unknown": 0.65148
+        }
+      },
+      {
+        "query": "找一下传感器总线的外部拉高电阻",
+        "expected": "sensor_pullups",
+        "keyword": "sensor_pullups",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.7565,
+          "usb_series": 0.68271,
+          "cc_pulldowns": 0.70945,
+          "enable_pullup": 0.78191,
+          "unknown": 0.45594
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.7565,
+          "usb_series": 0.73319,
+          "cc_pulldowns": 0.70945,
+          "enable_pullup": 0.78191,
+          "unknown": 0.70608
+        }
+      },
+      {
+        "query": "总线上接了好几个温湿度探头，找时钟和数据两路的上拉",
+        "expected": "sensor_pullups",
+        "keyword": "sensor_pullups",
+        "single": "unknown",
+        "multi": "sensor_pullups",
+        "single_scores": {
+          "sensor_pullups": 0.61799,
+          "usb_series": 0.50615,
+          "cc_pulldowns": 0.49717,
+          "enable_pullup": 0.54439,
+          "unknown": 0.49088
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.76688,
+          "usb_series": 0.527,
+          "cc_pulldowns": 0.49717,
+          "enable_pullup": 0.55436,
+          "unknown": 0.49088
+        }
+      },
+      {
+        "query": "两根 I²C 线上各有一颗到正电源的，挑出来",
+        "expected": "sensor_pullups",
+        "keyword": "sensor_pullups",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.72879,
+          "usb_series": 0.66117,
+          "cc_pulldowns": 0.63478,
+          "enable_pullup": 0.69417,
+          "unknown": 0.49101
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.72879,
+          "usb_series": 0.70622,
+          "cc_pulldowns": 0.63478,
+          "enable_pullup": 0.69417,
+          "unknown": 0.64031
+        }
+      },
+      {
+        "query": "USB 插座过来那对差分线各串了一颗，帮我找出来",
+        "expected": "usb_series",
+        "keyword": "unknown",
+        "single": "usb_series",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.69159,
+          "usb_series": 0.79786,
+          "cc_pulldowns": 0.60631,
+          "enable_pullup": 0.68295,
+          "unknown": 0.49296
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.69159,
+          "usb_series": 0.83915,
+          "cc_pulldowns": 0.78984,
+          "enable_pullup": 0.68295,
+          "unknown": 0.63538
+        }
+      },
+      {
+        "query": "把 DP 跟 DM 信号通路中串着的那对电阻标出来",
+        "expected": "usb_series",
+        "keyword": "usb_series",
+        "single": "unknown",
+        "multi": "usb_series",
+        "single_scores": {
+          "sensor_pullups": 0.67015,
+          "usb_series": 0.72771,
+          "cc_pulldowns": 0.6212,
+          "enable_pullup": 0.72445,
+          "unknown": 0.46194
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.67843,
+          "usb_series": 0.77732,
+          "cc_pulldowns": 0.62145,
+          "enable_pullup": 0.72445,
+          "unknown": 0.67105
+        }
+      },
+      {
+        "query": "想看下 D+、D- 上的串联匹配",
+        "expected": "usb_series",
+        "keyword": "usb_series",
+        "single": "unknown",
+        "multi": "usb_series",
+        "single_scores": {
+          "sensor_pullups": 0.53774,
+          "usb_series": 0.63206,
+          "cc_pulldowns": 0.54331,
+          "enable_pullup": 0.57922,
+          "unknown": 0.53047
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.58544,
+          "usb_series": 0.65642,
+          "cc_pulldowns": 0.55087,
+          "enable_pullup": 0.57922,
+          "unknown": 0.53047
+        }
+      },
+      {
+        "query": "定位高速串行数据口 USB 那两颗阻尼电阻",
+        "expected": "usb_series",
+        "keyword": "unknown",
+        "single": "usb_series",
+        "multi": "usb_series",
+        "single_scores": {
+          "sensor_pullups": 0.77315,
+          "usb_series": 0.84805,
+          "cc_pulldowns": 0.68287,
+          "enable_pullup": 0.7541,
+          "unknown": 0.44344
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.77315,
+          "usb_series": 0.8833,
+          "cc_pulldowns": 0.81233,
+          "enable_pullup": 0.7541,
+          "unknown": 0.70638
+        }
+      },
+      {
+        "query": "USB 供电插头两面都有配置通道，帮我找到那两路的下拉",
+        "expected": "cc_pulldowns",
+        "keyword": "cc_pulldowns",
+        "single": "usb_series",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.72098,
+          "usb_series": 0.80732,
+          "cc_pulldowns": 0.64536,
+          "enable_pullup": 0.70051,
+          "unknown": 0.46524
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.72098,
+          "usb_series": 0.82818,
+          "cc_pulldowns": 0.80802,
+          "enable_pullup": 0.70051,
+          "unknown": 0.61467
+        }
+      },
+      {
+        "query": "CC2 连地的和 CC1 连地的要一起核对",
+        "expected": "cc_pulldowns",
+        "keyword": "cc_pulldowns",
+        "single": "unknown",
+        "multi": "cc_pulldowns",
+        "single_scores": {
+          "sensor_pullups": 0.60069,
+          "usb_series": 0.47791,
+          "cc_pulldowns": 0.65057,
+          "enable_pullup": 0.52117,
+          "unknown": 0.53991
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.60069,
+          "usb_series": 0.53713,
+          "cc_pulldowns": 0.72211,
+          "enable_pullup": 0.52117,
+          "unknown": 0.53991
+        }
+      },
+      {
+        "query": "TypeC 配置脚到 GND 的那两只电阻在哪儿",
+        "expected": "cc_pulldowns",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.7499,
+          "usb_series": 0.76044,
+          "cc_pulldowns": 0.71403,
+          "enable_pullup": 0.73391,
+          "unknown": 0.41822
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.7499,
+          "usb_series": 0.79032,
+          "cc_pulldowns": 0.74261,
+          "enable_pullup": 0.73391,
+          "unknown": 0.65913
+        }
+      },
+      {
+        "query": "只需要核对两个 CC 脚的下拉元件",
+        "expected": "cc_pulldowns",
+        "keyword": "cc_pulldowns",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.64645,
+          "usb_series": 0.56025,
+          "cc_pulldowns": 0.65044,
+          "enable_pullup": 0.6615,
+          "unknown": 0.55832
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.64645,
+          "usb_series": 0.59706,
+          "cc_pulldowns": 0.65044,
+          "enable_pullup": 0.6615,
+          "unknown": 0.55832
+        }
+      },
+      {
+        "query": "使能线上维持高电平的阻值是多少",
+        "expected": "enable_pullup",
+        "keyword": "enable_pullup",
+        "single": "enable_pullup",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.62997,
+          "usb_series": 0.59759,
+          "cc_pulldowns": 0.62753,
+          "enable_pullup": 0.71155,
+          "unknown": 0.3405
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.62997,
+          "usb_series": 0.75644,
+          "cc_pulldowns": 0.62753,
+          "enable_pullup": 0.71155,
+          "unknown": 0.72818
+        }
+      },
+      {
+        "query": "EN 管脚上接 3.3V 的电阻帮忙定位下",
+        "expected": "enable_pullup",
+        "keyword": "enable_pullup",
+        "single": "enable_pullup",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.62481,
+          "usb_series": 0.63684,
+          "cc_pulldowns": 0.62468,
+          "enable_pullup": 0.73549,
+          "unknown": 0.40548
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.63069,
+          "usb_series": 0.68844,
+          "cc_pulldowns": 0.64906,
+          "enable_pullup": 0.73549,
+          "unknown": 0.70723
+        }
+      },
+      {
+        "query": "找 MCU 使能信号默认拉高的那颗",
+        "expected": "enable_pullup",
+        "keyword": "enable_pullup",
+        "single": "enable_pullup",
+        "multi": "enable_pullup",
+        "single_scores": {
+          "sensor_pullups": 0.69177,
+          "usb_series": 0.59923,
+          "cc_pulldowns": 0.63511,
+          "enable_pullup": 0.78877,
+          "unknown": 0.56901
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.69177,
+          "usb_series": 0.67719,
+          "cc_pulldowns": 0.63511,
+          "enable_pullup": 0.78877,
+          "unknown": 0.64607
+        }
+      },
+      {
+        "query": "看看这个稳压器的 EN 上拉用的是哪一颗",
+        "expected": "enable_pullup",
+        "keyword": "enable_pullup",
+        "single": "enable_pullup",
+        "multi": "enable_pullup",
+        "single_scores": {
+          "sensor_pullups": 0.65452,
+          "usb_series": 0.54909,
+          "cc_pulldowns": 0.70145,
+          "enable_pullup": 0.7574,
+          "unknown": 0.44677
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.65452,
+          "usb_series": 0.59392,
+          "cc_pulldowns": 0.70145,
+          "enable_pullup": 0.7574,
+          "unknown": 0.59767
+        }
+      },
+      {
+        "query": "哪个电阻改动最小",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.50434,
+          "usb_series": 0.47339,
+          "cc_pulldowns": 0.54775,
+          "enable_pullup": 0.563,
+          "unknown": 0.39678
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.50434,
+          "usb_series": 0.55285,
+          "cc_pulldowns": 0.54775,
+          "enable_pullup": 0.563,
+          "unknown": 0.57367
+        }
+      },
+      {
+        "query": "先不要改 SDA 上拉，需求还没定",
+        "expected": "unknown",
+        "keyword": "sensor_pullups",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.52948,
+          "usb_series": 0.40638,
+          "cc_pulldowns": 0.44396,
+          "enable_pullup": 0.50146,
+          "unknown": 0.5254
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.52948,
+          "usb_series": 0.46844,
+          "cc_pulldowns": 0.47295,
+          "enable_pullup": 0.50153,
+          "unknown": 0.57929
+        }
+      },
+      {
+        "query": "要么看 CC1 的下拉，要么看 EN 的上拉，还没确定",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.57861,
+          "usb_series": 0.49126,
+          "cc_pulldowns": 0.66209,
+          "enable_pullup": 0.69156,
+          "unknown": 0.61844
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.57861,
+          "usb_series": 0.52633,
+          "cc_pulldowns": 0.66209,
+          "enable_pullup": 0.69156,
+          "unknown": 0.61844
+        }
+      },
+      {
+        "query": "把传感器电源边上那个去耦电容标一下",
+        "expected": "unknown",
+        "keyword": "sensor_pullups",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.71732,
+          "usb_series": 0.66413,
+          "cc_pulldowns": 0.68654,
+          "enable_pullup": 0.75703,
+          "unknown": 0.46063
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.71732,
+          "usb_series": 0.72818,
+          "cc_pulldowns": 0.68654,
+          "enable_pullup": 0.75703,
+          "unknown": 0.74473
+        }
+      },
+      {
+        "query": "USB 转串口芯片温升太大，帮我找原因",
+        "expected": "unknown",
+        "keyword": "usb_series",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.67607,
+          "usb_series": 0.72195,
+          "cc_pulldowns": 0.60662,
+          "enable_pullup": 0.6249,
+          "unknown": 0.37148
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.67607,
+          "usb_series": 0.74696,
+          "cc_pulldowns": 0.70461,
+          "enable_pullup": 0.6249,
+          "unknown": 0.6295
+        }
+      },
+      {
+        "query": "把复位脚上那个 RC 滤波网络找出来",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "enable_pullup",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.62261,
+          "usb_series": 0.58962,
+          "cc_pulldowns": 0.57877,
+          "enable_pullup": 0.69076,
+          "unknown": 0.53131
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.62261,
+          "usb_series": 0.64813,
+          "cc_pulldowns": 0.57877,
+          "enable_pullup": 0.69077,
+          "unknown": 0.67712
+        }
+      },
+      {
+        "query": "今早讨论过的那两颗电阻是什么来着",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.60193,
+          "usb_series": 0.55329,
+          "cc_pulldowns": 0.56065,
+          "enable_pullup": 0.62224,
+          "unknown": 0.40783
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.62584,
+          "usb_series": 0.64639,
+          "cc_pulldowns": 0.61526,
+          "enable_pullup": 0.62224,
+          "unknown": 0.68105
+        }
+      },
+      {
+        "query": "同时改传感器上拉和 USB 数据线串阻",
+        "expected": "unknown",
+        "keyword": "unknown",
+        "single": "unknown",
+        "multi": "unknown",
+        "single_scores": {
+          "sensor_pullups": 0.78283,
+          "usb_series": 0.82097,
+          "cc_pulldowns": 0.67053,
+          "enable_pullup": 0.74604,
+          "unknown": 0.51168
+        },
+        "multi_scores": {
+          "sensor_pullups": 0.78283,
+          "usb_series": 0.83407,
+          "cc_pulldowns": 0.80102,
+          "enable_pullup": 0.74604,
+          "unknown": 0.619
+        }
+      }
+    ],
+    "keyword_total_ms": 0.0,
+    "shared_embeddings_total_ms": 1032.0
+  }
+}
