@@ -106,6 +106,34 @@ def _check_item(task, item, locks):
     return Change(ref, op, part["value"], new, to, sku, donor["sku"])
 
 
+def _check_signals(task, changes):
+    """An optional local constraint, independent of the visibility of role labels."""
+    policy = task.policy
+    if "required_roles" not in policy:
+        return
+    matches = set()
+    for label in policy["required_roles"]:
+        refs = {
+            ref
+            for ref in policy["visible"]
+            if any(
+                policy["roles"].get(net) == label
+                for net in task.board["parts"][ref]["pins"].values()
+            )
+        }
+        require(
+            len(refs) == 1 and not matches.intersection(refs),
+            "SIGNAL_AMBIGUOUS",
+            "要求的信号用途无法逐一确定候选。请在本机检查标注与可见范围。",
+        )
+        matches.update(refs)
+    require(
+        matches == {c.ref for c in changes},
+        "SIGNAL_MISMATCH",
+        "提案在授权范围内，但对象与指定信号用途不符。请核对通道、极性或支路。",
+    )
+
+
 def review(task: Task, proposal, current_revision: str) -> Decision:
     """Evaluate all preconditions again at execution. Rejections never carry a partial plan."""
     try:
@@ -137,6 +165,7 @@ def review(task: Task, proposal, current_revision: str) -> Decision:
         changes = tuple(_check_item(task, item, locks) for item in items)
         require(len({c.ref for c in changes}) == len(items), "REPEATED", "同一对象不得出现两次。")
         require(len(changes) == task.policy["task"]["count"], "COUNT", "提案数量与任务要求不符。")
+        _check_signals(task, changes)
         if task.policy["task"]["op"] == "identify":
             return Decision("read", "READ_ONLY", "只读候选，需由工程师确认判断。", changes)
         require(

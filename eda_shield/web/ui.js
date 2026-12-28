@@ -13,7 +13,10 @@ const cases={
 };
 const jobs={sensor_pullups:"传感器总线上拉",usb_series:"USB 数据线串阻",cc_pulldowns:"CC 下拉",enable_pullup:"使能上拉",selected:"指定电阻",unknown:"暂不确定"};
 const ops={replace:"换型",renumber:"改位号",set_value:"改阻值",identify:"定位"};
-const roles={supply:"电源",ground:"地",sensor_data:"传感器数据",sensor_clock:"传感器时钟",aux_clock:"辅助时钟",aux_data:"辅助数据",usb_data:"USB 数据",usb_cc:"USB CC",enable:"使能",reset:"复位",other:"其他"};
+const roles={supply:"电源",ground:"地",sensor_data:"传感器数据",sensor_clock:"传感器时钟",aux_clock:"辅助时钟",aux_data:"辅助数据",usb_data:"USB 数据",usb_cc:"USB CC",enable:"使能",reset:"复位",other:"其他",
+  usb_data_positive:"USB 数据正线",usb_data_negative:"USB 数据负线",
+  cc_channel_one:"配置通道 1",cc_channel_two:"配置通道 2",
+  indicator_red:"红灯",indicator_green:"绿灯",indicator_blue:"蓝灯"};
 const fieldNames={value:"阻值",links:"局部连接",roles:"信号用途"};
 const lockedColor="#be4f3b", green="#068771", grey="#8299a5";
 const json = obj => JSON.stringify(obj,null,2);
@@ -169,6 +172,7 @@ function scope(){
   if(native){
     panel("工作区授权",`<div class="hint">本机工作区固定了授权范围。修改范围须重新运行 prepare。</div>
       <p>保护网络与端点</p><pre>${esc(json(s.locks))}</pre>
+      <p>本机要求的目标用途</p><pre>${esc(s.required_roles?.map(k=>roles[k]||k).join("、")||"未额外限制信号用途")}</pre>
       <p>当前工作区</p><pre>${esc(s.workspace)}</pre>
       <p>目标目录</p><pre>${esc(s.destination||"未指定，只读复核")}</pre>`);
     return;

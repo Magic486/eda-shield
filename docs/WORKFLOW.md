@@ -26,10 +26,21 @@ python -m eda_shield preview local-task
 | visible | 本次可见的电阻，列表顺序决定代号 |
 | fields | value 为阻值，links 为局部连接，roles 为人工标注的角色。授权角色须同时可见连接 |
 | roles | 本机将已知网络映射到受限的角色字典。角色名见 [domain.py](../eda_shield/domain.py) |
+| required_roles | 可选的本机限制。给每个目标指定一个不同的信号用途。该列表不进入模型预览，是否分享用途仍由 fields 决定 |
 | grants | 本机逐个授权。replace 以已存在且同封装的电阻为物料模板。renumber 使用本机预先分配的新位号 |
 | protect_nets / protect_pins | 直接锁定网络，或锁定与特定引脚相连的网络。解析不到就停止 |
 
 `identify` 仅给出候选，target 为 `match`。改位号时 target 为 `assigned`。换型时 target 为目标阻值，精确匹配。纯属性 `set_value` 只用于离线审核，对已绑定的物料会拒绝。原生执行只支持改位号及换型。带采购绑定时禁止只更新显示阻值。
+
+## 两颗电阻都能改，但今天只允许改一条信号
+
+在 [CH340 的通道样例](../examples/ch340-specific.json) 里，R1 和 R2 都有改位号的权限，阻值相同。任务只针对通道 1。若仅把两条线都标成 `usb_cc`，模型没有依据辨别通道。
+
+1. 在本机按原理图分别标明 `cc_channel_one` 和 `cc_channel_two`。也可以分别标注 USB 正负数据线 `usb_data_positive`、`usb_data_negative`，或灯色 `indicator_red`、`indicator_green`、`indicator_blue`。这些用途标签会增加外部可推断的信息，分享前请核对预览。
+2. 在本机指定 `"required_roles": ["cc_channel_one"]`。本例可见顺序是 R2、R1，应当选 D2。若提交 D1，会因 SIGNAL_MISMATCH 被拒绝。任一用途找不到唯一候选，或多个用途指向同一个候选时，会因 SIGNAL_AMBIGUOUS 停止。
+3. 若完全不允许透露用途，移除 fields 中的 roles。本地用途核对仍然有效。模型可能没有足够信息独立选择，此时请在本机人工选取。
+
+这项约束依赖用户正确标注用途及确认目标。标反两条线，程序也会照错标签处理。已有明确位号时，只给对应器件授予权限更直接。默认配置不会自动理解任意中文里的目标信号。
 
 ## 离线接收提案
 

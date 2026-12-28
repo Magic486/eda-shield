@@ -19,6 +19,12 @@ CLASSES = {
     "enable_pullup": "芯片使能端 EN 的上拉电阻",
     "unknown": "其他，信息不够，无法确定具体对象",
 }
+PARENT_ROLE = {
+    "usb_data_positive": "usb_data",
+    "usb_data_negative": "usb_data",
+    "cc_channel_one": "usb_cc",
+    "cc_channel_two": "usb_cc",
+}
 PATTERNS = {
     "sensor_pullups": [("supply", "sensor_data"), ("supply", "sensor_clock")],
     "usb_series": [("usb_data", "usb_data")] * 2,
@@ -120,7 +126,8 @@ def select(view, intent):
         ends = c.get("links", [])
         if len(ends) != 2 or not all(ends) or ends[0] == ends[1]:
             continue
-        roles = tuple(sorted(view.get("roles", {}).get(net, "") for net in ends))
+        labels = (view.get("roles", {}).get(net, "") for net in ends)
+        roles = tuple(sorted(PARENT_ROLE.get(label, label) for label in labels))
         if roles in patterns:
             groups.setdefault(roles, []).append(c["id"])
     aliases = []

@@ -87,6 +87,7 @@ class Desk:
             "public": public,
             "fields": task.policy["fields"],
             "locks": locks,
+            "required_roles": task.policy.get("required_roles", []),
             "reply": self.proposal,
             "decision": d.local(),
             "result": self.run,

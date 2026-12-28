@@ -1,0 +1,13 @@
+{
+  "task": {"job": "selected", "op": "renumber", "count": 1, "target": "assigned"},
+  "visible": ["R2", "R1"],
+  "fields": ["value", "links", "roles"],
+  "roles": {"CC1": "cc_channel_one", "CC2": "cc_channel_two", "GND": "ground"},
+  "required_roles": ["cc_channel_one"],
+  "grants": {
+    "R1": {"op": "renumber", "to": "R101"},
+    "R2": {"op": "renumber", "to": "R102"}
+  },
+  "protect_nets": [],
+  "protect_pins": []
+}

@@ -22,6 +22,13 @@ ROLES = frozenset(
         "aux_data",
         "usb_data",
         "usb_cc",
+        "usb_data_positive",
+        "usb_data_negative",
+        "cc_channel_one",
+        "cc_channel_two",
+        "indicator_red",
+        "indicator_blue",
+        "indicator_green",
         "enable",
         "reset",
         "other",
@@ -93,6 +100,7 @@ def validate_policy(board, policy):
     shape(
         policy,
         ("task", "visible", "fields", "roles", "grants", "protect_nets", "protect_pins"),
+        optional=("required_roles",),
         code="POLICY",
     )
     task = policy["task"]
@@ -133,6 +141,16 @@ def validate_policy(board, policy):
         "ROLE",
         "接口角色必须来自本机枚举并指向已知网络。",
     )
+    if "required_roles" in policy:
+        labels = policy["required_roles"]
+        unique_strings(labels, "SIGNAL_POLICY")
+        require(
+            len(labels) == task["count"]
+            and "other" not in labels
+            and set(labels) <= set(roles.values()),
+            "SIGNAL_POLICY",
+            "每个目标需有一个已标注的明确用途，同一次改版中不能重复。",
+        )
     require(isinstance(policy["protect_pins"], list), "POLICY", "请检查保护引脚。")
     for pin in policy["protect_pins"]:
         require(
