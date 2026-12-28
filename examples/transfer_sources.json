@@ -1,0 +1,121 @@
+[
+  {
+    "index": 7,
+    "repo": "wolfg1969/my-esphome",
+    "path": "hardware/室内天气站/室内天气站.eprj3",
+    "rev": "ee38c2cde856af8651448042c4d449b0a6d9cb72",
+    "blob": "4bc5c9d18536e20032147f30abfa284b62b18979"
+  },
+  {
+    "index": 14,
+    "repo": "xunjra/USB-Hub-2.0",
+    "path": "USB Hub.eprj3",
+    "rev": "44e628bb3dbfb87b1008a38992e26541d795be2b",
+    "blob": "485ad032cee011489429cf75acc76c8868519aa7"
+  },
+  {
+    "index": 27,
+    "repo": "XinOrigin/pogoforge",
+    "path": "fixtures/ra6e2/RA6E2.eprj3",
+    "rev": "e21fc400679c153686a6a7173470c94d5817ca20",
+    "blob": "34426a084d4a84e526867e6aed122088f2e4fda7"
+  },
+  {
+    "index": 34,
+    "repo": "lemonsana/layout-polish-agent",
+    "path": "samples/usb_hub_board/usb_hub_board.eprj3",
+    "rev": "ad2ef740f3db8e685ceda472c56428666d5f22d1",
+    "blob": "b065602493588068fc8e807b04d232e1b13f4ca8"
+  },
+  {
+    "index": 37,
+    "repo": "easyeda/using-easyeda-cli-to-design-pcb-with-ai",
+    "path": "board/rev3-4layer/prompt-badge-4layer.eprj3",
+    "rev": "84560a02a06ae3804fc7fb548f816f890463e947",
+    "blob": "a50d9297f76e3f3e3fffe688e9297f07b30bb626"
+  },
+  {
+    "index": 53,
+    "repo": "Possible1Official/Zibo",
+    "path": "hardware/easyeda/pcb.eprj3",
+    "rev": "1cda0e983454ca10ba3b4f987f9dc659182412ea",
+    "blob": "571f8b999da314958583644a49d27fd2a784145e"
+  },
+  {
+    "index": 56,
+    "repo": "mimion427/usbc-fit",
+    "path": "examples/board-rev-b/board-rev-b.eprj3",
+    "rev": "e344c84e65e382f32277f21d2efdfb94f1220d8b",
+    "blob": "9b708b795f3a6b9fd66259a208a061a11ace5b16"
+  },
+  {
+    "index": 64,
+    "repo": "linbing-wolf/optochess-v2",
+    "path": "hardware/optochess-v2/optochess-v2.eprj3",
+    "rev": "0b7201566e17079657862ab1f96077132516a645",
+    "blob": "58710112ee08bf72d57c294b114b173a464a1700"
+  },
+  {
+    "index": 69,
+    "repo": "dgwwww/pcb-fpga-lab",
+    "path": "eda/projects/B/FPGA-Lab-B.eprj3",
+    "rev": "ed80b7f861d961a77d285975e607a0f090515ae8",
+    "blob": "bac90603eff9350ca9b9f9626b0422b67534963a"
+  },
+  {
+    "index": 80,
+    "repo": "benpeart/kaleidoscope",
+    "path": "EasyEDA/Kaleidoscope_V3/Kaleidoscope_V3.eprj3",
+    "rev": "3d41990461e124fa14ba6d9bf5d7a78aa03cd68a",
+    "blob": "3de993b5614c4148c97492593847fac9ab23c84f"
+  },
+  {
+    "index": 85,
+    "repo": "foggystar/KeyBoard",
+    "path": "PCB/FPC触摸条/FPC触摸条.eprj3",
+    "rev": "a8ea136fa2e6eac4682dbea1ef44b6ee05c239dd",
+    "blob": "7d7c004eb7f18fdc27d3bc30a7f72f3413aadbe0"
+  },
+  {
+    "index": 91,
+    "repo": "jiesou/RoboLink",
+    "path": "examples/Matrix64Refined/Matrix64Refined.eprj3",
+    "rev": "93a50d0228ea459254b6785bd82212dce3309554",
+    "blob": "145824f03c38f14ca636a0b5dc549cfc55f0e488"
+  },
+  {
+    "index": 96,
+    "repo": "YunMo-yanyu/blackbox_project",
+    "path": "blacbox_project/blacbox_project.eprj3",
+    "rev": "0fe1b15ec54208a6e8b5da68792986985301c7d3",
+    "blob": "b6c48da4dfca46e78b24518d77e2fa719ce9a725"
+  },
+  {
+    "index": 133,
+    "repo": "Irislea-miltheus/AsterRelay",
+    "path": "hardware/V1I/AsterRelay-Base-V1I/AsterRelay-Base-V1I.eprj3",
+    "rev": "554da8e649d4b8d66dc15cd8bdcf56f4801e4980",
+    "blob": "d27369e0605cce6cf85519bacd682e19f5a2c4cd"
+  },
+  {
+    "index": 136,
+    "repo": "AquaSkyballad/usb2nvme",
+    "path": "NVME_bridge/NVME_bridge.eprj3",
+    "rev": "63f66f5c7bf4755b3334aca8955a7592014031d3",
+    "blob": "b4e5eaf99917edf2d7b89c585f54ccd675ed90bc"
+  },
+  {
+    "index": 140,
+    "repo": "magnetpackk/LCEDA-GatePilot",
+    "path": "cases/case01_typec_ldo_power/muse s31 asuka zerocarrier.eprj3",
+    "rev": "b41c8c092b0e5a971218aaf195165229ef0865bd",
+    "blob": "ea5932c8bfcf3a5dbdd6b8a53c7f5b0e62f5dbcd"
+  },
+  {
+    "index": 188,
+    "repo": "sanbeitixigua123/BoardBringup",
+    "path": "examples/demo_oshw/esp32-weather-station/02_pre_pour_ready_for_dft/esp32-weather-station.eprj3",
+    "rev": "8377b0bba2b169cb3b60b0d6ce4d3b5d27346951",
+    "blob": "badd278b5d039d60f54a388414317992dc83daa7"
+  }
+]
