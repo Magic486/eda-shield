@@ -4,7 +4,20 @@
 
 [嘉立创 EDA · AI 驱动硬件开发工具生态热身赛](https://oshwhub.com/activities/ai-hardware-tool-ecosystem)　#嘉立创EDA AI生态热身赛
 
-> 项目处于立项准备与嘉立创 EDA 专业版 CLI 适配性验证阶段。以下是拟实现的功能与验收标准。当前没有可保护私有工程的产品版本，请仅用公开练习工程。
+> 已进入工具生态赛道作品开发阶段。首批离线样例使用自制数据和预设提案，只演练授权逻辑。请仅用公开练习工程。
+
+## 离线运行
+
+在仓库根目录使用 Python 3.11 或更高版本。无第三方依赖。
+
+```powershell
+python -m eda_shield demo
+python -m eda_shield demo allow --json
+python -m eda_shield demo locked --json
+python -m unittest discover
+```
+
+`allow` 和 `locked` 输出相同的局部视图与提案。后者的本机报告指出 R4 接到受保护端点 U9.7。另可运行 `ask`、`mixed`、`stale`、`material`、`locate`。演示命令只输出结果，不向外发送信息。
 
 ## 场景
 
@@ -16,7 +29,7 @@
 | 只在本机可见的条件 | 目标网络均允许改值 | 其中一条连接受保护模块 |
 | 预期处理 | 经本人确认，在副本上核验 | 依据本地保护规则拒绝整批修改 |
 
-这是拟用于验收的成对样例。禁止改动由工程师设定，触发规则本身不能证明存在电气故障。
+这是自制的成对样例。禁止改动由工程师设定，触发规则本身不能证明存在电气故障。
 
 ## 设计目标
 

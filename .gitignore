@@ -30,3 +30,14 @@ node_modules/
 Thumbs.db
 .idea/
 .vscode/
+.shield/
+*.shield.json
+*.private.json
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+*.webm
+*.mp4
+.ruff_cache/
+*.local.json
