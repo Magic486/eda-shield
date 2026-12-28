@@ -81,3 +81,16 @@ class SignalReview(TestCase):
         self.scope["task"]["job"] = "cc_pulldowns"
         proposal = select(self.task.preview(), "cc_pulldowns")
         self.assertEqual(review(self.task, proposal, self.rev).code, "REVIEW")
+
+    def test_support_more_precise_supply_and_private_pin_roles(self):
+        self.scope["roles"].update(
+            POWER_3V3="supply_3v3", AUX_SDA="pairing_signal", AUX_SCL="indicator"
+        )
+        selection = select(self.task.preview(), "sensor_pullups")
+        self.assertEqual(review(self.task, selection, self.rev).code, "REVIEW")
+        self.scope["roles"].update(POWER_3V3="battery_supply", AUX_SDA="battery_sense")
+        self.assertNotIn("POWER_3V3", canonical(self.task.preview()).decode())
+        self.assertEqual(review(self.task, self.proposal, self.rev).code, "REVIEW")
+        self.scope["fields"].remove("roles")
+        self.assertNotIn("battery_supply", canonical(self.task.preview()).decode())
+        self.assertNotIn("battery_sense", canonical(self.task.preview()).decode())

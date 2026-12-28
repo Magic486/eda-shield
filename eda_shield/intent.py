@@ -20,6 +20,8 @@ CLASSES = {
     "unknown": "其他，信息不够，无法确定具体对象",
 }
 PARENT_ROLE = {
+    "supply_3v3": "supply",
+    "battery_supply": "supply",
     "usb_data_positive": "usb_data",
     "usb_data_negative": "usb_data",
     "cc_channel_one": "usb_cc",

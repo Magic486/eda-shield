@@ -15,6 +15,11 @@ FIELDS = ("value", "links", "roles")
 ROLES = frozenset(
     (
         "supply",
+        "supply_3v3",
+        "battery_supply",
+        "battery_sense",
+        "pairing_signal",
+        "indicator",
         "ground",
         "sensor_clock",
         "sensor_data",

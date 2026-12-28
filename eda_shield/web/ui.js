@@ -16,6 +16,7 @@ const ops={replace:"换型",renumber:"改位号",set_value:"改阻值",identify:
 const roles={supply:"电源",ground:"地",sensor_data:"传感器数据",sensor_clock:"传感器时钟",aux_clock:"辅助时钟",aux_data:"辅助数据",usb_data:"USB 数据",usb_cc:"USB CC",enable:"使能",reset:"复位",other:"其他",
   usb_data_positive:"USB 数据正线",usb_data_negative:"USB 数据负线",
   cc_channel_one:"配置通道 1",cc_channel_two:"配置通道 2",
+  supply_3v3:"3.3 V 电源",battery_supply:"电池端",battery_sense:"电池采样",pairing_signal:"配对信号",indicator:"指示灯",
   indicator_red:"红灯",indicator_green:"绿灯",indicator_blue:"蓝灯"};
 const fieldNames={value:"阻值",links:"局部连接",roles:"信号用途"};
 const lockedColor="#be4f3b", green="#068771", grey="#8299a5";
