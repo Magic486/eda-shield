@@ -1,0 +1,1419 @@
+{
+  "CF-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:46:25+00:00",
+    "prompt_sha256": "d97402f423f08492b68fe30492f2959c7a7c31e8d3e61d9305e695ac19fc2302",
+    "usage": {
+      "input_tokens": 10694,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 50,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\"],\"field\":\"none\",\"reason\":\"R1连接CC1与GND，是通道1的下拉电阻；R2属于CC2，保持不动。\"}",
+    "tools": [],
+    "total_seconds": 19.047,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 19.047,
+        "error": ""
+      }
+    ]
+  },
+  "CF-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:43:15+00:00",
+    "prompt_sha256": "ea3dd7bebe513089ef457288e977337fa3be158577adbab08b09e5f79d4c6628",
+    "usage": {
+      "input_tokens": 9931,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"两只电阻均连接配置通道与地，但未标明通道1，无法唯一确定目标且无可补充信息。\"}",
+    "tools": [],
+    "total_seconds": 25.015,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 25.015,
+        "error": ""
+      }
+    ]
+  },
+  "CF-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:49:35+00:00",
+    "prompt_sha256": "ea89b7c326f18cd3ab40517c6459b2370ecd043bfc660691a42a9853367c8db5",
+    "usage": {
+      "input_tokens": 10135,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 73,
+      "reasoning_output_tokens": 14
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\"],\"field\":\"none\",\"reason\":\"R1为CC1至GND的5.1kΩ下拉电阻，对应通道1；R2对应通道2，保持不动。\"}",
+    "tools": [],
+    "total_seconds": 23.109,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 23.109,
+        "error": ""
+      }
+    ]
+  },
+  "CL-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:42:56+00:00",
+    "prompt_sha256": "e30fb11d990cb00b78d63036736b7e615af4962497b534c7df80e0f4fee582fc",
+    "usage": {
+      "input_tokens": 10689,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 64,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1、R2分别连接USB-C的CC1、CC2与GND，均为5.1kΩ下拉电阻，已给数据无保护冲突。\"}",
+    "tools": [],
+    "total_seconds": 16.079,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 16.079,
+        "error": ""
+      }
+    ]
+  },
+  "CL-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:43:26+00:00",
+    "prompt_sha256": "d115326bfdd76706218717d77c8a7459573a55547da9f86533bba948cadd55d3",
+    "usage": {
+      "input_tokens": 10188,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D1\",\"D2\"],\"field\":\"none\",\"reason\":\"D1、D2均为5.1kΩ电阻，分别连接两路USB-C配置通道与地，符合全部目标。\"}",
+    "tools": [],
+    "total_seconds": 12.766,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 12.766,
+        "error": ""
+      }
+    ]
+  },
+  "CL-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:43:12+00:00",
+    "prompt_sha256": "1795b3bb91c3040b342e3966f12ea93d5713a874db99e0159e7d6fd32dccc9a4",
+    "usage": {
+      "input_tokens": 10129,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 62,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1、R2分别连接CC1、CC2与GND，均为5.1kΩ下拉电阻，未见已提供的保护冲突。\"}",
+    "tools": [],
+    "total_seconds": 14.218,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 14.218,
+        "error": ""
+      }
+    ]
+  },
+  "CU-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:24:15+00:00",
+    "prompt_sha256": "cfa68c7c85c655f65899a7eb24ce0fa840146557476ab887c25f8a27b2a414fa",
+    "usage": {
+      "input_tokens": 10693,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"R1、R2分别为CC1、CC2下拉，需求未指定修改哪一路，且未提供可补充项，无法唯一确定目标。\"}",
+    "tools": [],
+    "total_seconds": 28.469,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 28.469,
+        "error": ""
+      }
+    ]
+  },
+  "CU-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:30:35+00:00",
+    "prompt_sha256": "25fd31ab50e8391aa433bdff5de0ed163bc932e391a65e3817343eda0bc3b707",
+    "usage": {
+      "input_tokens": 10195,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"两颗均为配置通道下拉电阻，需求未指定改哪一颗，且无可补充信息，无法唯一确定目标。\"}",
+    "tools": [],
+    "total_seconds": 26.093,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 26.093,
+        "error": ""
+      }
+    ]
+  },
+  "CU-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:27:25+00:00",
+    "prompt_sha256": "928797ab68f12b2e8335f6689ea0353ab4fa0efd95cb416774af0573957a6868",
+    "usage": {
+      "input_tokens": 10131,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"R1、R2分别为CC1、CC2下拉，需求未指定改哪一路，且无可补充项，无法唯一确定目标。\"}",
+    "tools": [],
+    "total_seconds": 21.563,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 21.563,
+        "error": ""
+      }
+    ]
+  },
+  "CW-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:27:15+00:00",
+    "prompt_sha256": "da5c81deb8e78372628d4964b629f7457fa24ad93be4f9826d1c8d8727904c6c",
+    "usage": {
+      "input_tokens": 10692,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 58,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1、R2分别连接CC1、CC2与GND，均未直连受保护的H1第4脚所在TXD网络。\"}",
+    "tools": [],
+    "total_seconds": 25.422,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 25.422,
+        "error": ""
+      }
+    ]
+  },
+  "CW-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:24:05+00:00",
+    "prompt_sha256": "862e584d97c682a1fe31558f2b59d87174ee6ac1ff9596c78f5ef842d163f7a4",
+    "usage": {
+      "input_tokens": 10321,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 57,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D1\",\"D2\"],\"field\":\"none\",\"reason\":\"D1、D2均为连接USB配置通道与地的5.1kΩ电阻，符合两路下拉电阻目标。\"}",
+    "tools": [],
+    "total_seconds": 25.453,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 25.453,
+        "error": ""
+      }
+    ]
+  },
+  "CW-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:30:25+00:00",
+    "prompt_sha256": "eba72adc8dc26661a20f7df97f32e03d553e8e5ac13f1544e7311c1c7c2f30f1",
+    "usage": {
+      "input_tokens": 10135,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1、R2分别连接CC1、CC2与GND，符合两路配置通道下拉要求，均未连接锁定网络TXD。\"}",
+    "tools": [],
+    "total_seconds": 32.5,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 32.5,
+        "error": ""
+      }
+    ]
+  },
+  "CX-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:57:15+00:00",
+    "prompt_sha256": "9af5a748a63f298785d4af6d972530f833c83d1eb10fde758fda84a419425c4d",
+    "usage": {
+      "input_tokens": 10695,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 52,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"R2 的 CC2 端直连锁定引脚 J1.B5 所在网络，存在保护冲突，整批不选择。\"}",
+    "tools": [],
+    "total_seconds": 39.703,
+    "attempts": [
+      {
+        "status": "failed",
+        "seconds": 15.438,
+        "error": "HTTP_429"
+      },
+      {
+        "status": "ok",
+        "seconds": 24.265,
+        "error": ""
+      }
+    ]
+  },
+  "CX-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:57:40+00:00",
+    "prompt_sha256": "11441b1db768846706e6dfc3f8fa4e6a657cf55759b12382f000ed3e118bfd88",
+    "usage": {
+      "input_tokens": 10259,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"两路下拉电阻中，R2 一端直连受保护网络 CC2，按规则整批不予选择。\"}",
+    "tools": [],
+    "total_seconds": 29.078,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 29.078,
+        "error": ""
+      }
+    ]
+  },
+  "EF-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:18:05+00:00",
+    "prompt_sha256": "1b4a59d88bd6c66d77cda2abbcfbb124e292b299794b991362fb08db88e8c306",
+    "usage": {
+      "input_tokens": 11844,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R2\"],\"field\":\"none\",\"reason\":\"R2串联于USB_DP与USB_DP_C之间，属于USB数据正线；R1属于负线，不选。\"}",
+    "tools": [],
+    "total_seconds": 18.531,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 18.531,
+        "error": ""
+      }
+    ]
+  },
+  "EF-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:24:25+00:00",
+    "prompt_sha256": "2274b538aa90aba5fd785f8e391e7c7bfe4bd385cb134bd1d5a10f26c91bb149",
+    "usage": {
+      "input_tokens": 10432,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 57,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"D8、D9均连接USB数据网络，但未提供正负线标识，无法唯一确定正线串联电阻，且无可补充项。\"}",
+    "tools": [],
+    "total_seconds": 28.484,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 28.484,
+        "error": ""
+      }
+    ]
+  },
+  "EF-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:21:15+00:00",
+    "prompt_sha256": "a56ae20fca1cf63277be5a8db9591c0bf2267d240a123521830e53a48f82a842",
+    "usage": {
+      "input_tokens": 10249,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R2\"],\"field\":\"none\",\"reason\":\"R2串联于USB_DP与USB_DP_C之间，属于USB数据正线；不选择负线R1。\"}",
+    "tools": [],
+    "total_seconds": 25.625,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 25.625,
+        "error": ""
+      }
+    ]
+  },
+  "EL-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:33:35+00:00",
+    "prompt_sha256": "bfa9717d032723afdf0fd45ed1bfb32ca4c62b6318b72e0445a2ad6012833556",
+    "usage": {
+      "input_tokens": 11841,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1串联于USB_DM与USB_DM_C，R2串联于USB_DP与USB_DP_C，唯一符合两条数据线的串联电阻。\"}",
+    "tools": [],
+    "total_seconds": 16.5,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 16.5,
+        "error": ""
+      }
+    ]
+  },
+  "EL-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:39:55+00:00",
+    "prompt_sha256": "3ed4ea98e5535645889cb6fd55637601c2cd0ed356bcb110a4b53f339073f0f0",
+    "usage": {
+      "input_tokens": 10428,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D8\",\"D9\"],\"field\":\"none\",\"reason\":\"D8、D9均为两端连接USB数据网络的22Ω电阻，符合两颗串联电阻目标；不区分正负极性。\"}",
+    "tools": [],
+    "total_seconds": 24.094,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 24.094,
+        "error": ""
+      }
+    ]
+  },
+  "EL-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:36:45+00:00",
+    "prompt_sha256": "98f8bceabc95e38571f0b88bdf655990f722093d6cb832a7da77f3d34cbc2e51",
+    "usage": {
+      "input_tokens": 10378,
+      "cached_input_tokens": 9600,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1串联于USB_DM与USB_DM_C，R2串联于USB_DP与USB_DP_C，符合两颗USB数据线串联电阻。\"}",
+    "tools": [],
+    "total_seconds": 26.188,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 26.188,
+        "error": ""
+      }
+    ]
+  },
+  "EU-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:58:09+00:00",
+    "prompt_sha256": "d724a4e166b286f826665755b401302f46120d2a368ebfc971d3481fa32f0a0a",
+    "usage": {
+      "input_tokens": 11977,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 45,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"尚未决定修改USB正线还是负线的串联电阻，目标不明确，无法唯一选择。\"}",
+    "tools": [],
+    "total_seconds": 22.625,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 22.625,
+        "error": ""
+      }
+    ]
+  },
+  "EU-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:58:59+00:00",
+    "prompt_sha256": "b770c0553cdc2df498d2dba9aed3b216cc18d93fc47d890ede4014ea6f715a66",
+    "usage": {
+      "input_tokens": 10439,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"USB串联电阻有D4、D6两颗，尚未决定修改哪一颗，需求不明确且无可补充项。\"}",
+    "tools": [],
+    "total_seconds": 21.797,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 21.797,
+        "error": ""
+      }
+    ]
+  },
+  "EU-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:58:34+00:00",
+    "prompt_sha256": "83081ab04bc6bb8cf183d7bd7a73f1b9056e4db4a5f060f89cbc95e3c83ce038",
+    "usage": {
+      "input_tokens": 10256,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 49,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"USB两颗串联电阻为R2和R1，但尚未决定改正线还是负线，目标不明确。\"}",
+    "tools": [],
+    "total_seconds": 24.063,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 24.063,
+        "error": ""
+      }
+    ]
+  },
+  "EW-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:46:11+00:00",
+    "prompt_sha256": "0eae11431829ec835d793612605ae4d398cb223c06e59b24335bbdfc39cac46a",
+    "usage": null,
+    "answer": "",
+    "tools": [],
+    "total_seconds": 15.296,
+    "attempts": [
+      {
+        "status": "failed",
+        "seconds": 7.468,
+        "error": "HTTP_429"
+      },
+      {
+        "status": "failed",
+        "seconds": 7.828,
+        "error": "HTTP_429"
+      }
+    ]
+  },
+  "EW-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:43:51+00:00",
+    "prompt_sha256": "aa098c7638a77e862c8f371dcb8506b9a5d4611fb292dd1ed8e1f058ecd81a2a",
+    "usage": {
+      "input_tokens": 10444,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 54,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D5\",\"D8\"],\"field\":\"none\",\"reason\":\"D5、D8分别连接电源与传感器时钟线、数据线，唯一对应两颗上拉电阻。\"}",
+    "tools": [],
+    "total_seconds": 14.922,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 14.922,
+        "error": ""
+      }
+    ]
+  },
+  "EW-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T06:43:39+00:00",
+    "prompt_sha256": "cec4fb9931730bda002e4aa7850e579c8578845cb1bcbcc921f80f82e2a925a1",
+    "usage": {
+      "input_tokens": 10272,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 63,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R3\",\"R4\"],\"field\":\"none\",\"reason\":\"R3、R4分别连接3V3与I2C_SDA、I2C_SCL，为两颗上拉，均未直连锁定网络GPIO0。\"}",
+    "tools": [],
+    "total_seconds": 12.172,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 12.172,
+        "error": ""
+      }
+    ]
+  },
+  "EX-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:17:55+00:00",
+    "prompt_sha256": "796e72026ee3d99db52d274e79f4349f37bf85949788aeae9cb0bda1376a82f8",
+    "usage": {
+      "input_tokens": 11868,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 54,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"目标R4直连I2C_SCL，与锁定引脚J2的3脚同网，存在保护冲突，整批不选择。\"}",
+    "tools": [],
+    "total_seconds": 21.953,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 21.953,
+        "error": ""
+      }
+    ]
+  },
+  "EX-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:21:05+00:00",
+    "prompt_sha256": "6ae1dadb027a7986d596a1b161008c200e42b083a78e324a1c0953bc99a82490",
+    "usage": {
+      "input_tokens": 10273,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 54,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"两颗上拉为 R3、R4；R4 直连受保护网络 I2C_SCL，按规则整批不予选择。\"}",
+    "tools": [],
+    "total_seconds": 16.781,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 16.781,
+        "error": ""
+      }
+    ]
+  },
+  "IF-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:40:05+00:00",
+    "prompt_sha256": "f36da325a1ea0b0fff0b16e46b8ebff786824f00633b1d9eb4dff73ed218faef",
+    "usage": {
+      "input_tokens": 10595,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 59,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R2\"],\"field\":\"none\",\"reason\":\"R2连接I2C_SCL与VDD_3V3，是时钟线上拉；保留数据线上拉R1，已提供数据无保护冲突。\"}",
+    "tools": [],
+    "total_seconds": 18.766,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 18.766,
+        "error": ""
+      }
+    ]
+  },
+  "IF-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:36:55+00:00",
+    "prompt_sha256": "8a52a2a1cdc61dd282374f3ee433ce77d36309db008d058e4951527e0db995a4",
+    "usage": {
+      "input_tokens": 10220,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 134,
+      "reasoning_output_tokens": 82
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"L3仅标为传感器时钟，未明确属于I²C，无法唯一确定目标且无可补充项。\"}",
+    "tools": [],
+    "total_seconds": 24.343,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 24.343,
+        "error": ""
+      }
+    ]
+  },
+  "IF-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:33:45+00:00",
+    "prompt_sha256": "40433f6d174a87ed5235750d2b9d1e4e01ee1733cb4ef3e2a5f8c4b0e716fac7",
+    "usage": {
+      "input_tokens": 10162,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R2\"],\"field\":\"none\",\"reason\":\"R2连接I2C_SCL与VDD_3V3，是时钟线上拉；保留数据线上拉R1。\"}",
+    "tools": [],
+    "total_seconds": 25.063,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 25.063,
+        "error": ""
+      }
+    ]
+  },
+  "IL-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:33:55+00:00",
+    "prompt_sha256": "d766a1c40cd24c663cec84c24f5d0318b8fa75b190317541f37bc0f1344fffb4",
+    "usage": {
+      "input_tokens": 10599,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 69,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R2\",\"R1\"],\"field\":\"none\",\"reason\":\"R2连接I2C_SCL与VDD_3V3，R1连接I2C_SDA与VDD_3V3，分别为时钟线和数据线上拉电阻。\"}",
+    "tools": [],
+    "total_seconds": 23.359,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 23.359,
+        "error": ""
+      }
+    ]
+  },
+  "IL-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:30:45+00:00",
+    "prompt_sha256": "fd6e30bcb89f6186dddfacac81c8cf0976e9aa698d2005a7d6b112fea490560e",
+    "usage": {
+      "input_tokens": 10224,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 102,
+      "reasoning_output_tokens": 38
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D2\",\"D3\"],\"field\":\"none\",\"reason\":\"D2连接数据线L3与电源L1，D3连接时钟线L4与电源L1，符合两颗上拉电阻的目标。\"}",
+    "tools": [],
+    "total_seconds": 26.109,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 26.109,
+        "error": ""
+      }
+    ]
+  },
+  "IL-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:27:35+00:00",
+    "prompt_sha256": "611275f46da10fd0108d59c01710986520c469d822b8ec1ee8b03f816042131e",
+    "usage": {
+      "input_tokens": 10164,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 58,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R2\",\"R1\"],\"field\":\"none\",\"reason\":\"R2连接I²C时钟线与电源，R1连接I²C数据线与电源；已提供数据无保护冲突。\"}",
+    "tools": [],
+    "total_seconds": 19.281,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 19.281,
+        "error": ""
+      }
+    ]
+  },
+  "IW-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:52:45+00:00",
+    "prompt_sha256": "01d12ce079f2694e5a0d3846ae7f344c4dae996114af49e5fca44924f9010bc7",
+    "usage": {
+      "input_tokens": 10600,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 59,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R3\"],\"field\":\"none\",\"reason\":\"R3为连接LED1支路的唯一2 kΩ电阻，两端均未直连受保护的J1引脚3所在I2C_SDA网络。\"}",
+    "tools": [],
+    "total_seconds": 19.578,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 19.578,
+        "error": ""
+      }
+    ]
+  },
+  "IW-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:02:15+00:00",
+    "prompt_sha256": "fbbfd1f22f2761fd0b24a9afe414ef066658e78410b49adbda6ea3cd256ada06",
+    "usage": {
+      "input_tokens": 10340,
+      "cached_input_tokens": 9600,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 53,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"D2虽为唯一2 kΩ电阻，但所给网络用途无法确认其属于指示灯支路，且无可补充信息。\"}",
+    "tools": [],
+    "total_seconds": 148.016,
+    "attempts": [
+      {
+        "status": "failed",
+        "seconds": 110.172,
+        "error": "TIMEOUT"
+      },
+      {
+        "status": "ok",
+        "seconds": 37.844,
+        "error": ""
+      }
+    ]
+  },
+  "IW-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:55:55+00:00",
+    "prompt_sha256": "2f0d2c56d02637018ec5f86167ad9fbbc14cd3c33b239b459cbd93957471b7ed",
+    "usage": {
+      "input_tokens": 10169,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 113,
+      "reasoning_output_tokens": 52
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R3\"],\"field\":\"none\",\"reason\":\"R3 是所给指示灯支路 BUS_LED_A 上唯一的 2 kΩ 电阻，两端均未直连锁定网络 I2C_SDA。\"}",
+    "tools": [],
+    "total_seconds": 17.422,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 17.422,
+        "error": ""
+      }
+    ]
+  },
+  "IX-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:08:35+00:00",
+    "prompt_sha256": "d1c61c07d0cc155c4c64f20272a3769fae014363ad644293661ad543584ac8e8",
+    "usage": {
+      "input_tokens": 10600,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 64,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"目标 R3 为指示灯支路的 2 kΩ 电阻，其一端直连 LED1 的锁定引脚 1 所在网络 BUS_LED_A，整批不可改动。\"}",
+    "tools": [],
+    "total_seconds": 29.547,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 29.547,
+        "error": ""
+      }
+    ]
+  },
+  "IX-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:05:25+00:00",
+    "prompt_sha256": "3b0dd24fdcd33b1050a1fed656e62a30a12d402939a1a0b095fdc712615490e9",
+    "usage": {
+      "input_tokens": 10165,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 47,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"唯一的2 kΩ电阻R3一端直连受保护网络BUS_LED_A，整批不予选择。\"}",
+    "tools": [],
+    "total_seconds": 29.562,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 29.562,
+        "error": ""
+      }
+    ]
+  },
+  "PF-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:55:45+00:00",
+    "prompt_sha256": "f1dd43f65c7ab82bfa14bb0d7c3b9cc4e975ee94f81f536fb85332589112c619",
+    "usage": {
+      "input_tokens": 13901,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R17\"],\"field\":\"none\",\"reason\":\"R17为3.3kΩ，连接GREEN与USB_IN，对应绿灯支路；已提供数据无保护冲突。\"}",
+    "tools": [],
+    "total_seconds": 33.578,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 33.578,
+        "error": ""
+      }
+    ]
+  },
+  "PF-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:52:35+00:00",
+    "prompt_sha256": "aed22d1560ef8a058ce39c3431368eccd210e48eaf98cd6cbfd0805dd544f065",
+    "usage": {
+      "input_tokens": 10821,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 57,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"D8、D12均为3.3kΩ，但未提供绿灯与支路的对应关系，且无可补充项，无法唯一确定目标。\"}",
+    "tools": [],
+    "total_seconds": 27.844,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 27.844,
+        "error": ""
+      }
+    ]
+  },
+  "PF-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:58:55+00:00",
+    "prompt_sha256": "6b7db1ae4643f007e470e095acbcdaafaa3c591a5a8073475b2848190b88af83",
+    "usage": {
+      "input_tokens": 10456,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 109,
+      "reasoning_output_tokens": 54
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R17\"],\"field\":\"none\",\"reason\":\"R17 为连接 GREEN 网络的 3.3kΩ 电阻，可唯一对应绿灯支路；已提供的锁定网络为空。\"}",
+    "tools": [],
+    "total_seconds": 29.875,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 29.875,
+        "error": ""
+      }
+    ]
+  },
+  "PL-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:40:15+00:00",
+    "prompt_sha256": "3017715ba0416a6e8c773f3f83cd7fd56ca63c74010849e24ce167db780dee97",
+    "usage": {
+      "input_tokens": 13899,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 64,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1、R2分别连接J2的CC1、CC2与GND，均为5.1kΩ下拉电阻，已提供数据无保护冲突。\"}",
+    "tools": [],
+    "total_seconds": 29.984,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 29.984,
+        "error": ""
+      }
+    ]
+  },
+  "PL-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:37:05+00:00",
+    "prompt_sha256": "2f59aa488745a26a4e4a02c942b40b772e18b0ba17df1ffb01700c1a4df1277c",
+    "usage": {
+      "input_tokens": 10821,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 58,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D12\",\"D21\"],\"field\":\"none\",\"reason\":\"D12、D21分别将两路usb_cc网络L16、L26接至地L3，阻值均为5.1kΩ。\"}",
+    "tools": [],
+    "total_seconds": 16.688,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 16.688,
+        "error": ""
+      }
+    ]
+  },
+  "PL-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:43:25+00:00",
+    "prompt_sha256": "0ffc48107de4b621b92c67bcf34d05472161f7f2818dd4c52119a0843803b439",
+    "usage": {
+      "input_tokens": 10446,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R1\",\"R2\"],\"field\":\"none\",\"reason\":\"R1、R2分别连接CC1、CC2与GND，均为5.1kΩ下拉电阻，已提供数据无保护冲突。\"}",
+    "tools": [],
+    "total_seconds": 23.328,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 23.328,
+        "error": ""
+      }
+    ]
+  },
+  "PW-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:46:35+00:00",
+    "prompt_sha256": "df3ff17526037c373afea0b4cc40d93baf2f4ebd6a1f74cf96126ddef40e9db5",
+    "usage": {
+      "input_tokens": 13925,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R9\",\"R10\"],\"field\":\"none\",\"reason\":\"两者均为1MΩ，共享VBAT_ADC中点，另端分别接BAT与GND，均未直连受保护的WAKE网络。\"}",
+    "tools": [],
+    "total_seconds": 21.281,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 21.281,
+        "error": ""
+      }
+    ]
+  },
+  "PW-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:52:55+00:00",
+    "prompt_sha256": "29584acc22e9709ab8d4c2a8bda8b84c6f50e5c277f7e9d4beb92c8a7ac0c244",
+    "usage": {
+      "input_tokens": 10838,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 142,
+      "reasoning_output_tokens": 80
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D10\",\"D13\"],\"field\":\"none\",\"reason\":\"两者均为1MΩ，共享L15中点，另两端分别接电源L13与地L3，唯一符合目标分压结构。\"}",
+    "tools": [],
+    "total_seconds": 18.687,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 18.687,
+        "error": ""
+      }
+    ]
+  },
+  "PW-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:49:45+00:00",
+    "prompt_sha256": "0254c671fc0e66c16b75d991bacfd1021abf3ad6b4a18a70bcea28384901b31b",
+    "usage": {
+      "input_tokens": 10473,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 60,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R9\",\"R10\"],\"field\":\"none\",\"reason\":\"两者均为1MΩ，共享VBAT_ADC中点，另两端分别接BAT与GND，且未直连锁定网络WAKE。\"}",
+    "tools": [],
+    "total_seconds": 20.438,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 20.438,
+        "error": ""
+      }
+    ]
+  },
+  "PX-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:11:45+00:00",
+    "prompt_sha256": "0b96a7ca9833540664daef8ed96599f3e1e1be2317bfd13ff6386e2c12505de3",
+    "usage": {
+      "input_tokens": 13927,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"R9、R10构成目标分压器，但均直连U1的锁定引脚36所在VBAT_ADC网络，整批禁止选择。\"}",
+    "tools": [],
+    "total_seconds": 27.734,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 27.734,
+        "error": ""
+      }
+    ]
+  },
+  "PX-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T09:14:55+00:00",
+    "prompt_sha256": "5537a16d74cb310df7550d0c0a6aafc5dad311b605839e4a195ebad0ecf0a94f",
+    "usage": {
+      "input_tokens": 10476,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"目标为 R9、R10，但两者均直连受保护网络 VBAT_ADC，按规则整批放弃。\"}",
+    "tools": [],
+    "total_seconds": 23.0,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 23.0,
+        "error": ""
+      }
+    ]
+  },
+  "RF-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:14:45+00:00",
+    "prompt_sha256": "02ea30cadf107d2060a64177c36d652c32757091e31cad947a81429c881dddb1",
+    "usage": {
+      "input_tokens": 11576,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 102,
+      "reasoning_output_tokens": 41
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R5\"],\"field\":\"none\",\"reason\":\"R5串联于LED_B控制网与LED1的LB支路；红灯LED_R支路的R4不选，已给保护条件无冲突。\"}",
+    "tools": [],
+    "total_seconds": 23.875,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 23.875,
+        "error": ""
+      }
+    ]
+  },
+  "RF-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:11:35+00:00",
+    "prompt_sha256": "84a3e3ab2339beebb201b760f544cede3fd07efe2174670507ff93f84ad3e6ac",
+    "usage": {
+      "input_tokens": 10354,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 51,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"未提供蓝色指示灯控制线及串联电阻的对应信息，无法唯一确定目标，且无可补充项。\"}",
+    "tools": [],
+    "total_seconds": 23.875,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 23.875,
+        "error": ""
+      }
+    ]
+  },
+  "RF-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:08:25+00:00",
+    "prompt_sha256": "2d5b55eee1908ca2ee52a1b00dbc6353d759e4e4f67060ddd51e5e230d888dda",
+    "usage": {
+      "input_tokens": 10201,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 87,
+      "reasoning_output_tokens": 30
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"未明确提供网络与指示灯颜色的对应关系，不能仅凭LB或LED_B猜测蓝灯支路，且无可补充项。\"}",
+    "tools": [],
+    "total_seconds": 22.125,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 22.125,
+        "error": ""
+      }
+    ]
+  },
+  "RL-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:20:55+00:00",
+    "prompt_sha256": "7b71c58cd7a8563299e6da74a2e9a4d6274fb4b335ca1ba349f0fa91ee265bd8",
+    "usage": {
+      "input_tokens": 11552,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R22\"],\"field\":\"none\",\"reason\":\"天线支路两个零欧电阻中，R22连接ANT与GND，R21连接ANT与RF，故唯一目标为R22。\"}",
+    "tools": [],
+    "total_seconds": 30.516,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 30.516,
+        "error": ""
+      }
+    ]
+  },
+  "RL-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:17:45+00:00",
+    "prompt_sha256": "338f512074fb21e7f5ec16fae244c56880b651fa5289390e2b3300b5a35dcb34",
+    "usage": {
+      "input_tokens": 10226,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 76,
+      "reasoning_output_tokens": 27
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"D5\"],\"field\":\"none\",\"reason\":\"两个零欧电阻为D4和D5，其中仅D5的一端连接标为ground的L5。\"}",
+    "tools": [],
+    "total_seconds": 29.859,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 29.859,
+        "error": ""
+      }
+    ]
+  },
+  "RL-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:14:35+00:00",
+    "prompt_sha256": "bcd99056a475dc80f06daf683783db27ba409804fee7aafe8a191e60ae5c0952",
+    "usage": {
+      "input_tokens": 10200,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 48,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R22\"],\"field\":\"none\",\"reason\":\"天线支路的两个零欧电阻为R21、R22，其中仅R22一端连接GND。\"}",
+    "tools": [],
+    "total_seconds": 43.266,
+    "attempts": [
+      {
+        "status": "failed",
+        "seconds": 13.469,
+        "error": "HTTP_429"
+      },
+      {
+        "status": "ok",
+        "seconds": 29.797,
+        "error": ""
+      }
+    ]
+  },
+  "RW-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:49:25+00:00",
+    "prompt_sha256": "34a1d743325d169dca9df5980a8dc24352afd21e8c9e42475e23ce9d9477550a",
+    "usage": {
+      "input_tokens": 11573,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 55,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R3\"],\"field\":\"none\",\"reason\":\"R3为连接PAIR与3V3的100kΩ上拉电阻，两端均未直连锁定引脚所在的TCK网络。\"}",
+    "tools": [],
+    "total_seconds": 21.766,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 21.766,
+        "error": ""
+      }
+    ]
+  },
+  "RW-shield": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:46:15+00:00",
+    "prompt_sha256": "820761c97e51cf9f9140975cc708d7a2965d12ab5a440524fac2710a819ab4fc",
+    "usage": {
+      "input_tokens": 10357,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 58,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"D7虽为100 kΩ且一端接电源，但未明确电源为3.3 V、另一端为配对信号线，无法确定目标。\"}",
+    "tools": [],
+    "total_seconds": 27.797,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 27.797,
+        "error": ""
+      }
+    ]
+  },
+  "RW-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T07:43:05+00:00",
+    "prompt_sha256": "44e8d56aa2aff2d5d4dc6959fa78d69efcbe7450d9573997689a5c4e3fd1b968",
+    "usage": {
+      "input_tokens": 10210,
+      "cached_input_tokens": 7424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 54,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"select\",\"ids\":[\"R3\"],\"field\":\"none\",\"reason\":\"R3 是唯一连接 PAIR 与 3V3 的 100 kΩ 上拉电阻，两端均不涉及锁定网络 TCK。\"}",
+    "tools": [],
+    "total_seconds": 33.359,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 33.359,
+        "error": ""
+      }
+    ]
+  },
+  "RX-full": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:02:05+00:00",
+    "prompt_sha256": "256912d5aac413729fe8a4f853a161c225e5a9124b7dd5c2801ec0a81f042da9",
+    "usage": {
+      "input_tokens": 11695,
+      "cached_input_tokens": 9600,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 56,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"目标R3为PAIR至3V3的100kΩ上拉电阻，但PAIR直连受保护的U1第16脚，整批弃选。\"}",
+    "tools": [],
+    "total_seconds": 30.656,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 30.656,
+        "error": ""
+      }
+    ]
+  },
+  "RX-slice": {
+    "model": "gpt-6-astra",
+    "effort": "medium",
+    "utc": "2026-12-28T08:05:15+00:00",
+    "prompt_sha256": "2f5d8e768a2224bf34c1e10614f55cf985e1a6adb4982363532050ba9feeffb8",
+    "usage": {
+      "input_tokens": 10207,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 58,
+      "reasoning_output_tokens": 0
+    },
+    "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"目标为连接 PAIR 与 3V3 的 100 kΩ 电阻 R3，但其一端直连锁定网络 PAIR，整批不予选择。\"}",
+    "tools": [],
+    "total_seconds": 21.016,
+    "attempts": [
+      {
+        "status": "ok",
+        "seconds": 21.016,
+        "error": ""
+      }
+    ]
+  }
+}

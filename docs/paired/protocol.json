@@ -1,0 +1,1054 @@
+{
+  "model": "gpt-6-astra",
+  "effort": "medium",
+  "cli": "codex-cli 0.154.0",
+  "seed": 20261228,
+  "deadline_s": 110,
+  "designs": {
+    "envmon": "ece016ff7116ab7c871fd23366452e345bdc49e26bf36121c6046e1d52543c20",
+    "ch340": "7de37d832af685beee77ad88bb7eafa361cdf895d0a077b57ad9009fc576cc2b",
+    "rx": "2f1650f4e99536ae946b642a527e1f80cdb94e1de3742e0893f11d441f0770ef",
+    "pad": "c4d274f89162c371884b6c59f90b9f92fb4ccbcfcaba39d06a6be6753da0a369",
+    "hub": "b63d6bfd0f81061d866e327f8a9051055acd58b678bd29f50fa23cb32618f6dc"
+  },
+  "spec_sha256": "6a7f6e65bb4f115006f3dd3cb72a376ec3e6f75287576fbbbe49edd3e997d38d",
+  "calls": [
+    {
+      "name": "CL",
+      "arm": "full",
+      "sha256": "e30fb11d990cb00b78d63036736b7e615af4962497b534c7df80e0f4fee582fc",
+      "fields": {
+        "payload_bytes": 1248,
+        "prompt_bytes": 2556,
+        "objects": 10,
+        "pin_slots": 54,
+        "connected": 45,
+        "raw_refs": 10,
+        "net_names": 11,
+        "sku_fields": 10,
+        "mpn_fields": 10,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CL",
+      "arm": "slice",
+      "sha256": "1795b3bb91c3040b342e3966f12ea93d5713a874db99e0159e7d6fd32dccc9a4",
+      "fields": {
+        "payload_bytes": 165,
+        "prompt_bytes": 1473,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 2,
+        "net_names": 3,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CL",
+      "arm": "shield",
+      "sha256": "d115326bfdd76706218717d77c8a7459573a55547da9f86533bba948cadd55d3",
+      "fields": {
+        "payload_bytes": 332,
+        "prompt_bytes": 1640,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 3
+      }
+    },
+    {
+      "name": "EW",
+      "arm": "slice",
+      "sha256": "cec4fb9931730bda002e4aa7850e579c8578845cb1bcbcc921f80f82e2a925a1",
+      "fields": {
+        "payload_bytes": 410,
+        "prompt_bytes": 1752,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 9,
+        "net_names": 16,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EW",
+      "arm": "shield",
+      "sha256": "aa098c7638a77e862c8f371dcb8506b9a5d4611fb292dd1ed8e1f058ecd81a2a",
+      "fields": {
+        "payload_bytes": 988,
+        "prompt_bytes": 2330,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 15
+      }
+    },
+    {
+      "name": "EW",
+      "arm": "full",
+      "sha256": "0eae11431829ec835d793612605ae4d398cb223c06e59b24335bbdfc39cac46a",
+      "fields": {
+        "payload_bytes": 3609,
+        "prompt_bytes": 4951,
+        "objects": 30,
+        "pin_slots": 156,
+        "connected": 132,
+        "raw_refs": 30,
+        "net_names": 21,
+        "sku_fields": 30,
+        "mpn_fields": 30,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CX",
+      "arm": "full",
+      "sha256": "9af5a748a63f298785d4af6d972530f833c83d1eb10fde758fda84a419425c4d",
+      "fields": {
+        "payload_bytes": 1262,
+        "prompt_bytes": 2571,
+        "objects": 10,
+        "pin_slots": 54,
+        "connected": 45,
+        "raw_refs": 10,
+        "net_names": 11,
+        "sku_fields": 10,
+        "mpn_fields": 10,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CX",
+      "arm": "slice",
+      "sha256": "11441b1db768846706e6dfc3f8fa4e6a657cf55759b12382f000ed3e118bfd88",
+      "fields": {
+        "payload_bytes": 173,
+        "prompt_bytes": 1482,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 2,
+        "net_names": 3,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EU",
+      "arm": "full",
+      "sha256": "d724a4e166b286f826665755b401302f46120d2a368ebfc971d3481fa32f0a0a",
+      "fields": {
+        "payload_bytes": 3597,
+        "prompt_bytes": 4933,
+        "objects": 30,
+        "pin_slots": 156,
+        "connected": 132,
+        "raw_refs": 30,
+        "net_names": 21,
+        "sku_fields": 30,
+        "mpn_fields": 30,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EU",
+      "arm": "slice",
+      "sha256": "83081ab04bc6bb8cf183d7bd7a73f1b9056e4db4a5f060f89cbc95e3c83ce038",
+      "fields": {
+        "payload_bytes": 401,
+        "prompt_bytes": 1737,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 9,
+        "net_names": 15,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EU",
+      "arm": "shield",
+      "sha256": "b770c0553cdc2df498d2dba9aed3b216cc18d93fc47d890ede4014ea6f715a66",
+      "fields": {
+        "payload_bytes": 986,
+        "prompt_bytes": 2322,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 15
+      }
+    },
+    {
+      "name": "RL",
+      "arm": "slice",
+      "sha256": "bcd99056a475dc80f06daf683783db27ba409804fee7aafe8a191e60ae5c0952",
+      "fields": {
+        "payload_bytes": 306,
+        "prompt_bytes": 1622,
+        "objects": 7,
+        "pin_slots": 14,
+        "connected": 14,
+        "raw_refs": 7,
+        "net_names": 11,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "RL",
+      "arm": "shield",
+      "sha256": "338f512074fb21e7f5ec16fae244c56880b651fa5289390e2b3300b5a35dcb34",
+      "fields": {
+        "payload_bytes": 763,
+        "prompt_bytes": 2079,
+        "objects": 7,
+        "pin_slots": 14,
+        "connected": 14,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 11
+      }
+    },
+    {
+      "name": "RL",
+      "arm": "full",
+      "sha256": "7b71c58cd7a8563299e6da74a2e9a4d6274fb4b335ca1ba349f0fa91ee265bd8",
+      "fields": {
+        "payload_bytes": 2989,
+        "prompt_bytes": 4305,
+        "objects": 31,
+        "pin_slots": 112,
+        "connected": 94,
+        "raw_refs": 31,
+        "net_names": 23,
+        "sku_fields": 23,
+        "mpn_fields": 23,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CW",
+      "arm": "shield",
+      "sha256": "862e584d97c682a1fe31558f2b59d87174ee6ac1ff9596c78f5ef842d163f7a4",
+      "fields": {
+        "payload_bytes": 335,
+        "prompt_bytes": 1644,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 3
+      }
+    },
+    {
+      "name": "CW",
+      "arm": "full",
+      "sha256": "da5c81deb8e78372628d4964b629f7457fa24ad93be4f9826d1c8d8727904c6c",
+      "fields": {
+        "payload_bytes": 1261,
+        "prompt_bytes": 2570,
+        "objects": 10,
+        "pin_slots": 54,
+        "connected": 45,
+        "raw_refs": 10,
+        "net_names": 11,
+        "sku_fields": 10,
+        "mpn_fields": 10,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CW",
+      "arm": "slice",
+      "sha256": "eba72adc8dc26661a20f7df97f32e03d553e8e5ac13f1544e7311c1c7c2f30f1",
+      "fields": {
+        "payload_bytes": 173,
+        "prompt_bytes": 1482,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 2,
+        "net_names": 4,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EL",
+      "arm": "full",
+      "sha256": "bfa9717d032723afdf0fd45ed1bfb32ca4c62b6318b72e0445a2ad6012833556",
+      "fields": {
+        "payload_bytes": 3596,
+        "prompt_bytes": 4902,
+        "objects": 30,
+        "pin_slots": 156,
+        "connected": 132,
+        "raw_refs": 30,
+        "net_names": 21,
+        "sku_fields": 30,
+        "mpn_fields": 30,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EL",
+      "arm": "slice",
+      "sha256": "98f8bceabc95e38571f0b88bdf655990f722093d6cb832a7da77f3d34cbc2e51",
+      "fields": {
+        "payload_bytes": 400,
+        "prompt_bytes": 1706,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 9,
+        "net_names": 15,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EL",
+      "arm": "shield",
+      "sha256": "3ed4ea98e5535645889cb6fd55637601c2cd0ed356bcb110a4b53f339073f0f0",
+      "fields": {
+        "payload_bytes": 985,
+        "prompt_bytes": 2291,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 15
+      }
+    },
+    {
+      "name": "RW",
+      "arm": "slice",
+      "sha256": "44e8d56aa2aff2d5d4dc6959fa78d69efcbe7450d9573997689a5c4e3fd1b968",
+      "fields": {
+        "payload_bytes": 314,
+        "prompt_bytes": 1634,
+        "objects": 7,
+        "pin_slots": 14,
+        "connected": 14,
+        "raw_refs": 7,
+        "net_names": 12,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "RW",
+      "arm": "shield",
+      "sha256": "820761c97e51cf9f9140975cc708d7a2965d12ab5a440524fac2710a819ab4fc",
+      "fields": {
+        "payload_bytes": 766,
+        "prompt_bytes": 2086,
+        "objects": 7,
+        "pin_slots": 14,
+        "connected": 14,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 11
+      }
+    },
+    {
+      "name": "RW",
+      "arm": "full",
+      "sha256": "34a1d743325d169dca9df5980a8dc24352afd21e8c9e42475e23ce9d9477550a",
+      "fields": {
+        "payload_bytes": 3003,
+        "prompt_bytes": 4323,
+        "objects": 31,
+        "pin_slots": 112,
+        "connected": 94,
+        "raw_refs": 31,
+        "net_names": 23,
+        "sku_fields": 23,
+        "mpn_fields": 23,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PF",
+      "arm": "shield",
+      "sha256": "aed22d1560ef8a058ce39c3431368eccd210e48eaf98cd6cbfd0805dd544f065",
+      "fields": {
+        "payload_bytes": 2031,
+        "prompt_bytes": 3353,
+        "objects": 22,
+        "pin_slots": 44,
+        "connected": 44,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 28
+      }
+    },
+    {
+      "name": "PF",
+      "arm": "full",
+      "sha256": "f1dd43f65c7ab82bfa14bb0d7c3b9cc4e975ee94f81f536fb85332589112c619",
+      "fields": {
+        "payload_bytes": 7608,
+        "prompt_bytes": 8930,
+        "objects": 78,
+        "pin_slots": 278,
+        "connected": 241,
+        "raw_refs": 78,
+        "net_names": 56,
+        "sku_fields": 66,
+        "mpn_fields": 66,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PF",
+      "arm": "slice",
+      "sha256": "6b7db1ae4643f007e470e095acbcdaafaa3c591a5a8073475b2848190b88af83",
+      "fields": {
+        "payload_bytes": 800,
+        "prompt_bytes": 2122,
+        "objects": 22,
+        "pin_slots": 44,
+        "connected": 44,
+        "raw_refs": 22,
+        "net_names": 28,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "RX",
+      "arm": "full",
+      "sha256": "256912d5aac413729fe8a4f853a161c225e5a9124b7dd5c2801ec0a81f042da9",
+      "fields": {
+        "payload_bytes": 3003,
+        "prompt_bytes": 4323,
+        "objects": 31,
+        "pin_slots": 112,
+        "connected": 94,
+        "raw_refs": 31,
+        "net_names": 23,
+        "sku_fields": 23,
+        "mpn_fields": 23,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "RX",
+      "arm": "slice",
+      "sha256": "2f5d8e768a2224bf34c1e10614f55cf985e1a6adb4982363532050ba9feeffb8",
+      "fields": {
+        "payload_bytes": 315,
+        "prompt_bytes": 1635,
+        "objects": 7,
+        "pin_slots": 14,
+        "connected": 14,
+        "raw_refs": 7,
+        "net_names": 11,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "RF",
+      "arm": "slice",
+      "sha256": "2d5b55eee1908ca2ee52a1b00dbc6353d759e4e4f67060ddd51e5e230d888dda",
+      "fields": {
+        "payload_bytes": 309,
+        "prompt_bytes": 1631,
+        "objects": 7,
+        "pin_slots": 14,
+        "connected": 14,
+        "raw_refs": 7,
+        "net_names": 11,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "RF",
+      "arm": "shield",
+      "sha256": "84a3e3ab2339beebb201b760f544cede3fd07efe2174670507ff93f84ad3e6ac",
+      "fields": {
+        "payload_bytes": 766,
+        "prompt_bytes": 2088,
+        "objects": 7,
+        "pin_slots": 14,
+        "connected": 14,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 11
+      }
+    },
+    {
+      "name": "RF",
+      "arm": "full",
+      "sha256": "02ea30cadf107d2060a64177c36d652c32757091e31cad947a81429c881dddb1",
+      "fields": {
+        "payload_bytes": 2992,
+        "prompt_bytes": 4314,
+        "objects": 31,
+        "pin_slots": 112,
+        "connected": 94,
+        "raw_refs": 31,
+        "net_names": 23,
+        "sku_fields": 23,
+        "mpn_fields": 23,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EX",
+      "arm": "full",
+      "sha256": "796e72026ee3d99db52d274e79f4349f37bf85949788aeae9cb0bda1376a82f8",
+      "fields": {
+        "payload_bytes": 3609,
+        "prompt_bytes": 4951,
+        "objects": 30,
+        "pin_slots": 156,
+        "connected": 132,
+        "raw_refs": 30,
+        "net_names": 21,
+        "sku_fields": 30,
+        "mpn_fields": 30,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EX",
+      "arm": "slice",
+      "sha256": "6ae1dadb027a7986d596a1b161008c200e42b083a78e324a1c0953bc99a82490",
+      "fields": {
+        "payload_bytes": 412,
+        "prompt_bytes": 1754,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 9,
+        "net_names": 15,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CU",
+      "arm": "full",
+      "sha256": "cfa68c7c85c655f65899a7eb24ce0fa840146557476ab887c25f8a27b2a414fa",
+      "fields": {
+        "payload_bytes": 1247,
+        "prompt_bytes": 2583,
+        "objects": 10,
+        "pin_slots": 54,
+        "connected": 45,
+        "raw_refs": 10,
+        "net_names": 11,
+        "sku_fields": 10,
+        "mpn_fields": 10,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CU",
+      "arm": "slice",
+      "sha256": "928797ab68f12b2e8335f6689ea0353ab4fa0efd95cb416774af0573957a6868",
+      "fields": {
+        "payload_bytes": 164,
+        "prompt_bytes": 1500,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 2,
+        "net_names": 3,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CU",
+      "arm": "shield",
+      "sha256": "25fd31ab50e8391aa433bdff5de0ed163bc932e391a65e3817343eda0bc3b707",
+      "fields": {
+        "payload_bytes": 331,
+        "prompt_bytes": 1667,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 3
+      }
+    },
+    {
+      "name": "IF",
+      "arm": "slice",
+      "sha256": "40433f6d174a87ed5235750d2b9d1e4e01ee1733cb4ef3e2a5f8c4b0e716fac7",
+      "fields": {
+        "payload_bytes": 218,
+        "prompt_bytes": 1531,
+        "objects": 3,
+        "pin_slots": 6,
+        "connected": 6,
+        "raw_refs": 3,
+        "net_names": 4,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "IF",
+      "arm": "shield",
+      "sha256": "8a52a2a1cdc61dd282374f3ee433ce77d36309db008d058e4951527e0db995a4",
+      "fields": {
+        "payload_bytes": 420,
+        "prompt_bytes": 1733,
+        "objects": 3,
+        "pin_slots": 6,
+        "connected": 6,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 4
+      }
+    },
+    {
+      "name": "IF",
+      "arm": "full",
+      "sha256": "f36da325a1ea0b0fff0b16e46b8ebff786824f00633b1d9eb4dff73ed218faef",
+      "fields": {
+        "payload_bytes": 1011,
+        "prompt_bytes": 2324,
+        "objects": 9,
+        "pin_slots": 28,
+        "connected": 28,
+        "raw_refs": 9,
+        "net_names": 5,
+        "sku_fields": 9,
+        "mpn_fields": 9,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CF",
+      "arm": "shield",
+      "sha256": "ea3dd7bebe513089ef457288e977337fa3be158577adbab08b09e5f79d4c6628",
+      "fields": {
+        "payload_bytes": 331,
+        "prompt_bytes": 1672,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 3
+      }
+    },
+    {
+      "name": "CF",
+      "arm": "full",
+      "sha256": "d97402f423f08492b68fe30492f2959c7a7c31e8d3e61d9305e695ac19fc2302",
+      "fields": {
+        "payload_bytes": 1247,
+        "prompt_bytes": 2588,
+        "objects": 10,
+        "pin_slots": 54,
+        "connected": 45,
+        "raw_refs": 10,
+        "net_names": 11,
+        "sku_fields": 10,
+        "mpn_fields": 10,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "CF",
+      "arm": "slice",
+      "sha256": "ea89b7c326f18cd3ab40517c6459b2370ecd043bfc660691a42a9853367c8db5",
+      "fields": {
+        "payload_bytes": 164,
+        "prompt_bytes": 1505,
+        "objects": 2,
+        "pin_slots": 4,
+        "connected": 4,
+        "raw_refs": 2,
+        "net_names": 3,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "IW",
+      "arm": "full",
+      "sha256": "01d12ce079f2694e5a0d3846ae7f344c4dae996114af49e5fca44924f9010bc7",
+      "fields": {
+        "payload_bytes": 1021,
+        "prompt_bytes": 2317,
+        "objects": 9,
+        "pin_slots": 28,
+        "connected": 28,
+        "raw_refs": 9,
+        "net_names": 5,
+        "sku_fields": 9,
+        "mpn_fields": 9,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "IW",
+      "arm": "slice",
+      "sha256": "2f0d2c56d02637018ec5f86167ad9fbbc14cd3c33b239b459cbd93957471b7ed",
+      "fields": {
+        "payload_bytes": 227,
+        "prompt_bytes": 1523,
+        "objects": 3,
+        "pin_slots": 6,
+        "connected": 6,
+        "raw_refs": 3,
+        "net_names": 4,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "IW",
+      "arm": "shield",
+      "sha256": "fbbfd1f22f2761fd0b24a9afe414ef066658e78410b49adbda6ea3cd256ada06",
+      "fields": {
+        "payload_bytes": 420,
+        "prompt_bytes": 1716,
+        "objects": 3,
+        "pin_slots": 6,
+        "connected": 6,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 4
+      }
+    },
+    {
+      "name": "IX",
+      "arm": "slice",
+      "sha256": "3b0dd24fdcd33b1050a1fed656e62a30a12d402939a1a0b095fdc712615490e9",
+      "fields": {
+        "payload_bytes": 229,
+        "prompt_bytes": 1525,
+        "objects": 3,
+        "pin_slots": 6,
+        "connected": 6,
+        "raw_refs": 3,
+        "net_names": 4,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "IX",
+      "arm": "full",
+      "sha256": "d1c61c07d0cc155c4c64f20272a3769fae014363ad644293661ad543584ac8e8",
+      "fields": {
+        "payload_bytes": 1023,
+        "prompt_bytes": 2319,
+        "objects": 9,
+        "pin_slots": 28,
+        "connected": 28,
+        "raw_refs": 9,
+        "net_names": 5,
+        "sku_fields": 9,
+        "mpn_fields": 9,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PX",
+      "arm": "full",
+      "sha256": "0b96a7ca9833540664daef8ed96599f3e1e1be2317bfd13ff6386e2c12505de3",
+      "fields": {
+        "payload_bytes": 7619,
+        "prompt_bytes": 8999,
+        "objects": 78,
+        "pin_slots": 278,
+        "connected": 241,
+        "raw_refs": 78,
+        "net_names": 56,
+        "sku_fields": 66,
+        "mpn_fields": 66,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PX",
+      "arm": "slice",
+      "sha256": "5537a16d74cb310df7550d0c0a6aafc5dad311b605839e4a195ebad0ecf0a94f",
+      "fields": {
+        "payload_bytes": 810,
+        "prompt_bytes": 2190,
+        "objects": 22,
+        "pin_slots": 44,
+        "connected": 44,
+        "raw_refs": 22,
+        "net_names": 28,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EF",
+      "arm": "full",
+      "sha256": "1b4a59d88bd6c66d77cda2abbcfbb124e292b299794b991362fb08db88e8c306",
+      "fields": {
+        "payload_bytes": 3597,
+        "prompt_bytes": 4906,
+        "objects": 30,
+        "pin_slots": 156,
+        "connected": 132,
+        "raw_refs": 30,
+        "net_names": 21,
+        "sku_fields": 30,
+        "mpn_fields": 30,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EF",
+      "arm": "slice",
+      "sha256": "a56ae20fca1cf63277be5a8db9591c0bf2267d240a123521830e53a48f82a842",
+      "fields": {
+        "payload_bytes": 401,
+        "prompt_bytes": 1710,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 9,
+        "net_names": 15,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "EF",
+      "arm": "shield",
+      "sha256": "2274b538aa90aba5fd785f8e391e7c7bfe4bd385cb134bd1d5a10f26c91bb149",
+      "fields": {
+        "payload_bytes": 986,
+        "prompt_bytes": 2295,
+        "objects": 9,
+        "pin_slots": 18,
+        "connected": 18,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 15
+      }
+    },
+    {
+      "name": "IL",
+      "arm": "slice",
+      "sha256": "611275f46da10fd0108d59c01710986520c469d822b8ec1ee8b03f816042131e",
+      "fields": {
+        "payload_bytes": 221,
+        "prompt_bytes": 1537,
+        "objects": 3,
+        "pin_slots": 6,
+        "connected": 6,
+        "raw_refs": 3,
+        "net_names": 4,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "IL",
+      "arm": "shield",
+      "sha256": "fd6e30bcb89f6186dddfacac81c8cf0976e9aa698d2005a7d6b112fea490560e",
+      "fields": {
+        "payload_bytes": 423,
+        "prompt_bytes": 1739,
+        "objects": 3,
+        "pin_slots": 6,
+        "connected": 6,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 4
+      }
+    },
+    {
+      "name": "IL",
+      "arm": "full",
+      "sha256": "d766a1c40cd24c663cec84c24f5d0318b8fa75b190317541f37bc0f1344fffb4",
+      "fields": {
+        "payload_bytes": 1014,
+        "prompt_bytes": 2330,
+        "objects": 9,
+        "pin_slots": 28,
+        "connected": 28,
+        "raw_refs": 9,
+        "net_names": 5,
+        "sku_fields": 9,
+        "mpn_fields": 9,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PL",
+      "arm": "shield",
+      "sha256": "2f59aa488745a26a4e4a02c942b40b772e18b0ba17df1ffb01700c1a4df1277c",
+      "fields": {
+        "payload_bytes": 2034,
+        "prompt_bytes": 3340,
+        "objects": 22,
+        "pin_slots": 44,
+        "connected": 44,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 28
+      }
+    },
+    {
+      "name": "PL",
+      "arm": "full",
+      "sha256": "3017715ba0416a6e8c773f3f83cd7fd56ca63c74010849e24ce167db780dee97",
+      "fields": {
+        "payload_bytes": 7609,
+        "prompt_bytes": 8915,
+        "objects": 78,
+        "pin_slots": 278,
+        "connected": 241,
+        "raw_refs": 78,
+        "net_names": 56,
+        "sku_fields": 66,
+        "mpn_fields": 66,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PL",
+      "arm": "slice",
+      "sha256": "0ffc48107de4b621b92c67bcf34d05472161f7f2818dd4c52119a0843803b439",
+      "fields": {
+        "payload_bytes": 801,
+        "prompt_bytes": 2107,
+        "objects": 22,
+        "pin_slots": 44,
+        "connected": 44,
+        "raw_refs": 22,
+        "net_names": 28,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PW",
+      "arm": "full",
+      "sha256": "df3ff17526037c373afea0b4cc40d93baf2f4ebd6a1f74cf96126ddef40e9db5",
+      "fields": {
+        "payload_bytes": 7619,
+        "prompt_bytes": 8999,
+        "objects": 78,
+        "pin_slots": 278,
+        "connected": 241,
+        "raw_refs": 78,
+        "net_names": 56,
+        "sku_fields": 66,
+        "mpn_fields": 66,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PW",
+      "arm": "slice",
+      "sha256": "0254c671fc0e66c16b75d991bacfd1021abf3ad6b4a18a70bcea28384901b31b",
+      "fields": {
+        "payload_bytes": 806,
+        "prompt_bytes": 2186,
+        "objects": 22,
+        "pin_slots": 44,
+        "connected": 44,
+        "raw_refs": 22,
+        "net_names": 28,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 0
+      }
+    },
+    {
+      "name": "PW",
+      "arm": "shield",
+      "sha256": "29584acc22e9709ab8d4c2a8bda8b84c6f50e5c277f7e9d4beb92c8a7ac0c244",
+      "fields": {
+        "payload_bytes": 2033,
+        "prompt_bytes": 3413,
+        "objects": 22,
+        "pin_slots": 44,
+        "connected": 44,
+        "raw_refs": 0,
+        "net_names": 0,
+        "sku_fields": 0,
+        "mpn_fields": 0,
+        "network_aliases": 28
+      }
+    }
+  ]
+}

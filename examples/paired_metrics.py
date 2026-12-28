@@ -55,6 +55,13 @@ def counts(rows):
         native_ready=total(answered, "ready_for_native"),
         valid_native=total(accepted, "native_pass"),
         verified_later=total(accepted, "retest_pass"),
+        delivered_first=sum(
+            r["eligible"] and (not r["write"] or bool(r.get("native_pass"))) for r in accepted
+        ),
+        delivered_including_retest=sum(
+            r["eligible"] and (not r["write"] or bool(r.get("native_pass") or r.get("retest_pass")))
+            for r in accepted
+        ),
     )
 
 

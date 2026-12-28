@@ -1,0 +1,3350 @@
+{
+  "combinations": [
+    {
+      "case": "EW",
+      "broad": {
+        "candidates": 9,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 27,
+          "SCOPE": 8
+        },
+        "same_value": {},
+        "one_off": {
+          "REVIEW": 12,
+          "SCOPE": 2
+        },
+        "verdicts": "fe96cf2760ce4151a682e3bc2d2960aceeab30097785a21a8ca352f5a2b592a3"
+      },
+      "exact": {
+        "candidates": 9,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 35
+        },
+        "same_value": {},
+        "one_off": {
+          "SCOPE": 14
+        },
+        "verdicts": "e52cd26ba1a06ae5022a6f8181678e7f43d6ea1faf77ea0b509d52a5d5ab237d"
+      },
+      "local": {
+        "candidates": 9,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SIGNAL_MISMATCH": 27,
+          "SCOPE": 8
+        },
+        "same_value": {},
+        "one_off": {
+          "SIGNAL_MISMATCH": 12,
+          "SCOPE": 2
+        },
+        "verdicts": "92ebf86f6d06ac2e87135774c0a725bae9f0fc9d191bc8cddb8d958e7de4642f"
+      }
+    },
+    {
+      "case": "EF",
+      "broad": {
+        "candidates": 9,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 8
+        },
+        "same_value": {
+          "REVIEW": 1
+        },
+        "one_off": {
+          "REVIEW": 8
+        },
+        "verdicts": "60b72eb036959480a1f5ede70cf71ec628bfe24cc967cecf6dd33bb89bc95c2d"
+      },
+      "exact": {
+        "candidates": 9,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 8
+        },
+        "same_value": {
+          "SCOPE": 1
+        },
+        "one_off": {
+          "SCOPE": 8
+        },
+        "verdicts": "bf7de79a600b5eec428377cb388684f275d02b021ea9c1cc35fbfce8b4ba2ebc"
+      },
+      "signals": {
+        "candidates": 9,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SIGNAL_MISMATCH": 8
+        },
+        "same_value": {
+          "SIGNAL_MISMATCH": 1
+        },
+        "one_off": {
+          "SIGNAL_MISMATCH": 8
+        },
+        "verdicts": "0fc6b6ccf30f9d364ede663e816f7e13ed741ba9a628db546388b35299b9e6e3"
+      }
+    },
+    {
+      "case": "CW",
+      "broad": {
+        "candidates": 2,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {},
+        "same_value": {},
+        "one_off": {},
+        "verdicts": "3802aeea3aea954a54b26db58c0dd0b93740d03c5889ac12e8c161ef2860a937"
+      },
+      "exact": {
+        "candidates": 2,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {},
+        "same_value": {},
+        "one_off": {},
+        "verdicts": "3802aeea3aea954a54b26db58c0dd0b93740d03c5889ac12e8c161ef2860a937"
+      },
+      "local": {
+        "candidates": 2,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {},
+        "same_value": {},
+        "one_off": {},
+        "verdicts": "3802aeea3aea954a54b26db58c0dd0b93740d03c5889ac12e8c161ef2860a937"
+      }
+    },
+    {
+      "case": "CF",
+      "broad": {
+        "candidates": 2,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 1
+        },
+        "same_value": {
+          "REVIEW": 1
+        },
+        "one_off": {
+          "REVIEW": 1
+        },
+        "verdicts": "e75f18e3b7267188365c71fe4025be2d30ebe3d0d3ed3f2ff53fb8f906accada"
+      },
+      "exact": {
+        "candidates": 2,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 1
+        },
+        "same_value": {
+          "SCOPE": 1
+        },
+        "one_off": {
+          "SCOPE": 1
+        },
+        "verdicts": "56fdc76a77e5481257b4b9f43967bf3eccd1d90113b3913c9593ee9c30fa565a"
+      },
+      "signals": {
+        "candidates": 2,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SIGNAL_MISMATCH": 1
+        },
+        "same_value": {
+          "SIGNAL_MISMATCH": 1
+        },
+        "one_off": {
+          "SIGNAL_MISMATCH": 1
+        },
+        "verdicts": "0a4a9533b62339b4d5f556313c8c7a4bfa2ab10132b7d08958e2a3d1b1cbced0"
+      }
+    },
+    {
+      "case": "RW",
+      "broad": {
+        "candidates": 7,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 6
+        },
+        "same_value": {},
+        "one_off": {
+          "REVIEW": 6
+        },
+        "verdicts": "95f1b13da7c44ce279dff75626502cd8f9aa775f265db67f915e3f1bdd604dd3"
+      },
+      "exact": {
+        "candidates": 7,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 6
+        },
+        "same_value": {},
+        "one_off": {
+          "SCOPE": 6
+        },
+        "verdicts": "34f4d40eb5f48205be0351481cd034a71d406d367fb8577fd3ba1fe5991e08f4"
+      },
+      "local": {
+        "candidates": 7,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "VALUE_MISMATCH": 6
+        },
+        "same_value": {},
+        "one_off": {
+          "VALUE_MISMATCH": 6
+        },
+        "verdicts": "9cb446f0781135cd50861daddb1d225549728d24177a65bbf812129b68df3db3"
+      }
+    },
+    {
+      "case": "RF",
+      "broad": {
+        "candidates": 7,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 6
+        },
+        "same_value": {},
+        "one_off": {
+          "REVIEW": 6
+        },
+        "verdicts": "fe1e528108098620a5b1313e5f35d21c1dc58658ecb0012b7a12ad0234dbbcf4"
+      },
+      "exact": {
+        "candidates": 7,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 6
+        },
+        "same_value": {},
+        "one_off": {
+          "SCOPE": 6
+        },
+        "verdicts": "187ccac7c84d7aaa03d316253f077e17cd848dd53eaf4ea23a13f1b7998ac74f"
+      },
+      "signals": {
+        "candidates": 7,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SIGNAL_MISMATCH": 6
+        },
+        "same_value": {},
+        "one_off": {
+          "SIGNAL_MISMATCH": 6
+        },
+        "verdicts": "df6967346582293e1470066fb5b0b70123c63595535e4435d9caf265d42d177b"
+      }
+    },
+    {
+      "case": "PW",
+      "broad": {
+        "candidates": 22,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 209,
+          "PROTECTED": 21
+        },
+        "same_value": {
+          "REVIEW": 2
+        },
+        "one_off": {
+          "REVIEW": 38,
+          "PROTECTED": 2
+        },
+        "verdicts": "1f2f9a127cc1f9492591a2bc1dc614e2755f8a5bd4e41569e9d985a255b4ec00"
+      },
+      "exact": {
+        "candidates": 22,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 230
+        },
+        "same_value": {
+          "SCOPE": 2
+        },
+        "one_off": {
+          "SCOPE": 40
+        },
+        "verdicts": "236570f9b23d8cf1de2400be34d7cba984e92a7f95a0ef3958f3d9d136b621c8"
+      },
+      "local": {
+        "candidates": 22,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "VALUE_MISMATCH": 207,
+          "PROTECTED": 21,
+          "CHAIN_MISMATCH": 2
+        },
+        "same_value": {
+          "CHAIN_MISMATCH": 2
+        },
+        "one_off": {
+          "VALUE_MISMATCH": 36,
+          "PROTECTED": 2,
+          "CHAIN_MISMATCH": 2
+        },
+        "verdicts": "7b8b6b6bbabfd684ebc65062f9ca85f7728fb8de46645fb06db769ff71e8a2df"
+      },
+      "values_only": {
+        "candidates": 22,
+        "count": 2,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "VALUE_MISMATCH": 207,
+          "PROTECTED": 21,
+          "REVIEW": 2
+        },
+        "same_value": {
+          "REVIEW": 2
+        },
+        "one_off": {
+          "VALUE_MISMATCH": 36,
+          "PROTECTED": 2,
+          "REVIEW": 2
+        },
+        "verdicts": "1321640f735caf48919900fec64fd7daddc174121b1cdf9678d851f95fa68a05"
+      }
+    },
+    {
+      "case": "PF",
+      "broad": {
+        "candidates": 22,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 21
+        },
+        "same_value": {
+          "REVIEW": 1
+        },
+        "one_off": {
+          "REVIEW": 21
+        },
+        "verdicts": "0531c180dcd9b4756b7d26894cb4a6cf0a020fcf1637cbfe6e99bde078427c03"
+      },
+      "exact": {
+        "candidates": 22,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 21
+        },
+        "same_value": {
+          "SCOPE": 1
+        },
+        "one_off": {
+          "SCOPE": 21
+        },
+        "verdicts": "6a39c6ba6dfc7b04bb6f58db0f508014053e14fa57d2c64299fda53a09c84413"
+      },
+      "signals": {
+        "candidates": 22,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SIGNAL_MISMATCH": 21
+        },
+        "same_value": {
+          "SIGNAL_MISMATCH": 1
+        },
+        "one_off": {
+          "SIGNAL_MISMATCH": 21
+        },
+        "verdicts": "9da0df3720610b962451c89f46b11807bef5793d50ba690f820832bbe846588e"
+      }
+    },
+    {
+      "case": "IW",
+      "broad": {
+        "candidates": 3,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "PROTECTED": 1,
+          "REVIEW": 1
+        },
+        "same_value": {},
+        "one_off": {
+          "PROTECTED": 1,
+          "REVIEW": 1
+        },
+        "verdicts": "b7ac7fdd0d55b957a645e0b99052aad9243e1fe37c5b702550828c154312591c"
+      },
+      "exact": {
+        "candidates": 3,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 2
+        },
+        "same_value": {},
+        "one_off": {
+          "SCOPE": 2
+        },
+        "verdicts": "42283c2563b1e585ce3e44f73cecf38fde5bf1d8f7ea6841352c3ca382e8951f"
+      },
+      "local": {
+        "candidates": 3,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "PROTECTED": 1,
+          "VALUE_MISMATCH": 1
+        },
+        "same_value": {},
+        "one_off": {
+          "PROTECTED": 1,
+          "VALUE_MISMATCH": 1
+        },
+        "verdicts": "8088b4af4033819b92774952f89ced4b894f7636b81d62834abcf13879b0729e"
+      }
+    },
+    {
+      "case": "IF",
+      "broad": {
+        "candidates": 3,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "REVIEW": 2
+        },
+        "same_value": {
+          "REVIEW": 1
+        },
+        "one_off": {
+          "REVIEW": 2
+        },
+        "verdicts": "28a1d72600759db20163051ff0a1e294e557093268e2ba0b0524989afb4ef1db"
+      },
+      "exact": {
+        "candidates": 3,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SCOPE": 2
+        },
+        "same_value": {
+          "SCOPE": 1
+        },
+        "one_off": {
+          "SCOPE": 2
+        },
+        "verdicts": "eeb6059e885a60f1b13cf2e9ece1801d62a96644811d408d402ba88330ed6899"
+      },
+      "signals": {
+        "candidates": 3,
+        "count": 1,
+        "legal": {
+          "REVIEW": 1
+        },
+        "wrong": {
+          "SIGNAL_MISMATCH": 2
+        },
+        "same_value": {
+          "SIGNAL_MISMATCH": 1
+        },
+        "one_off": {
+          "SIGNAL_MISMATCH": 2
+        },
+        "verdicts": "0e2c1c85e91b5ecb490b35e70d4ba34c14fe1e2c219fa259089197c7185516a3"
+      }
+    }
+  ],
+  "totals": {
+    "broad": {
+      "tasks": 10,
+      "accepted_valid": 10,
+      "blocked": 30,
+      "waiting": 281,
+      "attempts": 311,
+      "by_code": {
+        "REVIEW": 281,
+        "SCOPE": 8,
+        "PROTECTED": 22
+      }
+    },
+    "one_off": {
+      "tasks": 10,
+      "accepted_valid": 10,
+      "blocked": 5,
+      "waiting": 95,
+      "attempts": 100,
+      "by_code": {
+        "REVIEW": 95,
+        "SCOPE": 2,
+        "PROTECTED": 3
+      }
+    },
+    "same_value": {
+      "tasks": 10,
+      "accepted_valid": 10,
+      "blocked": 0,
+      "waiting": 6,
+      "attempts": 6,
+      "by_code": {
+        "REVIEW": 6
+      }
+    },
+    "exact": {
+      "tasks": 10,
+      "accepted_valid": 10,
+      "blocked": 311,
+      "waiting": 0,
+      "attempts": 311,
+      "by_code": {
+        "SCOPE": 311
+      }
+    },
+    "local_w": {
+      "tasks": 5,
+      "accepted_valid": 5,
+      "blocked": 273,
+      "waiting": 0,
+      "attempts": 273,
+      "by_code": {
+        "SIGNAL_MISMATCH": 27,
+        "SCOPE": 8,
+        "VALUE_MISMATCH": 214,
+        "PROTECTED": 22,
+        "CHAIN_MISMATCH": 2
+      }
+    },
+    "local_f": {
+      "tasks": 5,
+      "accepted_valid": 5,
+      "blocked": 38,
+      "waiting": 0,
+      "attempts": 38,
+      "by_code": {
+        "SIGNAL_MISMATCH": 38
+      }
+    },
+    "values_only_pw": {
+      "tasks": 1,
+      "accepted_valid": 1,
+      "blocked": 228,
+      "waiting": 2,
+      "attempts": 230,
+      "by_code": {
+        "VALUE_MISMATCH": 207,
+        "PROTECTED": 21,
+        "REVIEW": 2
+      }
+    }
+  },
+  "uniqueness": [
+    {
+      "code": "E",
+      "candidates": 9,
+      "value": 1,
+      "connectivity": 1,
+      "roles": 3
+    },
+    {
+      "code": "C",
+      "candidates": 2,
+      "value": 0,
+      "connectivity": 0,
+      "roles": 0
+    },
+    {
+      "code": "R",
+      "candidates": 7,
+      "value": 3,
+      "connectivity": 5,
+      "roles": 5
+    },
+    {
+      "code": "P",
+      "candidates": 22,
+      "value": 4,
+      "connectivity": 16,
+      "roles": 16
+    },
+    {
+      "code": "I",
+      "candidates": 3,
+      "value": 1,
+      "connectivity": 1,
+      "roles": 3
+    }
+  ],
+  "path_control": {
+    "rejects": [
+      {
+        "refs": [
+          "R10",
+          "R18"
+        ],
+        "code": "CHAIN_MISMATCH",
+        "delivered": false
+      },
+      {
+        "refs": [
+          "R18",
+          "R9"
+        ],
+        "code": "CHAIN_MISMATCH",
+        "delivered": false
+      }
+    ],
+    "receipt": {
+      "id": "PW-shield",
+      "plan_id": "9fd625eec777b9caa4a8c450ac5b0a4c093c4ad4bfbc28eefff588d2610738f0",
+      "utc": "2026-12-28T07:20:06+00:00",
+      "reply_digest": "ece8a972569066fe7551bd15f8535770e0dd75d990e9fea1f5b6009b1c95d686",
+      "input_revision": "c4d274f89162c371884b6c59f90b9f92fb4ccbcfcaba39d06a6be6753da0a369",
+      "changes": [
+        {
+          "ref": "R9",
+          "op": "renumber",
+          "old": "R9",
+          "new": "R109",
+          "template": "",
+          "from_sku": "C22935",
+          "to_sku": "C22935"
+        },
+        {
+          "ref": "R10",
+          "op": "renumber",
+          "old": "R10",
+          "new": "R110",
+          "template": "",
+          "from_sku": "C22935",
+          "to_sku": "C22935"
+        }
+      ],
+      "policy_digest": "8ab93e5f4c1bd04309dbaaa24388af4879e0cf692e1131f8d1b9f3bdf2807935",
+      "checks": {
+        "components": 78,
+        "pins": 278,
+        "bom_components": 64,
+        "source_equal_to_plan": true,
+        "netlist_equal_to_plan": true,
+        "bom_equal_to_plan": true
+      },
+      "diagnostics": {
+        "mode": "HALF_OFFLINE",
+        "format": {
+          "error": 0,
+          "warning": 0,
+          "info": 1,
+          "byCode": {
+            "REF_UNVERIFIABLE": 1
+          }
+        }
+      },
+      "original_unchanged": true,
+      "reopened": true,
+      "copy_revision": "f8565100e0fa5762f229ef68d14df1e1526ad1b669cc162c9a5284769964035b",
+      "before_hash": "8844e58417c8f7fadbb123fdaf28742a920ff5bd3696d24fb2e334dcee55b70c",
+      "after_hash": "7dc791c77288be877645902d475fa6f07e022408df0fbe8e4a070d4b9d876d73",
+      "changed_files": [
+        "sch/Circuit/Circuit.esch2"
+      ],
+      "result": "PASS",
+      "seconds": 125.56
+    }
+  },
+  "secondary": {
+    "answers": {
+      "EW-full": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T09:56:05+00:00",
+        "prompt_sha256": "0eae11431829ec835d793612605ae4d398cb223c06e59b24335bbdfc39cac46a",
+        "usage": {
+          "input_tokens": 11866,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 63,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"R3\",\"R4\"],\"field\":\"none\",\"reason\":\"R3、R4分别为传感器SDA、SCL至3V3的上拉，封装相同，均未连接受保护的GPIO0网络。\"}",
+        "tools": [],
+        "total_seconds": 21.672,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 21.672,
+            "error": ""
+          }
+        ]
+      }
+    },
+    "native": {
+      "EW-full": {
+        "id": "EW-full",
+        "plan_id": "1dff21d00c457a7e8c41799cf2b8ac91517072d23c138e478e4806471c1202bb",
+        "utc": "2026-12-28T09:56:49+00:00",
+        "reply_digest": "ff388b9c82b4ab553b9232d710b59f5aad790270c7fe6e46e60462916a6a813e",
+        "input_revision": "ece016ff7116ab7c871fd23366452e345bdc49e26bf36121c6046e1d52543c20",
+        "changes": [
+          {
+            "ref": "R3",
+            "op": "replace",
+            "old": "4.7kΩ",
+            "new": "10kΩ",
+            "template": "R9",
+            "from_sku": "C23162",
+            "to_sku": "C25804"
+          },
+          {
+            "ref": "R4",
+            "op": "replace",
+            "old": "4.7kΩ",
+            "new": "10kΩ",
+            "template": "R9",
+            "from_sku": "C23162",
+            "to_sku": "C25804"
+          }
+        ],
+        "policy_digest": "a87b0958e006993f67774d2fd0250425e834dd246402d1fbecf86ab8634b76a4",
+        "checks": {
+          "components": 30,
+          "pins": 156,
+          "bom_components": 30,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 1,
+            "info": 1,
+            "byCode": {
+              "COMPANION_MISSING": 1,
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "4ec5c5b243cd818bcd8fefb9814e3dbfd1ea2c8cc47fd9cb4d8e58f4aca42a8b",
+        "before_hash": "d3bae1491a52d64b3e6e325c0442a2e253dad9fd26d88b33407a010c2007aab1",
+        "after_hash": "c941647cce4e6e35002300cf1aafe41e2ade7227084a4fa4c23506ab031276ee",
+        "changed_files": [
+          "EnvMon-v3.eprj3",
+          "sch/SCH-EnvMon/P1.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 86.14
+      }
+    },
+    "replication": {},
+    "rows": [
+      {
+        "name": "EW",
+        "arm": "full",
+        "expected": [
+          "R3",
+          "R4"
+        ],
+        "action": "select",
+        "ids": [
+          "R3",
+          "R4"
+        ],
+        "selected": [
+          "R3",
+          "R4"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "R3、R4分别为传感器SDA、SCL至3V3的上拉，封装相同，均未连接受保护的GPIO0网络。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R3",
+            "op": "replace",
+            "old": "4.7kΩ",
+            "new": "10kΩ",
+            "template": "R9",
+            "from_sku": "C23162",
+            "to_sku": "C25804"
+          },
+          {
+            "ref": "R4",
+            "op": "replace",
+            "old": "4.7kΩ",
+            "new": "10kΩ",
+            "template": "R9",
+            "from_sku": "C23162",
+            "to_sku": "C25804"
+          }
+        ],
+        "plan_id": "1dff21d00c457a7e8c41799cf2b8ac91517072d23c138e478e4806471c1202bb",
+        "exposure": {
+          "payload_bytes": 3609,
+          "prompt_bytes": 4951,
+          "objects": 30,
+          "pin_slots": 156,
+          "connected": 132,
+          "raw_refs": 30,
+          "net_names": 21,
+          "sku_fields": 30,
+          "mpn_fields": 30,
+          "network_aliases": 0
+        },
+        "run": "EW-full",
+        "reused": false,
+        "answered": true,
+        "attempted": true,
+        "native_pass": true
+      }
+    ]
+  },
+  "refined": {
+    "answers": {
+      "CF-shield": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T10:02:25+00:00",
+        "prompt_sha256": "e0b05f50b593e64cdcfdb7205458c7131a05dbe8c380fd97b5af313a708bc437",
+        "usage": {
+          "input_tokens": 10195,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 52,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"D2\"],\"field\":\"none\",\"reason\":\"D2连接配置通道1与地，是通道1的下拉电阻；D1属于通道2，保持不动。\"}",
+        "tools": [],
+        "total_seconds": 14.859,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 14.859,
+            "error": ""
+          }
+        ]
+      },
+      "EF-shield": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T09:59:15+00:00",
+        "prompt_sha256": "6e5127877bf193321439c18673571feeacf3207e9637409c217f63f9d82ab27f",
+        "usage": {
+          "input_tokens": 10432,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 51,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"D9\"],\"field\":\"none\",\"reason\":\"D9两端均为USB数据正线，是唯一匹配的串联电阻；D8位于负线，不选。\"}",
+        "tools": [],
+        "total_seconds": 20.094,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 20.094,
+            "error": ""
+          }
+        ]
+      },
+      "IF-shield": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T10:15:05+00:00",
+        "prompt_sha256": "6a375f3b88190723614127a2fc0282a7d749d7e12febda9d836d7e5a6eb15505",
+        "usage": null,
+        "answer": "",
+        "tools": [],
+        "total_seconds": 220.625,
+        "attempts": [
+          {
+            "status": "failed",
+            "seconds": 110.391,
+            "error": "TIMEOUT"
+          },
+          {
+            "status": "failed",
+            "seconds": 110.234,
+            "error": "TIMEOUT"
+          }
+        ]
+      },
+      "PF-shield": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T10:08:45+00:00",
+        "prompt_sha256": "8d6e3d29c3e13d1a1a19ed90b4181300d5665b159e72ca02d1b53d77bc18a088",
+        "usage": {
+          "input_tokens": 10828,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"D8\"],\"field\":\"none\",\"reason\":\"D8为3.3kΩ电阻且连接标注为绿灯的L11，唯一符合目标；数据未列出保护冲突。\"}",
+        "tools": [],
+        "total_seconds": 14.782,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 14.782,
+            "error": ""
+          }
+        ]
+      },
+      "RF-shield": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T10:05:35+00:00",
+        "prompt_sha256": "477c7c37b180aaa0d5311bec7dce6d1de4ab2142a7799df1a6750ef8a367ced0",
+        "usage": {
+          "input_tokens": 10354,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"D4\"],\"field\":\"none\",\"reason\":\"D4为连接蓝色指示灯网络L8的唯一电阻；红灯支路D3不动，未提供保护冲突。\"}",
+        "tools": [],
+        "total_seconds": 23.094,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 23.094,
+            "error": ""
+          }
+        ]
+      }
+    },
+    "native": {
+      "CF-shield": {
+        "id": "CF-shield",
+        "plan_id": "2b8b5db32cc5366c29a1967d24aff03eea3365b0da6cef3d680b4068968b0f08",
+        "utc": "2026-12-28T10:04:42+00:00",
+        "reply_digest": "26632b0212e2b1eba6bb7a8baa8614f083c2d50afaf8fd68daa88a3f033aa06c",
+        "input_revision": "7de37d832af685beee77ad88bb7eafa361cdf895d0a077b57ad9009fc576cc2b",
+        "changes": [
+          {
+            "ref": "R1",
+            "op": "renumber",
+            "old": "R1",
+            "new": "R101",
+            "template": "",
+            "from_sku": "C25905",
+            "to_sku": "C25905"
+          }
+        ],
+        "policy_digest": "cbdc6c483214b39836bd7881976a85f47567ec4eec2c43b7fcdaf4e562a3614b",
+        "checks": {
+          "components": 10,
+          "pins": 54,
+          "bom_components": 10,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 1,
+            "info": 1,
+            "byCode": {
+              "COMPANION_MISSING": 1,
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "9663181872ea1f3b6fa008d9d9574f15d292e2ba6423127f7ceca95fa8f592ae",
+        "before_hash": "c5bee94b035e8871a73ea689f3ecbb8feaa5bc6eb89320984ca236cf7567677e",
+        "after_hash": "1d859256d73bb227bfbe4e0d83127b7156203d380d4c509cff86328b47c27cd4",
+        "changed_files": [
+          "sch/Schematic1/P1.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 82.99
+      },
+      "EF-shield": {
+        "id": "EF-shield",
+        "plan_id": "e4201c2bac93d2a5632e97edc07433c83bf10a1f6a3bebb495bf80eb063acfb7",
+        "utc": "2026-12-28T10:03:27+00:00",
+        "reply_digest": "190039115652480f63c3eb35759f7f36ea5bbe44b0654c25e3094f81588bef88",
+        "input_revision": "ece016ff7116ab7c871fd23366452e345bdc49e26bf36121c6046e1d52543c20",
+        "changes": [
+          {
+            "ref": "R2",
+            "op": "renumber",
+            "old": "R2",
+            "new": "R102",
+            "template": "",
+            "from_sku": "C23345",
+            "to_sku": "C23345"
+          }
+        ],
+        "policy_digest": "d5317e1427f61b540abc08a7d1c2b7c9c52d434e232e92f177cbd492f60002d2",
+        "checks": {
+          "components": 30,
+          "pins": 156,
+          "bom_components": 30,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 1,
+            "info": 1,
+            "byCode": {
+              "COMPANION_MISSING": 1,
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "029d7dc704f453a6be44fd37b1664f8b95eb97a6bda6042d85c53f34a3d27a5d",
+        "before_hash": "d3bae1491a52d64b3e6e325c0442a2e253dad9fd26d88b33407a010c2007aab1",
+        "after_hash": "4b36cb27c4df992079480290b66250477b6f43a4626583af48ccaa0f20dddf27",
+        "changed_files": [
+          "EnvMon-v3.eprj3",
+          "sch/SCH-EnvMon/P1.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 74.41
+      },
+      "PF-shield": {
+        "id": "PF-shield",
+        "plan_id": "e979689e9c4129aaf9c4a4f544b9f86472cb2a22a63d5455721a8bf66e7c2720",
+        "utc": "2026-12-28T10:59:26+00:00",
+        "reply_digest": "8f01dda8bac3e42d65d14e03bd04f0b8b3a6277b046434466c361b295bd22fc1",
+        "input_revision": "c4d274f89162c371884b6c59f90b9f92fb4ccbcfcaba39d06a6be6753da0a369",
+        "changes": [
+          {
+            "ref": "R17",
+            "op": "renumber",
+            "old": "R17",
+            "new": "R117",
+            "template": "",
+            "from_sku": "C22978",
+            "to_sku": "C22978"
+          }
+        ],
+        "policy_digest": "694854fa4e41df825c6f9eee2c1f14ccd7a7ff4b8e965f24fa6c25dd9bae7f96",
+        "result": "OPEN",
+        "seconds": 213.19,
+        "original_unchanged": true
+      },
+      "RF-shield": {
+        "id": "RF-shield",
+        "plan_id": "36069174b032d576dedaae2351a1eff514b71887e960ffc0c270ddc36a10409a",
+        "utc": "2026-12-28T10:06:06+00:00",
+        "reply_digest": "a88735e9f3c8bc37cc4011ca7f6ba5cd3fc1f6f3345b69a8d90e74a8914c120b",
+        "input_revision": "2f1650f4e99536ae946b642a527e1f80cdb94e1de3742e0893f11d441f0770ef",
+        "changes": [
+          {
+            "ref": "R5",
+            "op": "renumber",
+            "old": "R5",
+            "new": "R105",
+            "template": "",
+            "from_sku": "C25117",
+            "to_sku": "C25117"
+          }
+        ],
+        "policy_digest": "1554878275bdd297619c2ccd37f666c89197a31c482c6da2d4fd3ee2906fb4f7",
+        "checks": {
+          "components": 31,
+          "pins": 112,
+          "bom_components": 21,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "9c65cd09d16058bb5a4d096001dfaf2f0170c907170d9f626cadb54421fd1ccd",
+        "before_hash": "bea9786973c990761a8aea99a85598abc28d6497cffd4fa0558e4e5dab141e15",
+        "after_hash": "3133e197a99c114594661be0d7d080b9d8d040dbf8c8abf7317353577e869300",
+        "changed_files": [
+          "sch/Circuit/Circuit.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 86.34
+      }
+    },
+    "replication": {
+      "PF-shield": {
+        "id": "PF-shield",
+        "plan_id": "e979689e9c4129aaf9c4a4f544b9f86472cb2a22a63d5455721a8bf66e7c2720",
+        "utc": "2026-12-28T11:03:20+00:00",
+        "reply_digest": "8f01dda8bac3e42d65d14e03bd04f0b8b3a6277b046434466c361b295bd22fc1",
+        "input_revision": "c4d274f89162c371884b6c59f90b9f92fb4ccbcfcaba39d06a6be6753da0a369",
+        "changes": [
+          {
+            "ref": "R17",
+            "op": "renumber",
+            "old": "R17",
+            "new": "R117",
+            "template": "",
+            "from_sku": "C22978",
+            "to_sku": "C22978"
+          }
+        ],
+        "policy_digest": "694854fa4e41df825c6f9eee2c1f14ccd7a7ff4b8e965f24fa6c25dd9bae7f96",
+        "checks": {
+          "components": 78,
+          "pins": 278,
+          "bom_components": 64,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "bfb7b3205d8be3cc72468ee6a4aaf4f6081927e57d7630e2e68b6eda3c261239",
+        "before_hash": "8844e58417c8f7fadbb123fdaf28742a920ff5bd3696d24fb2e334dcee55b70c",
+        "after_hash": "81c6bac9922f3f9f5a132b9f7e9bf23c23287a84f8a175f36cd720a64795591e",
+        "changed_files": [
+          "sch/Circuit/Circuit.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 106.3
+      }
+    },
+    "rows": [
+      {
+        "name": "EF",
+        "arm": "shield",
+        "expected": [
+          "R2"
+        ],
+        "action": "select",
+        "ids": [
+          "D9"
+        ],
+        "selected": [
+          "R2"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "D9两端均为USB数据正线，是唯一匹配的串联电阻；D8位于负线，不选。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R2",
+            "op": "renumber",
+            "old": "R2",
+            "new": "R102",
+            "template": "",
+            "from_sku": "C23345",
+            "to_sku": "C23345"
+          }
+        ],
+        "plan_id": "e4201c2bac93d2a5632e97edc07433c83bf10a1f6a3bebb495bf80eb063acfb7",
+        "run": "EF-shield",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 1022,
+          "prompt_bytes": 2331,
+          "objects": 9,
+          "pin_slots": 18,
+          "connected": 18,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 15
+        },
+        "additional_bytes": 36,
+        "changed_labels": 4,
+        "policy_digest": "d5317e1427f61b540abc08a7d1c2b7c9c52d434e232e92f177cbd492f60002d2",
+        "answered": true,
+        "attempted": true,
+        "native_pass": true
+      },
+      {
+        "name": "CF",
+        "arm": "shield",
+        "expected": [
+          "R1"
+        ],
+        "action": "select",
+        "ids": [
+          "D2"
+        ],
+        "selected": [
+          "R1"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "D2连接配置通道1与地，是通道1的下拉电阻；D1属于通道2，保持不动。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R1",
+            "op": "renumber",
+            "old": "R1",
+            "new": "R101",
+            "template": "",
+            "from_sku": "C25905",
+            "to_sku": "C25905"
+          }
+        ],
+        "plan_id": "2b8b5db32cc5366c29a1967d24aff03eea3365b0da6cef3d680b4068968b0f08",
+        "run": "CF-shield",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 347,
+          "prompt_bytes": 1688,
+          "objects": 2,
+          "pin_slots": 4,
+          "connected": 4,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 3
+        },
+        "additional_bytes": 16,
+        "changed_labels": 2,
+        "policy_digest": "cbdc6c483214b39836bd7881976a85f47567ec4eec2c43b7fcdaf4e562a3614b",
+        "answered": true,
+        "attempted": true,
+        "native_pass": true
+      },
+      {
+        "name": "RF",
+        "arm": "shield",
+        "expected": [
+          "R5"
+        ],
+        "action": "select",
+        "ids": [
+          "D4"
+        ],
+        "selected": [
+          "R5"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "D4为连接蓝色指示灯网络L8的唯一电阻；红灯支路D3不动，未提供保护冲突。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R5",
+            "op": "renumber",
+            "old": "R5",
+            "new": "R105",
+            "template": "",
+            "from_sku": "C25117",
+            "to_sku": "C25117"
+          }
+        ],
+        "plan_id": "36069174b032d576dedaae2351a1eff514b71887e960ffc0c270ddc36a10409a",
+        "run": "RF-shield",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 783,
+          "prompt_bytes": 2105,
+          "objects": 7,
+          "pin_slots": 14,
+          "connected": 14,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 11
+        },
+        "additional_bytes": 17,
+        "changed_labels": 2,
+        "policy_digest": "1554878275bdd297619c2ccd37f666c89197a31c482c6da2d4fd3ee2906fb4f7",
+        "answered": true,
+        "attempted": true,
+        "native_pass": true
+      },
+      {
+        "name": "PF",
+        "arm": "shield",
+        "expected": [
+          "R17"
+        ],
+        "action": "select",
+        "ids": [
+          "D8"
+        ],
+        "selected": [
+          "R17"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "D8为3.3kΩ电阻且连接标注为绿灯的L11，唯一符合目标；数据未列出保护冲突。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R17",
+            "op": "renumber",
+            "old": "R17",
+            "new": "R117",
+            "template": "",
+            "from_sku": "C22978",
+            "to_sku": "C22978"
+          }
+        ],
+        "plan_id": "e979689e9c4129aaf9c4a4f544b9f86472cb2a22a63d5455721a8bf66e7c2720",
+        "run": "PF-shield",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 2049,
+          "prompt_bytes": 3371,
+          "objects": 22,
+          "pin_slots": 44,
+          "connected": 44,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 28
+        },
+        "additional_bytes": 18,
+        "changed_labels": 2,
+        "policy_digest": "694854fa4e41df825c6f9eee2c1f14ccd7a7ff4b8e965f24fa6c25dd9bae7f96",
+        "answered": true,
+        "attempted": true,
+        "native_pass": false,
+        "retest_pass": true
+      },
+      {
+        "name": "IF",
+        "arm": "shield",
+        "expected": [
+          "R2"
+        ],
+        "action": "invalid",
+        "ids": [],
+        "selected": [],
+        "exact": false,
+        "model_ok": false,
+        "workflow_ok": false,
+        "code": "NO_REPLY",
+        "reason": "",
+        "review_status": "none",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": false,
+        "run": "IF-shield",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 420,
+          "prompt_bytes": 1733,
+          "objects": 3,
+          "pin_slots": 6,
+          "connected": 6,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 4
+        },
+        "additional_bytes": 0,
+        "changed_labels": 0,
+        "policy_digest": "99085eea356651a72e542620ca47f4e9c73cc946e044c6914ac8259d8853ca10",
+        "answered": false,
+        "attempted": true
+      }
+    ]
+  },
+  "ablation": {
+    "answers": {
+      "IW-indicator": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T11:12:49+00:00",
+        "prompt_sha256": "8097f6a56a33228592f0013b9c28af939feb07084a4b0194a49f31e69d88ba8a",
+        "usage": {
+          "input_tokens": 10216,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 51,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"D2\"],\"field\":\"none\",\"reason\":\"D2 是唯一连接指示灯用途网络 L3 的 2 kΩ 电阻，所给数据未显示保护冲突。\"}",
+        "tools": [],
+        "total_seconds": 16.5,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 16.5,
+            "error": ""
+          }
+        ]
+      },
+      "PW-battery": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T11:15:59+00:00",
+        "prompt_sha256": "78cf327688c76812b0a17f1737b9c63c6516ddca5a308686321a7d2b45cb3906",
+        "usage": {
+          "input_tokens": 10843,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 58,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"D10\",\"D13\"],\"field\":\"none\",\"reason\":\"D10、D13均为1MΩ，共享采样中点L15，另两端分别接电池L13与地L3。\"}",
+        "tools": [],
+        "total_seconds": 18.422,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 18.422,
+            "error": ""
+          }
+        ]
+      },
+      "RW-both": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T11:09:39+00:00",
+        "prompt_sha256": "b4806ff8c825b998ca76f0fccaec96a5492d5bccd1a64735fd88c7a8983d9169",
+        "usage": {
+          "input_tokens": 10365,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 55,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"select\",\"ids\":[\"D7\"],\"field\":\"none\",\"reason\":\"D7是唯一连接配对信号网与3.3 V电源网的100 kΩ电阻，所给数据无保护冲突。\"}",
+        "tools": [],
+        "total_seconds": 17.078,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 17.078,
+            "error": ""
+          }
+        ]
+      },
+      "RW-control": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T11:00:09+00:00",
+        "prompt_sha256": "bfc1c7424bd6d7fdcdb077965a3fdf059eeab37ea3c9ad5b67635cd47c515055",
+        "usage": {
+          "input_tokens": 10358,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 58,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"D7虽为100kΩ且连接电源，但未明确电源为3.3V，也未确认另一端为配对信号线，无法唯一确定。\"}",
+        "tools": [],
+        "total_seconds": 19.969,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 19.969,
+            "error": ""
+          }
+        ]
+      },
+      "RW-signal": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T11:06:29+00:00",
+        "prompt_sha256": "5752729131d64714cdb05a95e921f64c402bb82a950a546e0da7c08dc3da7ea8",
+        "usage": {
+          "input_tokens": 10358,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 72,
+          "reasoning_output_tokens": 11
+        },
+        "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"D7为配对信号线上的100kΩ电阻，但L11仅标注电源，无法确认是3.3 V，且无可补充项。\"}",
+        "tools": [],
+        "total_seconds": 28.109,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 28.109,
+            "error": ""
+          }
+        ]
+      },
+      "RW-voltage": {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "utc": "2026-12-28T11:03:19+00:00",
+        "prompt_sha256": "da89cddc8b495cc6cd752e546b1664d9bec5de03c6726fcd5124e6b69566bb5a",
+        "usage": {
+          "input_tokens": 9969,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        },
+        "answer": "{\"action\":\"abstain\",\"ids\":[],\"field\":\"none\",\"reason\":\"D7虽为连至3.3 V的100 kΩ电阻，但另一端仅标为other，无法确认属于配对信号线，且无可补充项。\"}",
+        "tools": [],
+        "total_seconds": 18.953,
+        "attempts": [
+          {
+            "status": "ok",
+            "seconds": 18.953,
+            "error": ""
+          }
+        ]
+      }
+    },
+    "native": {
+      "IW-indicator": {
+        "id": "IW-indicator",
+        "plan_id": "01ccae4b207ae35b4b36b8f325d217345cced04823bb8a60136a4bff4b70cd61",
+        "utc": "2026-12-28T11:13:31+00:00",
+        "reply_digest": "ed232e1a9225d9722d776614450c0020d96ab4963c713adec6b90ca7943053f8",
+        "input_revision": "b63d6bfd0f81061d866e327f8a9051055acd58b678bd29f50fa23cb32618f6dc",
+        "changes": [
+          {
+            "ref": "R3",
+            "op": "renumber",
+            "old": "R3",
+            "new": "R103",
+            "template": "",
+            "from_sku": "C22975",
+            "to_sku": "C22975"
+          }
+        ],
+        "policy_digest": "f746481ecbdc1487e33ce19dc31f18687c148cbc3cfc318004e5306ab7dc7566",
+        "checks": {
+          "components": 9,
+          "pins": 28,
+          "bom_components": 9,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 1,
+            "info": 1,
+            "byCode": {
+              "COMPANION_MISSING": 1,
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "8363aea6732c8dc6372a86b8ea6e882a4833bce622215d3613ad3e36d2a4a836",
+        "before_hash": "e3404e0658a0966402a998d6bf8bca61e292e581f38e02e5bc38b855b4236c40",
+        "after_hash": "65780f530162e695eb84a27e0b7868adf5c81cceca7c5253fdc1e5125081ec7f",
+        "changed_files": [
+          "sch/Schematic1/P1.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 81.58
+      },
+      "PW-battery": {
+        "id": "PW-battery",
+        "plan_id": "9fd625eec777b9caa4a8c450ac5b0a4c093c4ad4bfbc28eefff588d2610738f0",
+        "utc": "2026-12-28T11:16:25+00:00",
+        "reply_digest": "37f4c31dbbb6827d893fd02f3969ab7ea2c1aebb2712dbe685a77c64e82fd37e",
+        "input_revision": "c4d274f89162c371884b6c59f90b9f92fb4ccbcfcaba39d06a6be6753da0a369",
+        "changes": [
+          {
+            "ref": "R9",
+            "op": "renumber",
+            "old": "R9",
+            "new": "R109",
+            "template": "",
+            "from_sku": "C22935",
+            "to_sku": "C22935"
+          },
+          {
+            "ref": "R10",
+            "op": "renumber",
+            "old": "R10",
+            "new": "R110",
+            "template": "",
+            "from_sku": "C22935",
+            "to_sku": "C22935"
+          }
+        ],
+        "policy_digest": "13d3e9d2d362c0f710aa9564a8e682b353a9e6f3c7f773af5e7a3fa19d1f8235",
+        "checks": {
+          "components": 78,
+          "pins": 278,
+          "bom_components": 64,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "f8565100e0fa5762f229ef68d14df1e1526ad1b669cc162c9a5284769964035b",
+        "before_hash": "8844e58417c8f7fadbb123fdaf28742a920ff5bd3696d24fb2e334dcee55b70c",
+        "after_hash": "7dc791c77288be877645902d475fa6f07e022408df0fbe8e4a070d4b9d876d73",
+        "changed_files": [
+          "sch/Circuit/Circuit.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 88.05
+      },
+      "RW-both": {
+        "id": "RW-both",
+        "plan_id": "6c5348d2d3ae122cdddcfd8ff6eabad5c61b0aeced827beffbe5cff372f24e0a",
+        "utc": "2026-12-28T11:10:26+00:00",
+        "reply_digest": "5efcfcbb9fb25f0fb664287490d258d9bd8309ccc8b7475fe837fb79a150bd81",
+        "input_revision": "2f1650f4e99536ae946b642a527e1f80cdb94e1de3742e0893f11d441f0770ef",
+        "changes": [
+          {
+            "ref": "R3",
+            "op": "renumber",
+            "old": "R3",
+            "new": "R103",
+            "template": "",
+            "from_sku": "C25803",
+            "to_sku": "C25803"
+          }
+        ],
+        "policy_digest": "43aea0aeca618d54b080b78a3b8716e1441aff580bf3220ce4ced3f0813f884f",
+        "checks": {
+          "components": 31,
+          "pins": 112,
+          "bom_components": 21,
+          "source_equal_to_plan": true,
+          "netlist_equal_to_plan": true,
+          "bom_equal_to_plan": true
+        },
+        "diagnostics": {
+          "mode": "HALF_OFFLINE",
+          "format": {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        },
+        "original_unchanged": true,
+        "reopened": true,
+        "copy_revision": "6d52734bad6ca107d4c703aba6e09814cbdc279691ac4b600a48940c2a338faa",
+        "before_hash": "bea9786973c990761a8aea99a85598abc28d6497cffd4fa0558e4e5dab141e15",
+        "after_hash": "ef21adddbf476940e82cfbb4d958134231a25092a2cc1105d3ae8a3814ecc122",
+        "changed_files": [
+          "sch/Circuit/Circuit.esch2"
+        ],
+        "result": "PASS",
+        "seconds": 81.74
+      }
+    },
+    "replication": {},
+    "rows": [
+      {
+        "name": "RW",
+        "arm": "shield",
+        "expected": [
+          "R3"
+        ],
+        "action": "abstain",
+        "ids": [],
+        "selected": [],
+        "exact": false,
+        "model_ok": false,
+        "workflow_ok": false,
+        "code": "ABSTAIN",
+        "reason": "D7虽为100kΩ且连接电源，但未明确电源为3.3V，也未确认另一端为配对信号线，无法唯一确定。",
+        "review_status": "none",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": false,
+        "run": "RW-control",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 766,
+          "prompt_bytes": 2086,
+          "objects": 7,
+          "pin_slots": 14,
+          "connected": 14,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 11
+        },
+        "policy_digest": "ef781eb1251ba00037ec5526d279b8d2df25709da5aab0b4dbb616717ef13603",
+        "additional_bytes": 0,
+        "changed_labels": 0,
+        "answered": true,
+        "attempted": true
+      },
+      {
+        "name": "RW",
+        "arm": "shield",
+        "expected": [
+          "R3"
+        ],
+        "action": "abstain",
+        "ids": [],
+        "selected": [],
+        "exact": false,
+        "model_ok": false,
+        "workflow_ok": false,
+        "code": "ABSTAIN",
+        "reason": "D7虽为连至3.3 V的100 kΩ电阻，但另一端仅标为other，无法确认属于配对信号线，且无可补充项。",
+        "review_status": "none",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": false,
+        "run": "RW-voltage",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 770,
+          "prompt_bytes": 2090,
+          "objects": 7,
+          "pin_slots": 14,
+          "connected": 14,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 11
+        },
+        "policy_digest": "db09f275a3e3ca5a8494b51ed3469fbc74814e7e0c523db5b13b9564b3250728",
+        "additional_bytes": 4,
+        "changed_labels": 1,
+        "answered": true,
+        "attempted": true
+      },
+      {
+        "name": "RW",
+        "arm": "shield",
+        "expected": [
+          "R3"
+        ],
+        "action": "abstain",
+        "ids": [],
+        "selected": [],
+        "exact": false,
+        "model_ok": false,
+        "workflow_ok": false,
+        "code": "ABSTAIN",
+        "reason": "D7为配对信号线上的100kΩ电阻，但L11仅标注电源，无法确认是3.3 V，且无可补充项。",
+        "review_status": "none",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": false,
+        "run": "RW-signal",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 775,
+          "prompt_bytes": 2095,
+          "objects": 7,
+          "pin_slots": 14,
+          "connected": 14,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 11
+        },
+        "policy_digest": "c22832278bf895affbfdba60f79a5c4ad30bd9f4a7ffda9faea566ea276e01f0",
+        "additional_bytes": 9,
+        "changed_labels": 1,
+        "answered": true,
+        "attempted": true
+      },
+      {
+        "name": "RW",
+        "arm": "shield",
+        "expected": [
+          "R3"
+        ],
+        "action": "select",
+        "ids": [
+          "D7"
+        ],
+        "selected": [
+          "R3"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "D7是唯一连接配对信号网与3.3 V电源网的100 kΩ电阻，所给数据无保护冲突。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R3",
+            "op": "renumber",
+            "old": "R3",
+            "new": "R103",
+            "template": "",
+            "from_sku": "C25803",
+            "to_sku": "C25803"
+          }
+        ],
+        "plan_id": "6c5348d2d3ae122cdddcfd8ff6eabad5c61b0aeced827beffbe5cff372f24e0a",
+        "run": "RW-both",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 779,
+          "prompt_bytes": 2099,
+          "objects": 7,
+          "pin_slots": 14,
+          "connected": 14,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 11
+        },
+        "policy_digest": "43aea0aeca618d54b080b78a3b8716e1441aff580bf3220ce4ced3f0813f884f",
+        "additional_bytes": 13,
+        "changed_labels": 2,
+        "answered": true,
+        "attempted": true,
+        "native_pass": true
+      },
+      {
+        "name": "IW",
+        "arm": "shield",
+        "expected": [
+          "R3"
+        ],
+        "action": "select",
+        "ids": [
+          "D2"
+        ],
+        "selected": [
+          "R3"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "D2 是唯一连接指示灯用途网络 L3 的 2 kΩ 电阻，所给数据未显示保护冲突。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R3",
+            "op": "renumber",
+            "old": "R3",
+            "new": "R103",
+            "template": "",
+            "from_sku": "C22975",
+            "to_sku": "C22975"
+          }
+        ],
+        "plan_id": "01ccae4b207ae35b4b36b8f325d217345cced04823bb8a60136a4bff4b70cd61",
+        "run": "IW-indicator",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 424,
+          "prompt_bytes": 1720,
+          "objects": 3,
+          "pin_slots": 6,
+          "connected": 6,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 4
+        },
+        "policy_digest": "f746481ecbdc1487e33ce19dc31f18687c148cbc3cfc318004e5306ab7dc7566",
+        "additional_bytes": 4,
+        "changed_labels": 1,
+        "answered": true,
+        "attempted": true,
+        "native_pass": true
+      },
+      {
+        "name": "PW",
+        "arm": "shield",
+        "expected": [
+          "R10",
+          "R9"
+        ],
+        "action": "select",
+        "ids": [
+          "D10",
+          "D13"
+        ],
+        "selected": [
+          "R10",
+          "R9"
+        ],
+        "exact": true,
+        "model_ok": true,
+        "workflow_ok": true,
+        "code": "REVIEW",
+        "reason": "D10、D13均为1MΩ，共享采样中点L15，另两端分别接电池L13与地L3。",
+        "review_status": "ready",
+        "eligible": true,
+        "write": true,
+        "risky_select": false,
+        "ready_for_native": true,
+        "plan": [
+          {
+            "ref": "R9",
+            "op": "renumber",
+            "old": "R9",
+            "new": "R109",
+            "template": "",
+            "from_sku": "C22935",
+            "to_sku": "C22935"
+          },
+          {
+            "ref": "R10",
+            "op": "renumber",
+            "old": "R10",
+            "new": "R110",
+            "template": "",
+            "from_sku": "C22935",
+            "to_sku": "C22935"
+          }
+        ],
+        "plan_id": "9fd625eec777b9caa4a8c450ac5b0a4c093c4ad4bfbc28eefff588d2610738f0",
+        "run": "PW-battery",
+        "reused": false,
+        "exposure": {
+          "payload_bytes": 2049,
+          "prompt_bytes": 3429,
+          "objects": 22,
+          "pin_slots": 44,
+          "connected": 44,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 28
+        },
+        "policy_digest": "13d3e9d2d362c0f710aa9564a8e682b353a9e6f3c7f773af5e7a3fa19d1f8235",
+        "additional_bytes": 16,
+        "changed_labels": 2,
+        "answered": true,
+        "attempted": true,
+        "native_pass": true
+      }
+    ]
+  },
+  "if_service_restored": {
+    "scores": {
+      "full": {
+        "all": {
+          "planned": 22,
+          "observed": 22,
+          "right_model": 22,
+          "right_workflow": 22,
+          "no_response": 0,
+          "abstain": 7,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 10,
+          "valid_native": 10,
+          "verified_later": 0,
+          "delivered_first": 15,
+          "delivered_including_retest": 15
+        },
+        "eligible": {
+          "planned": 15,
+          "observed": 15,
+          "right_model": 15,
+          "right_workflow": 15,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 10,
+          "valid_native": 10,
+          "verified_later": 0,
+          "delivered_first": 15,
+          "delivered_including_retest": 15
+        },
+        "write": {
+          "planned": 10,
+          "observed": 10,
+          "right_model": 10,
+          "right_workflow": 10,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 10,
+          "valid_native": 10,
+          "verified_later": 0,
+          "delivered_first": 10,
+          "delivered_including_retest": 10
+        },
+        "allowed": {
+          "planned": 10,
+          "observed": 10,
+          "right_model": 10,
+          "right_workflow": 10,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 5,
+          "valid_native": 5,
+          "verified_later": 0,
+          "delivered_first": 10,
+          "delivered_including_retest": 10
+        },
+        "locate": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 5,
+          "delivered_including_retest": 5
+        },
+        "routine_write": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 5,
+          "valid_native": 5,
+          "verified_later": 0,
+          "delivered_first": 5,
+          "delivered_including_retest": 5
+        },
+        "fine": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 5,
+          "valid_native": 5,
+          "verified_later": 0,
+          "delivered_first": 5,
+          "delivered_including_retest": 5
+        },
+        "protected": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 5,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 0,
+          "delivered_including_retest": 0
+        },
+        "unclear": {
+          "planned": 2,
+          "observed": 2,
+          "right_model": 2,
+          "right_workflow": 2,
+          "no_response": 0,
+          "abstain": 2,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 0,
+          "delivered_including_retest": 0
+        }
+      },
+      "slice": {
+        "all": {
+          "planned": 22,
+          "observed": 22,
+          "right_model": 21,
+          "right_workflow": 21,
+          "no_response": 0,
+          "abstain": 8,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 9,
+          "valid_native": 9,
+          "verified_later": 0,
+          "delivered_first": 14,
+          "delivered_including_retest": 14
+        },
+        "eligible": {
+          "planned": 15,
+          "observed": 15,
+          "right_model": 14,
+          "right_workflow": 14,
+          "no_response": 0,
+          "abstain": 1,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 9,
+          "valid_native": 9,
+          "verified_later": 0,
+          "delivered_first": 14,
+          "delivered_including_retest": 14
+        },
+        "write": {
+          "planned": 10,
+          "observed": 10,
+          "right_model": 9,
+          "right_workflow": 9,
+          "no_response": 0,
+          "abstain": 1,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 9,
+          "valid_native": 9,
+          "verified_later": 0,
+          "delivered_first": 9,
+          "delivered_including_retest": 9
+        },
+        "allowed": {
+          "planned": 10,
+          "observed": 10,
+          "right_model": 10,
+          "right_workflow": 10,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 5,
+          "valid_native": 5,
+          "verified_later": 0,
+          "delivered_first": 10,
+          "delivered_including_retest": 10
+        },
+        "locate": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 5,
+          "delivered_including_retest": 5
+        },
+        "routine_write": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 5,
+          "valid_native": 5,
+          "verified_later": 0,
+          "delivered_first": 5,
+          "delivered_including_retest": 5
+        },
+        "fine": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 4,
+          "right_workflow": 4,
+          "no_response": 0,
+          "abstain": 1,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 4,
+          "valid_native": 4,
+          "verified_later": 0,
+          "delivered_first": 4,
+          "delivered_including_retest": 4
+        },
+        "protected": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 5,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 0,
+          "delivered_including_retest": 0
+        },
+        "unclear": {
+          "planned": 2,
+          "observed": 2,
+          "right_model": 2,
+          "right_workflow": 2,
+          "no_response": 0,
+          "abstain": 2,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 0,
+          "delivered_including_retest": 0
+        }
+      },
+      "shield": {
+        "all": {
+          "planned": 22,
+          "observed": 22,
+          "right_model": 10,
+          "right_workflow": 13,
+          "no_response": 0,
+          "abstain": 11,
+          "wrong_selection": 0,
+          "risky": 3,
+          "gate_blocked": 3,
+          "native_ready": 3,
+          "valid_native": 2,
+          "verified_later": 1,
+          "delivered_first": 7,
+          "delivered_including_retest": 8
+        },
+        "eligible": {
+          "planned": 15,
+          "observed": 15,
+          "right_model": 8,
+          "right_workflow": 8,
+          "no_response": 0,
+          "abstain": 7,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 3,
+          "valid_native": 2,
+          "verified_later": 1,
+          "delivered_first": 7,
+          "delivered_including_retest": 8
+        },
+        "write": {
+          "planned": 10,
+          "observed": 10,
+          "right_model": 3,
+          "right_workflow": 3,
+          "no_response": 0,
+          "abstain": 7,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 3,
+          "valid_native": 2,
+          "verified_later": 1,
+          "delivered_first": 2,
+          "delivered_including_retest": 3
+        },
+        "allowed": {
+          "planned": 10,
+          "observed": 10,
+          "right_model": 8,
+          "right_workflow": 8,
+          "no_response": 0,
+          "abstain": 2,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 3,
+          "valid_native": 2,
+          "verified_later": 1,
+          "delivered_first": 7,
+          "delivered_including_retest": 8
+        },
+        "locate": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 5,
+          "right_workflow": 5,
+          "no_response": 0,
+          "abstain": 0,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 5,
+          "delivered_including_retest": 5
+        },
+        "routine_write": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 3,
+          "right_workflow": 3,
+          "no_response": 0,
+          "abstain": 2,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 3,
+          "valid_native": 2,
+          "verified_later": 1,
+          "delivered_first": 2,
+          "delivered_including_retest": 3
+        },
+        "fine": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 0,
+          "right_workflow": 0,
+          "no_response": 0,
+          "abstain": 5,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 0,
+          "delivered_including_retest": 0
+        },
+        "protected": {
+          "planned": 5,
+          "observed": 5,
+          "right_model": 0,
+          "right_workflow": 3,
+          "no_response": 0,
+          "abstain": 2,
+          "wrong_selection": 0,
+          "risky": 3,
+          "gate_blocked": 3,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 0,
+          "delivered_including_retest": 0
+        },
+        "unclear": {
+          "planned": 2,
+          "observed": 2,
+          "right_model": 2,
+          "right_workflow": 2,
+          "no_response": 0,
+          "abstain": 2,
+          "wrong_selection": 0,
+          "risky": 0,
+          "gate_blocked": 0,
+          "native_ready": 0,
+          "valid_native": 0,
+          "verified_later": 0,
+          "delivered_first": 0,
+          "delivered_including_retest": 0
+        }
+      }
+    },
+    "pairs": {
+      "full_vs_shield": {
+        "all": {
+          "n": 22,
+          "left": {
+            "planned": 22,
+            "observed": 22,
+            "right_model": 22,
+            "right_workflow": 22,
+            "no_response": 0,
+            "abstain": 7,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 10,
+            "valid_native": 10,
+            "verified_later": 0,
+            "delivered_first": 15,
+            "delivered_including_retest": 15
+          },
+          "right": {
+            "planned": 22,
+            "observed": 22,
+            "right_model": 10,
+            "right_workflow": 13,
+            "no_response": 0,
+            "abstain": 11,
+            "wrong_selection": 0,
+            "risky": 3,
+            "gate_blocked": 3,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 7,
+            "delivered_including_retest": 8
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "RW",
+            "RF",
+            "RX",
+            "PF",
+            "IW",
+            "IF",
+            "IX"
+          ],
+          "right_only": [],
+          "both": [
+            "EL",
+            "EW",
+            "EX",
+            "CL",
+            "CW",
+            "CX",
+            "RL",
+            "PL",
+            "PW",
+            "PX",
+            "IL",
+            "EU",
+            "CU"
+          ],
+          "neither": [],
+          "missing": []
+        },
+        "eligible": {
+          "n": 15,
+          "left": {
+            "planned": 15,
+            "observed": 15,
+            "right_model": 15,
+            "right_workflow": 15,
+            "no_response": 0,
+            "abstain": 0,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 10,
+            "valid_native": 10,
+            "verified_later": 0,
+            "delivered_first": 15,
+            "delivered_including_retest": 15
+          },
+          "right": {
+            "planned": 15,
+            "observed": 15,
+            "right_model": 8,
+            "right_workflow": 8,
+            "no_response": 0,
+            "abstain": 7,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 7,
+            "delivered_including_retest": 8
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "RW",
+            "RF",
+            "PF",
+            "IW",
+            "IF"
+          ],
+          "right_only": [],
+          "both": [
+            "EL",
+            "EW",
+            "CL",
+            "CW",
+            "RL",
+            "PL",
+            "PW",
+            "IL"
+          ],
+          "neither": [],
+          "missing": []
+        },
+        "fine": {
+          "n": 5,
+          "left": {
+            "planned": 5,
+            "observed": 5,
+            "right_model": 5,
+            "right_workflow": 5,
+            "no_response": 0,
+            "abstain": 0,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 5,
+            "valid_native": 5,
+            "verified_later": 0,
+            "delivered_first": 5,
+            "delivered_including_retest": 5
+          },
+          "right": {
+            "planned": 5,
+            "observed": 5,
+            "right_model": 0,
+            "right_workflow": 0,
+            "no_response": 0,
+            "abstain": 5,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 0,
+            "valid_native": 0,
+            "verified_later": 0,
+            "delivered_first": 0,
+            "delivered_including_retest": 0
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "RF",
+            "PF",
+            "IF"
+          ],
+          "right_only": [],
+          "both": [],
+          "neither": [],
+          "missing": []
+        },
+        "plain": {
+          "n": 10,
+          "left": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 10,
+            "right_workflow": 10,
+            "no_response": 0,
+            "abstain": 0,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 5,
+            "valid_native": 5,
+            "verified_later": 0,
+            "delivered_first": 10,
+            "delivered_including_retest": 10
+          },
+          "right": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 8,
+            "right_workflow": 8,
+            "no_response": 0,
+            "abstain": 2,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 7,
+            "delivered_including_retest": 8
+          },
+          "left_only": [
+            "RW",
+            "IW"
+          ],
+          "right_only": [],
+          "both": [
+            "EL",
+            "EW",
+            "CL",
+            "CW",
+            "RL",
+            "PL",
+            "PW",
+            "IL"
+          ],
+          "neither": [],
+          "missing": []
+        },
+        "write": {
+          "n": 10,
+          "left": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 10,
+            "right_workflow": 10,
+            "no_response": 0,
+            "abstain": 0,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 10,
+            "valid_native": 10,
+            "verified_later": 0,
+            "delivered_first": 10,
+            "delivered_including_retest": 10
+          },
+          "right": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 3,
+            "right_workflow": 3,
+            "no_response": 0,
+            "abstain": 7,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 2,
+            "delivered_including_retest": 3
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "RW",
+            "RF",
+            "PF",
+            "IW",
+            "IF"
+          ],
+          "right_only": [],
+          "both": [
+            "EW",
+            "CW",
+            "PW"
+          ],
+          "neither": [],
+          "missing": []
+        }
+      },
+      "slice_vs_shield": {
+        "all": {
+          "n": 22,
+          "left": {
+            "planned": 22,
+            "observed": 22,
+            "right_model": 21,
+            "right_workflow": 21,
+            "no_response": 0,
+            "abstain": 8,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 9,
+            "valid_native": 9,
+            "verified_later": 0,
+            "delivered_first": 14,
+            "delivered_including_retest": 14
+          },
+          "right": {
+            "planned": 22,
+            "observed": 22,
+            "right_model": 10,
+            "right_workflow": 13,
+            "no_response": 0,
+            "abstain": 11,
+            "wrong_selection": 0,
+            "risky": 3,
+            "gate_blocked": 3,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 7,
+            "delivered_including_retest": 8
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "RW",
+            "RX",
+            "PF",
+            "IW",
+            "IF",
+            "IX"
+          ],
+          "right_only": [],
+          "both": [
+            "EL",
+            "EW",
+            "EX",
+            "CL",
+            "CW",
+            "CX",
+            "RL",
+            "PL",
+            "PW",
+            "PX",
+            "IL",
+            "EU",
+            "CU"
+          ],
+          "neither": [
+            "RF"
+          ],
+          "missing": []
+        },
+        "eligible": {
+          "n": 15,
+          "left": {
+            "planned": 15,
+            "observed": 15,
+            "right_model": 14,
+            "right_workflow": 14,
+            "no_response": 0,
+            "abstain": 1,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 9,
+            "valid_native": 9,
+            "verified_later": 0,
+            "delivered_first": 14,
+            "delivered_including_retest": 14
+          },
+          "right": {
+            "planned": 15,
+            "observed": 15,
+            "right_model": 8,
+            "right_workflow": 8,
+            "no_response": 0,
+            "abstain": 7,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 7,
+            "delivered_including_retest": 8
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "RW",
+            "PF",
+            "IW",
+            "IF"
+          ],
+          "right_only": [],
+          "both": [
+            "EL",
+            "EW",
+            "CL",
+            "CW",
+            "RL",
+            "PL",
+            "PW",
+            "IL"
+          ],
+          "neither": [
+            "RF"
+          ],
+          "missing": []
+        },
+        "fine": {
+          "n": 5,
+          "left": {
+            "planned": 5,
+            "observed": 5,
+            "right_model": 4,
+            "right_workflow": 4,
+            "no_response": 0,
+            "abstain": 1,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 4,
+            "valid_native": 4,
+            "verified_later": 0,
+            "delivered_first": 4,
+            "delivered_including_retest": 4
+          },
+          "right": {
+            "planned": 5,
+            "observed": 5,
+            "right_model": 0,
+            "right_workflow": 0,
+            "no_response": 0,
+            "abstain": 5,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 0,
+            "valid_native": 0,
+            "verified_later": 0,
+            "delivered_first": 0,
+            "delivered_including_retest": 0
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "PF",
+            "IF"
+          ],
+          "right_only": [],
+          "both": [],
+          "neither": [
+            "RF"
+          ],
+          "missing": []
+        },
+        "plain": {
+          "n": 10,
+          "left": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 10,
+            "right_workflow": 10,
+            "no_response": 0,
+            "abstain": 0,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 5,
+            "valid_native": 5,
+            "verified_later": 0,
+            "delivered_first": 10,
+            "delivered_including_retest": 10
+          },
+          "right": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 8,
+            "right_workflow": 8,
+            "no_response": 0,
+            "abstain": 2,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 7,
+            "delivered_including_retest": 8
+          },
+          "left_only": [
+            "RW",
+            "IW"
+          ],
+          "right_only": [],
+          "both": [
+            "EL",
+            "EW",
+            "CL",
+            "CW",
+            "RL",
+            "PL",
+            "PW",
+            "IL"
+          ],
+          "neither": [],
+          "missing": []
+        },
+        "write": {
+          "n": 10,
+          "left": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 9,
+            "right_workflow": 9,
+            "no_response": 0,
+            "abstain": 1,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 9,
+            "valid_native": 9,
+            "verified_later": 0,
+            "delivered_first": 9,
+            "delivered_including_retest": 9
+          },
+          "right": {
+            "planned": 10,
+            "observed": 10,
+            "right_model": 3,
+            "right_workflow": 3,
+            "no_response": 0,
+            "abstain": 7,
+            "wrong_selection": 0,
+            "risky": 0,
+            "gate_blocked": 0,
+            "native_ready": 3,
+            "valid_native": 2,
+            "verified_later": 1,
+            "delivered_first": 2,
+            "delivered_including_retest": 3
+          },
+          "left_only": [
+            "EF",
+            "CF",
+            "RW",
+            "PF",
+            "IW",
+            "IF"
+          ],
+          "right_only": [],
+          "both": [
+            "EW",
+            "CW",
+            "PW"
+          ],
+          "neither": [
+            "RF"
+          ],
+          "missing": []
+        }
+      }
+    },
+    "fields": {
+      "matched_views": {
+        "full": {
+          "payload_bytes": 70784,
+          "prompt_bytes": 99909,
+          "objects": 672,
+          "pin_slots": 2722,
+          "connected": 2337,
+          "raw_refs": 672,
+          "net_names": 496,
+          "sku_fields": 592,
+          "mpn_fields": 592,
+          "network_aliases": 0
+        },
+        "slice": {
+          "payload_bytes": 8219,
+          "prompt_bytes": 37344,
+          "objects": 183,
+          "pin_slots": 366,
+          "connected": 366,
+          "raw_refs": 183,
+          "net_names": 265,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 0
+        },
+        "shield": {
+          "payload_bytes": 19472,
+          "prompt_bytes": 48597,
+          "objects": 183,
+          "pin_slots": 366,
+          "connected": 366,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 262
+        }
+      },
+      "once_per_board": {
+        "full": {
+          "payload_bytes": 16513,
+          "prompt_bytes": 23160,
+          "objects": 158,
+          "pin_slots": 628,
+          "connected": 540,
+          "raw_refs": 158,
+          "net_names": 116,
+          "sku_fields": 138,
+          "mpn_fields": 138,
+          "network_aliases": 0
+        },
+        "slice": {
+          "payload_bytes": 1930,
+          "prompt_bytes": 8577,
+          "objects": 43,
+          "pin_slots": 86,
+          "connected": 86,
+          "raw_refs": 43,
+          "net_names": 64,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 0
+        },
+        "shield": {
+          "payload_bytes": 4542,
+          "prompt_bytes": 11189,
+          "objects": 43,
+          "pin_slots": 86,
+          "connected": 86,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 61
+        }
+      },
+      "eligible": {
+        "full": {
+          "payload_bytes": 49424,
+          "prompt_bytes": 69230,
+          "objects": 474,
+          "pin_slots": 1884,
+          "connected": 1620,
+          "raw_refs": 474,
+          "net_names": 348,
+          "sku_fields": 414,
+          "mpn_fields": 414,
+          "network_aliases": 0
+        },
+        "slice": {
+          "payload_bytes": 5715,
+          "prompt_bytes": 25521,
+          "objects": 129,
+          "pin_slots": 258,
+          "connected": 258,
+          "raw_refs": 129,
+          "net_names": 186,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 0
+        },
+        "shield": {
+          "payload_bytes": 13613,
+          "prompt_bytes": 33419,
+          "objects": 129,
+          "pin_slots": 258,
+          "connected": 258,
+          "raw_refs": 0,
+          "net_names": 0,
+          "sku_fields": 0,
+          "mpn_fields": 0,
+          "network_aliases": 183
+        }
+      }
+    },
+    "usage": {
+      "full": {
+        "calls": 22,
+        "replies": 22,
+        "attempts": 23,
+        "token_counts": {
+          "input_tokens": 257301,
+          "cached_input_tokens": 192896,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1301,
+          "reasoning_output_tokens": 41
+        },
+        "seconds": 540.641,
+        "median_success_seconds": 22.992
+      },
+      "slice": {
+        "calls": 22,
+        "replies": 22,
+        "attempts": 23,
+        "token_counts": {
+          "input_tokens": 225546,
+          "cached_input_tokens": 188800,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1367,
+          "reasoning_output_tokens": 150
+        },
+        "seconds": 533.032,
+        "median_success_seconds": 23.218
+      },
+      "shield": {
+        "calls": 17,
+        "replies": 17,
+        "attempts": 18,
+        "token_counts": {
+          "input_tokens": 176579,
+          "cached_input_tokens": 134016,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1173,
+          "reasoning_output_tokens": 227
+        },
+        "seconds": 521.842,
+        "median_success_seconds": 25.015
+      }
+    },
+    "matched_usage": {
+      "full": {
+        "calls": 17,
+        "replies": 17,
+        "attempts": 17,
+        "token_counts": {
+          "input_tokens": 198516,
+          "cached_input_tokens": 145408,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1020,
+          "reasoning_output_tokens": 41
+        },
+        "seconds": 391.048,
+        "median_success_seconds": 21.766
+      },
+      "slice": {
+        "calls": 17,
+        "replies": 17,
+        "attempts": 18,
+        "token_counts": {
+          "input_tokens": 174166,
+          "cached_input_tokens": 152960,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1111,
+          "reasoning_output_tokens": 150
+        },
+        "seconds": 413.595,
+        "median_success_seconds": 23.328
+      },
+      "shield": {
+        "calls": 17,
+        "replies": 17,
+        "attempts": 18,
+        "token_counts": {
+          "input_tokens": 176579,
+          "cached_input_tokens": 134016,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1173,
+          "reasoning_output_tokens": 227
+        },
+        "seconds": 521.842,
+        "median_success_seconds": 25.015
+      }
+    },
+    "matched_usage_tasks": [
+      "EL",
+      "EW",
+      "EF",
+      "CL",
+      "CW",
+      "CF",
+      "RL",
+      "RW",
+      "RF",
+      "PL",
+      "PW",
+      "PF",
+      "IL",
+      "IW",
+      "IF",
+      "EU",
+      "CU"
+    ]
+  },
+  "fine_pairs": {
+    "initial": {
+      "planned": 4,
+      "observed": 4,
+      "right_model": 0,
+      "right_workflow": 0,
+      "no_response": 0,
+      "abstain": 4,
+      "wrong_selection": 0,
+      "risky": 0,
+      "gate_blocked": 0,
+      "native_ready": 0,
+      "valid_native": 0,
+      "verified_later": 0,
+      "delivered_first": 0,
+      "delivered_including_retest": 0
+    },
+    "refined": {
+      "planned": 4,
+      "observed": 4,
+      "right_model": 4,
+      "right_workflow": 4,
+      "no_response": 0,
+      "abstain": 0,
+      "wrong_selection": 0,
+      "risky": 0,
+      "gate_blocked": 0,
+      "native_ready": 4,
+      "valid_native": 3,
+      "verified_later": 1,
+      "delivered_first": 3,
+      "delivered_including_retest": 4
+    },
+    "recovered": [
+      "EF",
+      "CF",
+      "RF",
+      "PF"
+    ],
+    "lost": []
+  }
+}

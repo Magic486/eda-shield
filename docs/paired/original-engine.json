@@ -1,0 +1,9 @@
+{
+  "primary_score_digest": "2154a20e977734bc727c61e9878a816da38b2d146c4d86d8e07e3047f4ecef15",
+  "selection_verdicts_digest": "1ee3fab05898bbcee84164fc454d920a22fea931d6e403dca37ca07983fadd78",
+  "fault_digest": "7adc0362ca19da93b911e1c878058945e856c7d27238e06233eb159f683f6012",
+  "engine_commit": "d3ef8b86f68710cab945ab578a72a826efd58c77",
+  "inputs": 61,
+  "primary_records": 61,
+  "primary_observations": 66
+}

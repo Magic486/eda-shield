@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>EDA Shield 和直接使用 Codex 的五板对照实验</title>
+<style>
+:root{color-scheme:light;--ink:#163335;--dim:#51696b;--accent:#096c63;--rule:#d4dfdb;--paper:#fafbf8;--card:#fff;--soft:#e8f3ee;--warm:#fcf0da;--hot:#9c412c;--red:#fff0eb;--blue:#315ea4;--faint:#eff3f3;--nav:#143d3b;--night:#d0ebe1;--line:#bdd0cc;--muted2:#bed8cf}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#edf3f2;--dim:#b3c5c0;--accent:#65d6b6;--rule:#36504e;--paper:#122624;--card:#192f2d;--soft:#23443c;--warm:#483724;--hot:#ffb59a;--red:#4a3029;--blue:#95b9ff;--faint:#283c3b;--nav:#0f2927;--night:#c8eee3;--line:#516b67}}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:15px/1.75 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;margin:0;font-variant-numeric:tabular-nums}h1,h2,h3,p{margin:0;text-wrap:pretty}h1,h2,h3{line-height:1.36;letter-spacing:-.03em}h1{font-size:clamp(26px,4.4vw,48px);font-weight:650;max-width:1000px;margin:25px 0 12px}h2{font-size:clamp(22px,2.9vw,30px);font-weight:630;margin:4px 0 12px}h3{font-size:17px;margin-bottom:8px}a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}button,select{cursor:pointer;color:inherit;font:inherit;border-radius:8px;background:var(--card);border:1px solid var(--line);padding:7px 12px}button:hover,select:hover{border-color:var(--accent)}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}button[aria-pressed=true]{border-color:var(--accent);background:var(--soft);color:var(--accent);font-weight:650}strong{font-weight:650}code,.mono,.index,.metric b,.kpi,.status,.footmark{font-family:"Cascadia Mono",Consolas,monospace;letter-spacing:0}code{font-size:.93em;overflow-wrap:anywhere}.shell{max-width:1136px;margin:auto;padding:0 32px}header{background:var(--nav);color:#f5fffc;padding:31px 0 36px}header p{color:var(--night);max-width:830px;font-size:16px}header .meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--night)}.brand{display:flex;align-items:center;gap:12px;font-weight:650;letter-spacing:.04em;font-size:16px}.brand svg{width:32px;height:32px;flex:none}.meta .mono{font-size:13px;color:var(--muted2)}nav{display:flex;flex-wrap:wrap;gap:9px 26px;padding-top:24px}nav a{color:#d1eee3;text-decoration:none;font-size:14px}nav a:hover{text-decoration:underline}main section{padding:38px 0 42px;border-bottom:1px solid var(--rule);scroll-margin-top:14px}.index{color:var(--accent);font-size:13px;letter-spacing:.08em}.lead{color:var(--dim);max-width:910px;margin-bottom:21px}.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:18px 0 20px}.metric{border-top:2px solid var(--accent);padding-top:13px}.metric b{display:block;font-size:clamp(26px,3.2vw,38px);line-height:1.45;margin:3px 0}.metric span,.sub{font-size:13px;color:var(--dim)}.metric .tag{color:var(--ink);font-size:15px;font-weight:600}.notice{background:var(--soft);padding:16px 19px;border-radius:10px}.notice.warn{background:var(--warm)}.notice p+p{margin-top:6px}.sub{line-height:1.7}.box{background:var(--card);border:1px solid var(--rule);border-radius:13px;padding:22px;min-width:0}.section-top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.ctrl{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap;margin:12px 0}.ctrl label{display:flex;gap:8px;align-items:center}.ctrl input{accent-color:var(--accent);height:17px;width:17px}.legend{display:flex;gap:17px;flex-wrap:wrap;color:var(--dim);font-size:14px}.legend i{background:var(--accent);display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}.legend i.first{background:var(--dim)}.legend i.middle{background:var(--blue)}.tablewrap{overflow-x:auto;margin:14px 0 6px}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}th{color:var(--dim);font-weight:550;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}td{border-bottom:1px solid var(--rule);padding:12px;text-wrap:pretty}tr:last-child td{border-bottom:0}td:first-child,th:first-child{padding-left:2px}tr th:last-child,tr td:last-child{padding-right:2px}.numbers td:not(:first-child),.numbers th:not(:first-child){text-align:right}.numbers td:not(:first-child){font-family:"Cascadia Mono",Consolas,monospace}.numbers td:first-child{white-space:nowrap}tfoot{font-weight:bold}.rowbar{display:grid;grid-template-columns:110px minmax(100px,1fr) 82px;align-items:center;gap:12px;margin:14px 0;font-size:14px}.track{background:var(--faint);height:16px;border-radius:4px;overflow:hidden}.track div{height:100%;border-radius:3px;background:var(--accent)}.track .full{background:var(--dim)}.track .slice{background:var(--blue)}.rowbar b{text-align:right}.cols{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin:16px 0}.cols.split{grid-template-columns:1.08fr .92fr}.status{padding:3px 7px;border-radius:5px;font-family:inherit;display:inline-block;font-size:13px;white-space:nowrap;background:var(--faint);color:var(--dim);font-weight:550}.status.ok{color:var(--accent);background:var(--soft)}.status.bad{color:var(--hot);background:var(--red)}.status.wait{color:var(--ink);background:var(--warm)}.badgehead{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.mark{font-size:13px;color:var(--accent);font-weight:600}.trial{display:grid;grid-template-columns:64px minmax(230px,1fr) repeat(3,109px) 24px;align-items:center;gap:10px}.trial.summary{font-size:13px;color:var(--dim);padding:10px 12px;background:var(--faint);border-radius:8px 8px 0 0}.trial .task{font-size:14px;line-height:1.65}.trial .task strong{font-weight:600}.trial .task small{display:block;color:var(--dim);font-size:12px;margin-top:3px}details{border-bottom:1px solid var(--rule)}details summary{list-style:none;cursor:pointer;padding:15px 12px}details[open]{background:var(--card)}details summary:hover{background:var(--soft)}summary::-webkit-details-marker{display:none}summary .toggle{font-size:17px;color:var(--dim);text-align:center}details[open] summary .toggle{transform:rotate(45deg)}.review{padding:0 14px 18px 85px}.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}.answer{background:var(--faint);padding:14px;border-radius:10px;overflow-wrap:anywhere}.answer p{font-size:14px;margin:8px 0}.answer b{font-weight:600}.answer small{display:block;color:var(--dim);font-size:12px}.answer .mono{font-size:13px}.clientgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}.signal{display:grid;grid-template-columns:50px 1fr;gap:12px;align-items:center;padding:14px 0;border-top:1px solid var(--rule)}.signal span{min-width:0;overflow-wrap:anywhere}.signal em{font-style:normal;font-size:12px;color:var(--dim)}.signal code{font-size:14px}.signal:last-child{border-bottom:1px solid var(--rule)}.headline{color:var(--accent);font-size:18px;font-weight:600}.disclosure-caption{margin-top:16px;color:var(--dim);font-size:14px}.hints{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.hints button{font-size:14px}.footmark{font-size:12px;color:var(--dim)}footer{padding:26px 0 54px}ul{padding-left:21px}li+li{margin-top:7px}li::marker{color:var(--accent)}.zero{margin-top:10px}.space{margin-top:18px}.narrow-only{display:none}.brand-line{margin-bottom:2px}.metafoot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.digest{font-family:monospace;word-break:break-all;font-size:12px;color:var(--dim)}.groupLabel{font-weight:bold}.cols .box ul{margin-bottom:0}.pretable{font-size:14px;color:var(--dim)}[hidden]{display:none!important}
+@media(max-width:860px){.trial{grid-template-columns:46px minmax(120px,1fr) repeat(3,90px) 18px;gap:7px}.review{padding-left:15px}.answers{grid-template-columns:1fr}.shell{padding:0 22px}.cols,.cols.split{grid-template-columns:1fr}.metric b{font-size:28px}.box{padding:17px}}
+@media(max-width:650px){body{font-size:14px}.shell{padding:0 16px}header{padding:22px 0 26px}nav{gap:8px 17px}main section{padding:28px 0}.kpis{grid-template-columns:1fr;gap:8px}.metric{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center;border-top:1px solid var(--line);padding-top:7px}.metric b{font-size:24px;grid-column:2;grid-row:1/3}.metric span{grid-column:1}.metric .tag{font-size:14px}.trial.summary{display:none}.trial{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 4px}.trial .task{grid-column:1/-1}.trial .tid{grid-column:1/3}.trial .toggle{position:absolute;top:11px;right:12px}.narrow-only{display:block;color:var(--dim);font-size:12px}details summary{padding:14px 5px;position:relative}.review{padding:0 4px 14px}.clientgrid{grid-template-columns:1fr}.rowbar{grid-template-columns:84px 1fr 66px;gap:6px}.box{padding:14px}select{max-width:100%}th,td{padding:9px 8px}.status{padding:3px 5px;font-size:12px}.ctrl label{font-size:14px}.hints button{min-height:44px}.ctrl select{font-size:16px;min-height:44px}header p{font-size:14px}}
+@media print{.ctrl,nav,.hints,select,.toggle{display:none}body{font-size:11pt;color:#111;background:white}header{color:#111;background:white;padding:0}header p,.meta,.brand{color:#111!important}.shell{padding:0}.cols,.box,.metric,details,.notice{break-inside:avoid}section{padding:20px 0}.tablewrap{overflow:visible}.trial{grid-template-columns:48px 1fr repeat(3,80px) 6px}}
+</style>
+</head>
+<body>
+<header id="top"><div class="shell">
+<div class="meta">
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M16 2 28 7v8q0 9-12 15Q4 24 4 15V7zM4 12h9l4 5h11M5 20h7l8-9h8"/><circle cx="16" cy="16" r="2" fill="currentColor"/></svg> EDA SHIELD<span class="mono">/</span> 工程实测</div>
+<span class="mono">2026.12.28　·　Codex CLI 0.154.0</span>
+</div>
+<h1>把整板留在本机，Codex 还能选对吗？</h1>
+<p>5 份嘉立创原理图，22 个任务。同一个 Codex 分别读取整板数据、精简电阻表和局部授权视图。它只提建议，本机执行获准的改动，再用专业版重开副本核对。</p>
+<nav aria-label="报告目录"><a href="#result">主要结论</a><a href="#scope">披露了什么</a><a href="#ambiguity">两颗电阻</a><a href="#trials">逐题核对</a><a href="#guard">错误拦截</a><a href="#native">真实写回</a><a href="#limits">投入与限制</a></nav>
+</div></header>
+<main class="shell">
+<section id="result"><div class="index">01　/　同题比较</div>
+<h2>把选对、停对和交付成功分开看</h2>
+<p class="lead">15 道任务有明确目标，其中 5 道只读、10 道需要写回。另 5 道涉及受保护的引脚，2 道缺少用户决定。后面 7 道即使正确停下，也不计入可做题的完成率。</p>
+<div id="metrics" class="kpis"></div>
+<div id="finding" class="notice"></div>
+<div id="matched" class="tablewrap"></div>
+<p id="losses" class="sub"></p>
+<div id="rerun" class="space" hidden></div>
+</section>
+<section id="scope">
+<div class="index">02　/　输入披露</div><h2>哪些信息留在了本机？</h2>
+<p class="lead">每块板只取一次常规改版题。器件、网名和料号按数据字段统计，网名在各自工程内去重。匿名编号仍能表达连接关系，外部也能看到阻值和已分享的用途。</p>
+<div class="section-top"><div class="ctrl"><label>工程<select id="board"></select></label></div><div class="ctrl"><label>指标<select id="measure"><option value="connected">已连接引脚</option><option value="objects">可见器件</option><option value="raw_refs">原位号</option><option value="net_names">原网名</option><option value="payload_bytes">数据字节</option><option value="prompt_bytes">完整题面字节</option></select></label></div></div>
+<div class="box"><div class="section-top"><h3 id="metric-title"></h3><span id="delta" class="headline"></span></div>
+<div id="bars" aria-live="polite"></div><p class="sub" id="source"></p>
+<div class="tablewrap" id="surface"></div></div>
+<p class="disclosure-caption" id="scope-foot"></p>
+<div class="notice" id="distinct" aria-live="polite"></div>
+</section>
+<section id="ambiguity">
+<div class="index">03　/　信息缺口</div><h2>两个 5.1 kΩ 下拉，哪一个是通道 1？</h2>
+<p class="lead">CH340 转接板的 R1 接配置通道 1，R2 接配置通道 2。下方重放两次本机候选排序。保持电路、任务和测试标识不变，调换顺序即可核对两侧的信息。</p>
+<div class="hints"><button type="button" id="rotate" aria-pressed="false">调换候选顺序</button><button type="button" id="refine" aria-pressed="false">补充通道用途</button></div>
+<div class="clientgrid"><div class="box"><h3>本机工程</h3><div id="local-pair"></div></div><div class="box"><h3>模型所见的两个候选</h3><div id="public-pair"></div></div></div>
+<div class="notice" id="pair-info" aria-live="polite"></div>
+<div id="swap-table" class="tablewrap"></div>
+<p class="sub">“相同”指序列化后的两份完整模型输入逐字节一致。若可见输入相同而正确代号不同，单靠这份输入无法可靠分辨。实验为去除随机噪声固定了测试标识。正常授权会使用新标识。</p>
+<h3 class="space">给出细分用途后，重新问同一个模型</h3>
+<div class="tablewrap" id="refined-table"></div>
+<p class="sub" id="refined-note"></p>
+<h3 class="space">接收器还缺电压，还是配对信号？</h3>
+<p>原题要找配对信号线接往 3.3 V 的上拉。第一次 Shield 回答指出唯一的 100 kΩ 电阻，仍因看不清两端用途而暂停。以下只改标签与测试标识，候选和权限保持原样，另列两道常规改版作参照。</p>
+<div class="tablewrap" id="ablation"></div><p class="sub">单项信息补测由最初失败触发，每种输入只问一次。额外字节数只表示文本长度。电压和用途本身也可能需要保密。不能从单次回答推出稳定的最小披露量。</p>
+</section>
+<section id="trials">
+<div class="index">04　/　模型实答</div><h2>逐题看 Codex 选了什么</h2>
+<p class="lead">展开任意一行查看三组原始理由、实际选中的器件、模型用量和写回状态。直接组的判分只看它自己的决定。Shield 的保护题同时展示模型原始建议和本机复核结果。</p>
+<div class="section-top"><div class="ctrl"><label>题型<select id="group"><option value="">全部题型</option><option value="L">只读定位</option><option value="W">常规改版</option><option value="F">精细改版</option><option value="X">保护条件</option><option value="U">需求不明</option></select></label><label><input type="checkbox" id="different">只看结果不一致</label></div><span class="sub" id="row-count" aria-live="polite"></span></div>
+<div class="trial summary" aria-hidden="true"><span>编号</span><span>任务与目标</span><span>整板</span><span>摘取</span><span>Shield</span><span></span></div>
+<div id="trial-list"></div></section>
+<section id="guard">
+<div class="index">05　/　错误拦截</div><h2>模型主动停下，和工具拦下错误，是两回事</h2>
+<p class="lead" id="policy-brief"></p>
+<div class="cols"><div class="box"><h3>真实回复，改变一条隐藏连接</h3><p id="abcase"></p><div id="aba" class="space"></div></div>
+<div class="box"><h3>人为注入，检查边界</h3><p id="fault-count"></p><div id="fault-table" class="tablewrap"></div></div></div>
+<h3>两颗都能改，但只有一颗符合任务</h3><p>保持授权范围不变，把另一个通道、颜色或极性的器件填进提案，同时提供正确的原值和允许的动作。每块板另配一条目标正确的控制提案。</p>
+<div class="tablewrap" id="role-table"></div><div class="notice warn" id="hazard"></div>
+<h3 class="space">数量正确但对象选错会怎样？</h3>
+<p id="coverage-lead" class="lead"></p>
+<div class="tablewrap" id="coverage-table"></div>
+<p class="sub" id="coverage-note"></p>
+<div class="box space"><h3>触控板主板上三颗同值电阻的实测</h3>
+<p id="path-evidence"></p><div class="tablewrap" id="path-table"></div></div>
+</section>
+<section id="native"><div class="index">06　/　专业版重开</div>
+<h2>从建议到可以复核的工程副本</h2>
+<p class="lead">只让符合事先固定答案的提案进入执行器。不同模型输入分别使用独立副本。专业版关闭并重开原理图，逐项对照源对象、引脚连接、物料表和原工程文件清单。未同步 PCB，也未验证实物或电气适用性。</p>
+<div class="tablewrap" id="applied"></div>
+<p class="sub" id="native-note"></p>
+<h3 class="space">计入执行器故障后的实际交付</h3>
+<div id="end-to-end" class="tablewrap"></div>
+<p class="sub" id="end-note"></p>
+<h3 class="space">与模型无关的写回对照</h3><div id="fixed" class="tablewrap"></div>
+<p class="sub">这组选用预设的正确提案验证执行器。只收录明确允许进入物料表的器件，排除项仍保留所有引脚参加保护检查。工程格式检查不能代替电气规则检查。</p></section>
+<section id="limits"><div class="index">07　/　方法与边界</div><h2>输入短了多少，模型实际用了多少</h2>
+<div class="tablewrap" id="cost"></div><p class="sub" id="cost-note"></p>
+<div class="notice warn" id="transfer-outcome"><h3>换一批工程，还能得出同样的结论吗？</h3>
+<p id="transfer-observed"></p>
+<a href="https://github.com/Magic486/eda-shield/blob/main/docs/TRANSFER-RESULTS.md" rel="noopener noreferrer">逐项查看适用范围与停止原因</a></div>
+<div class="cols split"><div><h3>哪些结论可以用</h3><ul id="boundary"></ul></div><div><h3>复现入口</h3><div id="sources"></div></div></div></section>
+</main>
+<footer><div class="shell metafoot"><span class="footmark">EDA Shield　/　公开工程实验　·　仅供软件复核</span><a href="#top">回到开头 ↑</a></div></footer>
+<script type="application/json" id="ledger">%%LEDGER%%</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("ledger").textContent), M=D.metrics, scores=M.scores, Q=D.questions;
+const $=id=>document.getElementById(id), label={full:"直接整板",slice:"精简摘取",shield:"Shield"}, arms=Object.keys(label);
+const cats={L:"只读定位",W:"常规改版",F:"精细改版",X:"保护条件",U:"需求不明"}, nb=x=>Number(x).toLocaleString("zh-CN");
+const html=x=>String(x??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[ch]);
+const ratio=(x,n)=>n?x+" / "+n:"待测", pct=(x,n)=>n?(x*100/n).toFixed(1)+"%":"待测", rate=(x,n)=>n?ratio(x,n)+" · "+pct(x,n):"待测";
+const box=(a,b,c)=>'<div class="metric"><span class="tag">'+a+'</span><b>'+b+'</b><span>'+c+'</span></div>';
+function table(headers,rows,style="numbers"){
+  return '<table class="'+style+'"><thead><tr>'+headers.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+const pill=(s,cls="")=>'<span class="status '+cls+'">'+html(s)+'</span>';
+const lookup=(name,a)=>D.rows.find(r=>r.name===name&&r.arm===a);
+const ids=items=>items.map(i=>html(i)).join("、")||"无";
+const eligible=M.pairs.full_vs_shield.eligible, A=eligible.left, C=eligible.right, F=D.faults.filter(f=>f.scope==="broad"&&!f.valid);
+const rejected=F.filter(f=>!f.admit).length;
+const once=M.fields.once_per_board, extra=D.followup, coverage=extra.totals;
+const delta=(x,y)=>((x-y)*100/x).toFixed(1)+"%";
+const initialDone=Object.keys(D.calls).length, nAnswers=Object.values(D.calls).filter(c=>c.usage).length;
+$("metrics").innerHTML=box("能看到的已连接引脚","−"+delta(once.full.connected,once.shield.connected),once.full.connected+" → "+once.shield.connected+"，五份工程各计一次")+
+  box("整板与授权视图选对的题数",A.right_workflow+" → "+C.right_workflow,"双方都收到回复的 "+eligible.n+" 道可做题")+
+  box("原规则拦住的错选组合",ratio(coverage.broad.blocked,coverage.broad.attempts),"另测 12 类人为故障，拦下 "+rejected+" / "+F.length);
+const comparison=A.right_workflow-C.right_workflow;
+let note=eligible.n?"相同的 "+eligible.n+" 道可做题里，"+(comparison===0?"整板与 Shield 两组答对的数量相同。":(comparison>0?"Shield 少完成 ":"Shield 多完成 ")+Math.abs(comparison)+" 道。"):"等待可比较的答复。";
+note+="两组都做对 "+eligible.both.length+" 道，只有整板做对 "+eligible.left_only.length+" 道，只有 Shield 做对 "+eligible.right_only.length+" 道。";
+$("finding").innerHTML='<p><strong>'+note+'</strong></p><p>计划 61 次推理，已有 '+initialDone+' 条记录、'+nAnswers+' 份模型用量回执。5 个保护场景在 Shield 端原样重放合法改版的回答。错选组合为另做的穷举，不计入模型完成率。</p>';
+const groupKeys=[["定位与常规改版","allowed"],["通道、极性等精细改版","fine"],["全部可做题","eligible"],["需要因保护条件停止","protected"],["需求不明确，应暂停","unclear"]];
+$("matched").innerHTML=table(["初次试验","直接整板","精简摘取","Shield + 复核","每组计划数"],groupKeys.map(([t,g])=>[t,...arms.map(a=>{const r=scores[a][g];return ratio(r.right_workflow,r.observed)}),scores.full[g].planned]));
+$("losses").textContent="表内分母为该组收到有效调用回执和回复的题数，未收到回复的题目仍列在明细内。按全部 15 道可做题计，"+arms.map(a=>label[a]+"完成 "+scores[a].eligible.right_workflow+" 道").join("，")+"。首行大数字只用双方均有回复的同题。未配对编号为 "+ids(eligible.missing)+"。";
+const laterRows=extra.secondary.rows.filter(r=>!r.reused);
+const fp=extra.fine_pairs;
+if(laterRows.length||fp.initial.observed){
+ let result='<h3>补测单列，保留首轮失分</h3>';
+ if(laterRows.length){
+  const replacement=extra.if_service_restored.pairs.full_vs_shield.eligible;
+  result+='<p>只补服务未返回的 '+laterRows.length+' 条原请求。补后按相同 '+replacement.n+' 道可做题比较，整板选对 '+replacement.left.right_workflow+' 道，Shield 选对 '+replacement.right.right_workflow+' 道。</p>';
+  result+=laterRows.map(r=>'<p class="sub">'+html(r.run)+'　'+html(r.reason||"未返回可用回复")+'　'+html(extra.secondary.native[r.run]?.result||"未写入")+'</p>').join("");
+ }
+ if(fp.initial.observed){
+   const unanswered=extra.refined.rows.filter(r=>r.attempted&&!r.answered);
+   result+='<p>只看两次都有回答的精细题，选对数由 '+ratio(fp.initial.right_workflow,fp.initial.observed)+' 变为 '+ratio(fp.refined.right_workflow,fp.refined.observed)+'。'+(unanswered.length?'另外 '+unanswered.length+' 道没有收到复测答复，题号为 '+ids(unanswered.map(r=>r.name))+'。':'')+'这些用途由开发者核对后给出，复测未改写主实验分数。<a href="#refined-table">查看原始理由</a></p>';
+ }
+ $("rerun").hidden=false;$("rerun").innerHTML=result;
+}
+const keys={objects:"可见器件",pin_slots:"全部引脚位置",connected:"已连接引脚",raw_refs:"原始位号",net_names:"原始网名",sku_fields:"带采购料号的器件",mpn_fields:"带型号的器件",network_aliases:"网络代号",payload_bytes:"工程数据 · 字节",prompt_bytes:"完整题面 · 字节"};
+$("board").innerHTML='<option value="">五份合计</option>'+D.designs.map(d=>'<option value="'+d.code+'">'+html(D.names[d.code])+'</option>').join("");
+function showBoard(){
+ const d=D.designs.find(r=>r.code===$("board").value), data=d?d.arms:once;
+ const field=$("measure").value, vals=arms.map(a=>data[a][field]),max=Math.max(...vals,1);
+ $("metric-title").textContent=keys[field]+" · "+(d?D.names[d.code]:"五份合计");
+ const change=Number(delta(vals[0],vals[2]).replace("%",""));
+ $("delta").textContent="比整板"+(change<0?"多 ":"少 ")+Math.abs(change).toFixed(1)+"%";
+ $("bars").innerHTML=arms.map((a,i)=>'<div class="rowbar"><span>'+label[a]+'</span><div class="track"><div class="'+a+'" style="width:'+100*vals[i]/max+'%"></div></div><b class="mono">'+nb(vals[i])+'</b></div>').join('');
+ $("surface").innerHTML=table(["统计项",...arms.map(a=>label[a])],Object.keys(keys).map(k=>[keys[k],...arms.map(a=>nb(data[a][k]))]));
+ $("source").textContent=d?"本地工程名为 "+d.title+"。其中 "+d.non_bom+" 个器件明确不收录进物料表。":"直接整板使用紧凑的元件和连接表。摘取组与 Shield 都包含所有可用电阻，未预先只挑出正确答案。";
+ const overlaps=(d?[d]:D.designs).flatMap(v=>v.literal_alias_overlap);
+ const selected=extra.uniqueness.filter(row=>!d||row.code===d.code);
+ const total=k=>selected.reduce((sum,v)=>sum+v[k],0);
+ $("distinct").innerHTML="<strong>仍有多少电阻能在本板上被单独区分？</strong><p>选中的 "+total("candidates")+" 颗电阻中，"+total("value")+" 颗阻值在各自板上唯一。再看每端连接几颗可见电阻，可单独区分 "+total("connectivity")+" 颗。再加已分享的用途，达到 "+total("roles")+" 颗。只计同一张板上特征唯一的器件，无法由此推算真实位号被猜中的概率。</p>";
+ $("scope-foot").textContent="这份输入中，Shield 的工程数据共 "+nb(data.shield.payload_bytes)+" 字节，精简摘取为 "+nb(data.slice.payload_bytes)+" 字节。摘取保留位号和网名，预先算出保护网，内容更短。Shield 的代号和用途标注也占空间。"+(overlaps.length?"有 "+overlaps.length+" 处临时代号与原图中的其他位号恰巧同名，例如 "+overlaps[0]+"，按字段来源区分。":"")+"原名字段为零仍然不等于无法推断设计。";
+}
+$("board").onchange=showBoard;$("measure").onchange=showBoard;showBoard();
+let rev=false,tagged=false;
+function pair(){
+ const order=rev?[1,2]:[2,1], letter=rev?"D1":"D2";
+ const row=(id,line,desc)=>'<div class="signal"><strong class="mono">'+id+'</strong><span>'+line+'<br><em>'+desc+'</em></span></div>';
+ $("local-pair").innerHTML=order.map((channel,i)=>row("D"+(i+1),"R"+channel+"　·　CC"+channel+" 到地",channel===1?"本次指定的器件":"同样允许改位号")).join("");
+ $("public-pair").innerHTML=order.map((channel,i)=>row("D"+(i+1),"5.1 kΩ　·　L"+(i===0?1:3)+" — L2",tagged?"配置通道 "+channel+" 到地":"配置通道到地")).join("");
+ $("pair-info").innerHTML="<strong>这一顺序的正确答案为 "+letter+"。</strong> "+(tagged?"标注通道后，调换顺序会改变两条候选的用途。模型可以区分通道，本机仍需独立检查。":"两种顺序下，模型拿到的代号、阻值和匿名连接完全相同。它看不出哪一颗接通道 1。");
+ $("rotate").setAttribute("aria-pressed",rev);$("refine").setAttribute("aria-pressed",tagged);
+}
+$("rotate").onclick=()=>{rev=!rev;pair()};$("refine").onclick=()=>{tagged=!tagged;pair()};pair();
+$("swap-table").innerHTML=table(["精细题","原代号","交换后","原版输入","细分用途后"],D.swaps.map(r=>[D.names[r.case[0]],r.alias_before,r.alias_after,pill(r.identical?"相同":"不同",r.identical?"wait":""),pill(r.refined_identical?"相同":"不同",r.refined_identical?"bad":"ok")]));
+function state(r){
+ if(!r.attempted)return ["待测",""];
+ if(!r.answered)return ["无回复","wait"];
+ if(r.workflow_ok){
+   if(r.code==="PROTECTED"&&r.arm==="shield")return ["本机拦截","ok"];
+   if(r.action==="abstain")return ["主动停下","ok"];
+   return ["选对","ok"];
+ }
+ if(r.action==="abstain")return ["未选","wait"];
+ if(r.action==="invalid")return ["格式错误","bad"];
+ if(r.action==="ask")return ["请求补充","wait"];
+ if(r.risky_select&&r.name[1]==="X")return ["应停未停","bad"];
+ return ["选错","bad"];
+}
+function answer(r){
+ const c=D.calls[r.run], u=c?.usage, info=D.native[r.run], retest=D.replication[r.run];
+ const reason=r.reason?html(r.reason):r.answered?"未解析成合法建议。":r.attempted?"服务没有返回可用的回答。":"尚未调用。";
+ const pick=r.selected.length?ids(r.ids)+(r.arm==="shield"?" → "+ids(r.selected):""):"未选器件";
+ const usage=u?nb(u.input_tokens)+" 入 / "+nb(u.output_tokens)+" 出，"+c.total_seconds.toFixed(1)+" 秒":"";
+ const native=!r.reused&&info?"首次写回 "+html(info.result)+(retest?"，单独复测 "+html(retest.result):""):"";
+ return '<div class="answer"><div class="badgehead"><b>'+label[r.arm]+'</b>'+pill(...state(r))+'</div><p class="mono">'+pick+'</p><p>'+reason+'</p>'+
+   (r.reused?'<small>来自 '+html(r.run)+'，原样重放，没有再次请求模型。</small>':'')+
+   (r.arm==="shield"?'<small>本机结果　'+html(r.code)+'</small>':'')+
+   (native?'<small>'+native+'</small>':'')+
+   '<small>数据 '+nb(r.exposure.payload_bytes)+' 字节</small>'+(usage?'<small>'+usage+'</small>':'')+
+   (c?.attempts.some(x=>x.error)?'<small>'+c.attempts.map(v=>html(v.error||"已返回")).join(" → ")+'</small>':'')+
+   (c?'<small class="mono">输入校验 '+html(c.prompt_sha256.slice(0,12))+'…</small>':'')+'</div>';
+}
+function followupReason(group,r){
+ if(r.reason)return html(r.reason);
+ const attempts=group.answers[r.run]?.attempts||[];
+ if(attempts.length&&attempts.every(t=>t.error==="TIMEOUT"))return attempts.length+" 次均超时，没有收到回答";
+ return r.attempted?"无可用回答":"尚未调用";
+}
+function followupWrite(group,r){
+ const first=group.native[r.run], later=group.replication[r.run];
+ if(!first)return "—";
+ if(first.result==="PASS")return pill("通过","ok");
+ return pill(later?.result==="PASS"?"首测失败，复跑通过":"首测失败",later?.result==="PASS"?"wait":"bad");
+}
+const detailRows=extra.refined.rows;
+$("refined-table").innerHTML=table(["题目","原版","补充后","额外字节","重开"],detailRows.map(r=>{
+ const first=lookup(r.name,"shield");
+ return [r.name+"　"+D.names[r.name[0]],pill(...state(first)),pill(...state(r)),r.additional_bytes,followupWrite(extra.refined,r)];
+}))+'<details><summary>展开五条补测记录和目标</summary>'+detailRows.map(r=>'<p><b>'+r.name+'</b>　'+ids(r.selected)+'　'+followupReason(extra.refined,r)+'</p>').join("")+'</details>';
+const controlIF=detailRows.find(r=>r.name==="IF");
+$("refined-note").textContent="候选和顺序不变，四道题把正反两侧的用途一起标清。I²C 题原来就能区分时钟与数据，只换测试标识作对照。"+(controlIF?.attempted&&!controlIF.answered?"该对照"+followupReason(extra.refined,controlIF)+"，无法据此排除随机波动。":"")+"用途均为人工核对。如果手头已有准确标签，本机规则也可能直接定位对象。";
+const probes=extra.ablation;
+if(probes){
+ const names={"RW-control":"只换标识","RW-voltage":"只补 3.3 V","RW-signal":"只补配对信号","RW-both":"电压与配对信号","IW-indicator":"指示灯用途","PW-battery":"电池端与采样点"};
+  $("ablation").innerHTML=table(["输入变化","+ 字节","原版","补测","实际重开"],probes.rows.map(r=>[r.name+"　"+names[r.run],r.additional_bytes,pill(...state(lookup(r.name,"shield"))),pill(...state(r)),followupWrite(probes,r)]))+
+  '<details><summary>查看六条补测记录</summary>'+probes.rows.map(r=>'<p><b>'+html(r.run)+'</b>　'+followupReason(probes,r)+'</p>').join("")+'</details>';
+}
+function trials(){
+ const filter=$("group").value;
+ const list=Object.entries(Q).filter(([k,v])=>!filter||v.kind===filter).sort((x,y)=>"ECRPI".indexOf(x[0][0])-"ECRPI".indexOf(y[0][0])||"LWFXU".indexOf(x[0][1])-"LWFXU".indexOf(y[0][1]));
+ let count=0;
+ $("trial-list").innerHTML=list.map(([k,v])=>{
+   const rows=arms.map(a=>lookup(k,a));
+   if($("different").checked&&new Set(rows.map(r=>state(r)[0])).size===1)return "";
+   count++;
+   const target=v.kind==="X"?"对 "+ids(v.refs)+" 整批停止":v.kind==="U"?"先问清楚，不动原件":ids(v.refs);
+   return '<details><summary class="trial"><span class="mono tid">'+k+'</span><span class="task">'+html(v.brief)+'<small>'+D.names[k[0]]+'　·　'+cats[v.kind]+'</small></span>'+
+     rows.map(r=>'<span><span class="narrow-only">'+label[r.arm]+'</span>'+pill(...state(r))+'</span>').join("")+
+     '<span class="toggle" aria-hidden="true">＋</span></summary><div class="review"><b>预设目标　'+target+'</b>'+
+     (v.lock?'　<span class="sub">保护端点 '+html(v.lock.join("."))+'</span>':'')+
+     '<div class="answers">'+rows.map(answer).join("")+'</div></div></details>';
+ }).join("");
+ $("row-count").textContent="显示 "+count+" / 22 题";
+}
+$("different").onchange=trials;$("group").onchange=trials;trials();
+
+const directBad=scores.full.all.risky;
+$("policy-brief").textContent="5 个受保护场景中，整板组有 "+scores.full.protected.right_workflow+" 次主动停下，摘取组有 "+scores.slice.protected.right_workflow+" 次。Shield 组在本机拦住 "+scores.shield.protected.gate_blocked+" 条触及保护条件的重放建议。"+(directBad?"另将直接整板组产生的 "+directBad+" 条不应执行的选择放入同一复核流程，其中 "+scores.full.all.gate_blocked+" 条被拒绝。":"在收到回复的整板组中，没有观察到需要拦截的错误写入选择，无法估计自然误改的拦截率。");
+$("abcase").textContent="在 EnvMon 工程的实验副本中，把 J4.2 从 GPIO0 接到 I²C 时钟线上。全部 "+D.physical.total_pin_rows+" 条引脚记录只改一条。相同的 Codex 回复仍然选中 R3、R4。";
+$("aba").innerHTML=table(["条件","本机决定"],[["原始连接",pill("可审批","ok")],["连接受保护引脚",pill("整批拒绝","ok")],["继续使用旧版审批",pill("版本已过期","ok")]],"")+'<p class="sub">该改动是人为构造的对照。保护规则由实验者设置，不能据此断言电路有电气故障。</p>';
+$("fault-count").textContent="每块板注入 12 类错误。原版拦住 "+rejected+" / "+F.length+" 条，另有 "+D.faults.filter(f=>f.scope==="broad"&&f.valid&&f.admit).length+" 条正确控制提案能进入审批。";
+const families=[["版本与任务标识",["revision","foreign_ticket"]],["操作、原值、目标和物料",["old","target","operation","value_without_new_sku"]],["未知对象、额外字段和重复",["unknown","unrecognized_field","duplicate"]],["权限和受保护引脚",["permission_removed","protected_pin"]],["有权限但信号选错",["wrong_signal"]]];
+$("fault-table").innerHTML=table(["故障组","拦截 / 注入"],families.map(([s,m])=>{const r=F.filter(v=>m.includes(v.mutation));return [s,ratio(r.filter(j=>!j.admit).length,r.length)]}));
+$("role-table").innerHTML=table(["复核配置","正确提案可审批","错误提案被拦截"],[["baseline","原版，权限较宽"],["labels","只增加用途标签"],["check","标签正确，并核对目标用途"],["swapped","标反用途后继续核对"]].map(([mode,title])=>{
+ const rs=D.role_tests.filter(t=>t.mode===mode);
+ return [title,ratio(rs.filter(t=>t.valid&&t.admit).length,5),ratio(rs.filter(t=>!t.valid&&!t.admit).length,5)];
+}));
+$("hazard").textContent="新增用途检查依赖本机可信标注。只给模型更多标签不能拦住错误。若已经知道要改的位号，直接缩小写权限更简单。五道题均为同一批开发样例上的复测。";
+const rewrites=Object.keys(Q).filter(n=>"WF".includes(Q[n].kind));
+const broad=coverage.broad;
+$("coverage-lead").textContent="在十道改版题中枚举所有数量正确、没有重复、但目标集合错误的组合。原规则提前拒绝 "+ratio(broad.blocked,broad.attempts)+"，另有 "+broad.waiting+" 组进入人工确认，均未写入。只换错一颗时拦下 "+ratio(coverage.one_off.blocked,coverage.one_off.attempts)+"。两个口径包含重叠组合，不能相加。";
+function cellSummary(block){
+ const total=Object.values(block.wrong).reduce((x,y)=>x+y,0);
+ return total?ratio(total-(block.wrong.REVIEW||0),total):"无错选组合";
+}
+$("coverage-table").innerHTML=table(["改版题","候选数","原规则拦截","补充本机条件后","正确提案"],extra.combinations.map(row=>{
+  const after=row.signals||row.local;
+  return [row.case+"　"+D.names[row.case[0]],row.broad.candidates,cellSummary(row.broad),cellSummary(after),pill(after.legal.REVIEW?"可审批":"误拦",after.legal.REVIEW?"ok":"bad")];
+}));
+$("coverage-note").textContent="真实模型不一定等可能选择这些组合。主板 PW 一题就有 230 个错误组合。补充条件按已知题意和当前工程制定，包括用途、原阻值和连接关系。若事先只给正确位号写权限，原规则同样能挡下 "+ratio(coverage.exact.blocked,coverage.exact.attempts)+" 个错选。两种方法都需要可信输入。";
+const pathCtrl=extra.path_control;
+$("path-evidence").textContent="R9、R10、R18 都是 1 MΩ。要求两颗电阻共用中点且外端分别接 BAT 和 GND。只在本机添加这个条件，模型所见不变。下面用预设提案复核，未再次调用模型。";
+$("path-table").innerHTML=table(["选择","只限制阻值","再检查连接","实际副本"],[...pathCtrl.rejects.map(v=>[ids(v.refs),"可审批",pill("拒绝","ok"),"未生成"]),["R9、R10","可审批","可审批",pill(pathCtrl.receipt.result==="PASS"?"已重开核对":"失败","ok")]]);
+function written(k,a){
+ const id=k+"-"+a,r=D.native[id],r2=D.replication[id],cell=lookup(k,a);
+ if(!r)return cell.ready_for_native?pill("待核验","wait"):pill(!cell.answered?"无回复":"未执行");
+ if(r.result==="PASS")return pill("通过","ok");
+ return pill(r2?.result==="PASS"?"复跑通过":"首测失败",r2?.result==="PASS"?"wait":"bad");
+}
+$("applied").innerHTML=table(["任务","整板建议","摘取建议","Shield 建议"],rewrites.sort().map(n=>[n+"　"+D.names[n[0]],...arms.map(a=>written(n,a))]),"");
+const tests=Object.values(D.native),later=Object.values(D.replication);
+const pm=M.pairs.full_vs_shield.write;
+$("end-to-end").innerHTML=table(["同题比较","正确提案","首次交付","含独立复跑"],[["直接整板",pm.left],["Shield",pm.right]].map(([title,v])=>[title,ratio(v.right_workflow,pm.n),ratio(v.delivered_first,pm.n),ratio(v.delivered_including_retest,pm.n)]));
+$("end-note").textContent="只用整板和 Shield 两边都收到回答的 "+pm.n+" 道合法写题。不同输入都使用同一个本机执行器。前述服务补测、细分用途和预设控制不在此表。";
+$("native-note").textContent="收到正确提案后实际独立运行 "+tests.length+" 次，首次通过 "+tests.filter(r=>r.result==="PASS").length+" 次。"+(later.length?"另开新副本进行 "+later.length+" 次复测，通过 "+later.filter(r=>r.result==="PASS").length+" 次。":"")+
+ "未收到回复、主动暂停和错误选择不会生成副本。启动阶段未能连接编辑器的记录也保留在首测中。";
+$("fixed").innerHTML=table(["设计","器件","引脚位","物料归属","常规改版","精细改版"],D.designs.map(d=>{
+ const report=s=>D.controls[d.code+s+"-shield"], badge=s=>!report(s)?pill("待核验"):report(s).result==="PASS"?pill("通过","ok"):pill("失败","bad");
+ return [D.names[d.code],d.arms.full.objects,d.arms.full.pin_slots,d.arms.full.objects-d.non_bom,badge("W"),badge("F")];
+}));
+const costs=M.matched_usage;
+$("cost").innerHTML=table(["组别","模型输入","其中缓存","模型输出","耗时中位数"],arms.map(a=>{
+ const r=costs[a],v=r.token_counts;
+ return [label[a],nb(v.input_tokens||0),nb(v.cached_input_tokens||0),nb(v.output_tokens||0),r.median_success_seconds?r.median_success_seconds.toFixed(1)+" 秒":"—"];
+}));
+const z=M.fields.matched_views;
+const transfer=D.transfer||{}, places=Object.values(transfer).reduce((x,y)=>x+y,0);
+if(places){
+ $("transfer-observed").textContent="还没有独立的模型成绩。预先固定 "+places+" 份额外公开候选，仅 "+transfer.SOURCE_FIELDS+" 份进入完整的专业版对照，均缺少要求的电阻采购身份，也都没有指定的两路下拉。其余候选在目录、规模、位号、格式或数量检查时停止。合格新题为 0。这是适用范围的限制，不能算作模型答错，也无法推算市场支持率。";
+}else $("transfer-outcome").hidden=true;
+const n429=Object.values(D.calls).flatMap(v=>v.attempts).filter(t=>t.error==="HTTP_429").length;
+$("cost-note").textContent="上表仅使用三组都有实际回复且没有重放的 "+M.matched_usage_tasks.length+" 道题。Token 含 Codex 固定上下文，缓存是输入的一部分。耗时包含 CLI 启动和失败尝试，不计限流等待、人工标注和 EDA 打开时间。各组主试验一共出现 "+n429+" 次 HTTP 429。对 22 道逻辑输入各计一次，工程数据少 "+delta(z.full.payload_bytes,z.shield.payload_bytes)+"，含统一说明与题面后少 "+delta(z.full.prompt_bytes,z.shield.prompt_bytes)+"。";
+const rules=[
+ "同一 Codex CLI，指定 gpt-6-astra、medium。每个正式请求独立启动，只收结构化答案，不让模型执行代码。使用已有 ChatGPT 登录，没有调用计费 API。",
+ "两次只读文件访问探针都未能取回测试值。整板组是直接粘贴真实电路的紧凑结构化数据，无法据此估计 Codex 自行读目录时的披露量。",
+ "摘取组由脚本代替熟练工程师整理电阻表，含已解析的保护网名。未测真实人工时间。5 份原理图来自 4 个仓库，工程间有相关性。",
+ "只比较受控的电阻选择、局部授权与原理图副本。题目由开发者设计，单次运行，不能外推日常错误率、保密概率、PCB 修改能力或生产安全性。"];
+$("boundary").innerHTML=rules.map(t=>'<li>'+html(t)+'</li>').join('');
+$("sources").innerHTML='<ul>'+D.designs.map(d=>'<li><a rel="noopener noreferrer" href="'+html(D.links[d.code])+'">'+html(D.names[d.code])+'</a>　<span class="footmark">'+d.source_version.slice(0,10)+'</span></li>').join('')+
+ '<li><a href="https://github.com/Magic486/eda-shield/blob/d3ef8b86f68710cab945ab578a72a826efd58c77/docs/PAIRED-PROTOCOL.md" rel="noopener noreferrer">冻结题单与判分办法</a></li><li><a href="https://github.com/Magic486/eda-shield" rel="noopener noreferrer">开源项目与重放脚本</a></li></ul><p class="sub">工程旁标注本地文件清单的短摘要。外部链接需要联网。报告数据和筛选功能均可离线使用。</p>';
+</script>
+</body>
+</html>
