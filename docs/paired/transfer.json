@@ -1,0 +1,236 @@
+{
+  "candidate_digest": "36ab7ae7af9f7b3730e6a3e3edac1d16d076f94475966217573b56930825c43d",
+  "records": [
+    {
+      "index": 7,
+      "pages": 0,
+      "projects": 1,
+      "bytes": 2374,
+      "status": "FILE_LAYOUT"
+    },
+    {
+      "index": 14,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 1736362,
+      "status": "FORMAT",
+      "files": {
+        "USB Hub.eprj3": "5de76f6fc6f06d83b1e3d7ded7057c6d56f6c03fd80bf62a76182a2c81460a07",
+        "sch/Schematic1/P1.esch2": "50238d2b37d13ca533865b183a66581e44abc93e1446a5d21e0b8acbd7562ed6",
+        "sch/Schematic1/Schematic1.ecfg": "4d4f04365ab6a5493c78cf4a7b4067a5e430f6499bf5b60b8b73dd8dd359d1c9"
+      },
+      "manifest": "3610eadee7e6ced6f6140a047d23dd519eb61d2cfac591ff83cb6a227a6fc883",
+      "format_errors": 32
+    },
+    {
+      "index": 27,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 6450301,
+      "status": "MULTIPAGE",
+      "files": {
+        "RA6E2.eprj3": "5e2e4f5efa0791e825f5db2a85f25821ba44afe7710ee9eacef0f11875fada28",
+        "sch/Simulation2/Simulation2.ecfg": "03c20e13ed93a1d3371e81e8b80c7ecc1c673ac090c142656d4f3d0c5134a704",
+        "sch/Simulation1/Simulation1.ecfg": "ca2348d865e316b7e85c671adf4e4f73414ac6bbaac5a7497703864d7c2ca820",
+        "sch/Schematic2/Schematic2.ecfg": "65831db3c4b3142ad74fd148fe3a6c19d98cbf91135c09d08f5a43aa3e33c85e",
+        "sch/Schematic1/P1.esch2": "e8eca108d3708ce9921e2dbdd053a653089424e821c0b27ac9da27757bb31299",
+        "sch/Schematic1/Schematic1.ecfg": "43f565a2c0c13e42d428c5b935bdadff0f89ed164f95df5a9979ad06816168f3"
+      },
+      "manifest": "b3670d84f91311710103a0be7f7f3ee974dff2f2c6c3c0cc2d9171c741e0b5b8"
+    },
+    {
+      "index": 34,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 3557212,
+      "status": "FORMAT",
+      "files": {
+        "usb_hub_board.eprj3": "6283139d799b3d0ea6e015bd25700ad37f32b65042dcbc1d6e421f1f5a382506",
+        "sch/Schematic1/P1.esch2": "2b0f64a5017f683ddc606ba4089c382a728d1221514ead1e154646f5ac90adfd",
+        "sch/Schematic1/Schematic1.ecfg": "94062afcbfc46e8a55aef9e3cc71ee4474e781429f810d58479d05045f5ae7f0"
+      },
+      "manifest": "0668ee3009b138e4f3f7893579709cd7e27e531b0d89a8fa99c80418561573e6",
+      "format_errors": 193
+    },
+    {
+      "index": 37,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 12573889,
+      "status": "SIZE"
+    },
+    {
+      "index": 53,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 6894530,
+      "status": "IDENTITY",
+      "files": {
+        "pcb.eprj3": "5281a432fecc2356f4b6fe520d7ac703b69605d45bca78300526ad1366b673b5",
+        "sch/Schematic1/P1.esch2": "a8870a2806d23164806ebb1db390de3780ca1df1c1671c2617f488380aa16c7b",
+        "sch/Schematic1/Schematic1.ecfg": "7920dde22b898d2182ef0f3e9c17d10fc978e311eb2d92a0445d7a6a25dee8dc"
+      },
+      "manifest": "abc71dfbc4d40f5f0c5e95d7d300fc217d3c56ada4dd4b827bba64009aef8f2c"
+    },
+    {
+      "index": 56,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 153163,
+      "status": "PAGE",
+      "files": {
+        "board-rev-b.eprj3": "b8ce05caf703df441b7da0cde8f1bd9c482a6d5522c021559e30b6233a987f2a",
+        "sch/Schematic1/P1.esch2": "8507f2810e454c747bcc23e903da376bcdecbfd026f101f580763a0e04463a7d",
+        "sch/Schematic1/Schematic1.ecfg": "e1123b64bfbae64c5699e3c0218fa90b273d02852bebee725768572aeda944a0"
+      },
+      "manifest": "162d4bef7d12c001257ea68014cdbaf6bc5a77da23df453fc1ca4eb632c69724"
+    },
+    {
+      "index": 64,
+      "pages": 4,
+      "projects": 1,
+      "bytes": 4385394,
+      "status": "FILE_LAYOUT"
+    },
+    {
+      "index": 69,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 744642,
+      "status": "SOURCE_FIELDS",
+      "files": {
+        "FPGA-Lab-B.eprj3": "595f143d0011f8e42f0214b6f9c235d64065c61532f82285f15ebefd792db8b6",
+        "sch/Schematic1/P1.esch2": "d80d5f32e1face42c5b291c3b050400cdc21a2ee2a600070ce29dd95c620108c",
+        "sch/Schematic1/Schematic1.ecfg": "3c47999262ab53c94a91d6d4d15e3ec14a86f65cdbfe0b081381fa47fde16268",
+        "pcb/PCB1.epcb2": "24490f232582459c6c22d3954bd02d7acf905708ff35e44044620c066dc0ce63"
+      },
+      "manifest": "269528d7e0c8ca5e8402da92ec0256cf377bb56f966e31ad19384efdc15d4658",
+      "diagnostic": {
+        "parts": 15,
+        "resistors": 4,
+        "missing": {
+          "Supplier Part": 4,
+          "Manufacturer Part": 4
+        }
+      }
+    },
+    {
+      "index": 80,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 1711881,
+      "status": "IDENTITY",
+      "files": {
+        "Kaleidoscope_V3.eprj3": "dffc0af517f0b08bab546aee4f4c48f980a48407a261690676fa2a71f8258439",
+        "sch/ESP32 Kaleidoscope V3/ESP32 Kaleidoscope V3.ecfg": "98b578ac7e0565e5ee8d2c3c395e603f301f06dd06dd429754ff4a1fa67ce8c0",
+        "sch/ESP32 Kaleidoscope V3/Schematic.esch2": "dccdb996718ac6c4f07597d91079b6bd35ec710b97b4dcce5952421e72e3993a"
+      },
+      "manifest": "5d1291bf809e7bb3119556a82233bac60c8c7fc733701c97e39727e2b50bba0b"
+    },
+    {
+      "index": 85,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 891604,
+      "status": "IDENTITY",
+      "files": {
+        "FPC触摸条.eprj3": "b4efed3e84733fd46e8419e8be9afd20557d1245158dd0689a3346b1ca99d772",
+        "sch/Touch8/P1.esch2": "c72b7cb9df05fdea6f1e7677288d22c0c6da26e2b0c37fa44da6d743a228c910",
+        "sch/Touch8/Touch8.ecfg": "d7bf227521b8fa5c07ce0bd98f4b8f3b8867c765d0efb2b81b16632bf47605f0"
+      },
+      "manifest": "e6fdd713282c4a3c93be38bc393520e6a448b56e0871d0f485c8c87a362adb33"
+    },
+    {
+      "index": 91,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 1041653,
+      "status": "SOURCE_FIELDS",
+      "files": {
+        "Matrix64Refined.eprj3": "ce212423dc5c7bffd65420828b38cceb5a531029a0b2972ff1034d04fcdb6c76",
+        "sch/Matrix64Refined/Controller.esch2": "1e7faf26b366fbf132d05e82d29b1064665e56e2891ee73b37f9b222976cefde",
+        "sch/Matrix64Refined/Matrix64Refined.ecfg": "237295a0c1b0d83188ab9c39bac982bb2c9cb0d646395c1509baf2a36d985a2f",
+        "pcb/Matrix64Refined.epcb2": "6516374a4fae5c319ca8c55808f670f363062afb12b997fbcd20b880f3058785"
+      },
+      "manifest": "cab95b50488f42b9381ebab1e6db38122f33e7bbf267e5e9faa6a657cfbfea34",
+      "diagnostic": {
+        "parts": 21,
+        "resistors": 3,
+        "missing": {
+          "Supplier Part": 3,
+          "Manufacturer Part": 3
+        }
+      }
+    },
+    {
+      "index": 96,
+      "pages": 5,
+      "projects": 1,
+      "bytes": 3889370,
+      "status": "FILE_LAYOUT"
+    },
+    {
+      "index": 133,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 818651,
+      "status": "R_COUNT",
+      "files": {
+        "AsterRelay-Base-V1I.eprj3": "7a1f49f0ce2b9b71e53a2adec5bc4402d7fa91974a4389a178545764a8e21f83",
+        "sch/Schematic1/P1.esch2": "db431ff2448fbb16396855ad590fdd43a74d53f0220ecda38ffe013f52c5bb54",
+        "sch/Schematic1/Schematic1.ecfg": "97e1afc671bacb6efe888e802026d9fbc35757cd29bc68f9b76c609354657d71"
+      },
+      "manifest": "2629dd27ff851470ba825d8bfcd3c063545654377ade3d5968513af3101400c9",
+      "count": 0
+    },
+    {
+      "index": 136,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 81076,
+      "status": "PAGE",
+      "files": {
+        "NVME_bridge.eprj3": "7351edceceda68f03e14ffc90082fa34c46b14ece28814f6814f705a8af9f7ab",
+        "sch/Schematic1/P1.esch2": "52301d9d753daef0b61133c811d8aefbe876c7449925f58562d59e49130c0a70",
+        "sch/Schematic1/Schematic1.ecfg": "fd0b8b5b7e9b62659f87d8a1057fdff1f6aafdac5a9237a54dc6232b076faeb4"
+      },
+      "manifest": "07e386644ff66100e0798a312ddd23faf9997e83095bb54a882e2f3fb217406c"
+    },
+    {
+      "index": 140,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 1436976,
+      "status": "PAGE",
+      "files": {
+        "muse s31 asuka zerocarrier.eprj3": "92348ef3ffaec395527beb8d8e8be954af45bb05878d2a6f4ad58e6d1d9582f2",
+        "sch/Schematic1_1/p1.esch2": "36a609e166e672a3fa73b830ef24bbd01bc33d1fc163884032f25c8a78c0f2f3",
+        "sch/Schematic1_1/schematic1_1.ecfg": "761635b15f0a0c1b78cea938fd41a650d551f26df5e79e2e24617668f92b83f9"
+      },
+      "manifest": "21fd9c5002c84308d2a3782e7914d4dc3c2a6eb63bbb461bcab593eafce649d9"
+    },
+    {
+      "index": 188,
+      "pages": 1,
+      "projects": 1,
+      "bytes": 2215098,
+      "status": "IDENTITY",
+      "files": {
+        "esp32-weather-station.eprj3": "b30cbe446d72fbbde97f10d21480c28bdc9887630a4e2a3dab610dde223801bb",
+        "sch/Schematic1/P1.esch2": "8fc43e7a1524cfd9f0a47156458302872fc4c5489826d88313575a60d7733da5",
+        "sch/Schematic1/Schematic1.ecfg": "50896ec3a09d3a38c6b7bfde1795d6817b338f66ec79d567543f1a4f5f72375d"
+      },
+      "manifest": "7ad47c4deaae05cfa0de3ef50ffe25b832b465e2a2b9776b69fa091d7364e18d"
+    }
+  ],
+  "summary": {
+    "FILE_LAYOUT": 3,
+    "FORMAT": 2,
+    "MULTIPAGE": 1,
+    "SIZE": 1,
+    "IDENTITY": 4,
+    "PAGE": 3,
+    "SOURCE_FIELDS": 2,
+    "R_COUNT": 1
+  }
+}
