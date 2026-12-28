@@ -11,10 +11,12 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from eda_shield.audit import unpack_bom
+from eda_shield.audit import board_from, normalize, unpack_bom
 from eda_shield.common import Stop, canonical, load, save
+from eda_shield.domain import Task
 from eda_shield.examples import example_proposal
 from eda_shield.project import inventory, read_page
+from eda_shield.review import review
 from eda_shield.workspace import Job, prepare
 
 HEADER = "No.\tQuantity\tDesignator\tValue\tSupplier Part\tManufacturer Part\tFootprint\n"
@@ -148,6 +150,57 @@ class Native(unittest.TestCase):
         job = Job.open(self.work)
         proposal = example_proposal(job.task, ["D1"])
         return job, proposal, job.review(proposal).approval
+
+    def excluded_snapshot(self):
+        snapshot = normalize(raw_views())
+        snapshot["parts"]["R2"]["properties"]["Add into BOM"] = "no"
+        snapshot["net"]["components"]["local-2"]["props"]["Add into BOM"] = "no"
+        del snapshot["bom"]["R2"]
+        return snapshot
+
+    def test_confirmed_non_bom_pins_still_protect(self):
+        board = board_from(self.excluded_snapshot(), read_page(self.source), "v1")
+        self.assertEqual(board["parts"]["R2"]["kind"], "excluded")
+        config = policy()
+        config["protect_pins"] = [["R2", "2"]]
+        task = Task(board, config, "a" * 32)
+        decision = review(task, example_proposal(task, ["D1"]), "v1")
+        self.assertEqual(decision.code, "PROTECTED")
+        config["visible"].append("R2")
+        with self.assertRaises(Stop) as caught:
+            Task(board, config, "a" * 32)
+        self.assertEqual(caught.exception.code, "TYPE")
+
+    def test_bom_flags_and_exact_coverage(self):
+        for a, b, in_bom in [
+            (None, None, False),
+            ("no", "yes", False),
+            ("no", None, False),
+            ("yes", "yes", False),
+            ("no", "no", True),
+            ("maybe", "maybe", True),
+        ]:
+            with self.subTest(source=a, net=b, present=in_bom):
+                snapshot = normalize(raw_views())
+                snapshot["parts"]["R2"]["properties"]["Add into BOM"] = a
+                snapshot["net"]["components"]["local-2"]["props"]["Add into BOM"] = b
+                if not in_bom:
+                    del snapshot["bom"]["R2"]
+                with self.assertRaises(Stop) as caught:
+                    board_from(snapshot, read_page(self.source), "v1")
+                self.assertEqual(caught.exception.code, "COVERAGE")
+        snapshot = self.excluded_snapshot()
+        snapshot["bom"]["R7"] = dict(snapshot["bom"]["R1"])
+        with self.assertRaises(Stop) as caught:
+            board_from(snapshot, read_page(self.source), "v1")
+        self.assertEqual(caught.exception.code, "COVERAGE")
+
+    def test_excluded_parts_still_need_consistent_fields(self):
+        snapshot = self.excluded_snapshot()
+        snapshot["parts"]["R2"]["properties"]["Supplier Part"] = "CHANGED"
+        with self.assertRaises(Stop) as caught:
+            board_from(snapshot, read_page(self.source), "v1")
+        self.assertEqual(caught.exception.code, "BOM_SOURCE")
 
     def test_real_workflow_with_fake_bridge(self):
         job, proposal, token = self.job()

@@ -73,7 +73,7 @@ def fetch(case, output):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="只下载固定版本的五个 EDA 数据文件并核对哈希")
+    parser = argparse.ArgumentParser(description="只下载固定版本的 EDA 数据文件并核对哈希")
     parser.add_argument("case", choices=tuple(SOURCES))
     parser.add_argument("output", type=Path)
     args = parser.parse_args()

@@ -82,7 +82,9 @@ def board_from(snapshot, page, revision):
     bom, source = snapshot["bom"], snapshot["parts"]
     components = snapshot["net"]["components"]
     require(
-        set(page.refs) == set(source) == set(bom) and len(components) == len(source),
+        set(page.refs) == set(source)
+        and bom.keys() <= source.keys()
+        and len(components) == len(source),
         "COVERAGE",
         "源对象、物料表、图页与网表未能完整对应。",
     )
@@ -115,10 +117,21 @@ def board_from(snapshot, page, revision):
             "PIN",
             f"{ref} 的源引脚号与网表不一致。",
         )
-        is_r = bool(RESISTOR.fullmatch(ref)) and set(pins) == {"1", "2"}
+        # The editor omits e.g. test pads that explicitly opt out of the BOM.
+        # Keep every pin for protection, but never offer such parts for editing.
+        flag = fields.get("Add into BOM")
+        require(
+            flag in (None, "yes", "no")
+            and flag == props.get("Add into BOM")
+            and (ref in bom) == (flag != "no"),
+            "COVERAGE",
+            f"{ref} 源对象、网表的物料表标志与实际收录情况不符。",
+        )
+        excluded = flag == "no"
+        is_r = not excluded and bool(RESISTOR.fullmatch(ref)) and set(pins) == {"1", "2"}
         for key in ("Value", "Supplier Part", "Manufacturer Part"):
             require(
-                (props.get(key) or "") == bom[ref][key],
+                (props.get(key) or "") == ((fields.get(key) or "") if excluded else bom[ref][key]),
                 "BOM_SOURCE",
                 f"{ref} 的网表与物料表不一致。",
             )
@@ -143,7 +156,7 @@ def board_from(snapshot, page, revision):
             )
         board["parts"][ref] = {
             "id": page.refs[ref],
-            "kind": "resistor" if is_r else "other",
+            "kind": "excluded" if excluded else "resistor" if is_r else "other",
             "pins": pins,
             "value": props.get("Value") or "",
             "sku": props.get("Supplier Part") or "",
